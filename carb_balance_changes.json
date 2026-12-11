@@ -1,0 +1,526 @@
+{
+ "main": [
+  "r-020ff793",
+  "r-04211a90",
+  "r-068b9c05",
+  "r-07b74120",
+  "r-0b926147",
+  "r-16659bfd",
+  "r-16f05c5c",
+  "r-1894a9e5",
+  "r-3ad8e1d9",
+  "r-3b200102",
+  "r-3eae0938",
+  "r-3f1bc884",
+  "r-41286343",
+  "r-4c3e1443",
+  "r-539754c3",
+  "r-5c934be7",
+  "r-67fb4050",
+  "r-68bd4a51",
+  "r-776c2694",
+  "r-7c560c63",
+  "r-7cf2af60",
+  "r-81353011",
+  "r-8f61f784",
+  "r-964b0586",
+  "r-994d22b0",
+  "r-9b23852d",
+  "r-9d9a7a88",
+  "r-a358f7dd",
+  "r-aca921fc",
+  "r-ad0620f0",
+  "r-b0a72c0c",
+  "r-b23f51c4",
+  "r-b4086035",
+  "r-cd71805d",
+  "r-d35ea1b4",
+  "r-d88032c9",
+  "r-dbfb1a6f",
+  "r-e1e9b77f",
+  "r-e6196d6c",
+  "r-e6ac0bd9",
+  "r-e7e524fe",
+  "r-fad170fd"
+ ],
+ "aldi": [
+  "aldi-01",
+  "aldi-12",
+  "aldi-36",
+  "aldi-47"
+ ],
+ "log": [
+  [
+   "r-7c560c63",
+   "Barbecue Bacon Chicken Wraps",
+   "ingredients",
+   "10 extreme wellness wraps",
+   "10 Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-7c560c63",
+   "Barbecue Bacon Chicken Wraps",
+   "instructions",
+   "Mix and disperse equally onto 10 extreme wellness wraps",
+   "Mix and disperse equally onto 10 Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-fad170fd",
+   "Nashville Hot Chicken Burritos 🌯🔥",
+   "ingredients",
+   "* 5 Xtreme Wellness Wraps",
+   "* 5 Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-9b23852d",
+   "Southwest Chicken Burritos",
+   "ingredients",
+   "8 Ole Xtreme Wellness 10” wraps",
+   "8 Mission Carb Balance Burrito Flour Tortillas (10\")",
+   1
+  ],
+  [
+   "r-cd71805d",
+   "BEEFY QUESO BURRITO 🌯🧀",
+   "ingredients",
+   "6 Low Cal Burrito Tortillas (Xtreme Wellness)",
+   "6 Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-d88032c9",
+   "Mediterranean Blend Bacon Breakfast Burritos 🌯",
+   "ingredients",
+   "6 burrito size flour tortillas",
+   "6 Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-ad0620f0",
+   "Burritos",
+   "ingredients",
+   "10 mission burrito sized tortillas",
+   "10 Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-16659bfd",
+   "Chipotle Ranch Chicken Burritos",
+   "ingredients",
+   "4 burrito-sized tortillas (280 g)",
+   "4 Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-1894a9e5",
+   "CHICK FIL A BREAKFAST BURRITOS 🍗🍳🌯",
+   "ingredients",
+   "-12 Low Carb Burrito Tortillas",
+   "12 Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-d35ea1b4",
+   "Chicken Bacon Ranch Burritos",
+   "ingredients",
+   "10 Tortillas (Simsons Pantry Large Low Carb Protein Tortillas)",
+   "10 Mission Carb Balance Burrito Flour Tortillas (large)",
+   1
+  ],
+  [
+   "r-41286343",
+   "Honey Chipotle Chicken Burritos",
+   "ingredients",
+   "10 Tortillas (Simsons Pantry Low Carb Protein Tortillas)",
+   "10 Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-3b200102",
+   "Cheesy Beefy Burritos",
+   "ingredients",
+   "10 Warm Tortillas (Simsons Pantry Low Carb Protein Tortillas)",
+   "10 Warm Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-04211a90",
+   "Protein Grilled Cheese Burritos",
+   "ingredients",
+   "10 Warm Tortillas (Simsons Pantry Large Low Carb Tortillas)",
+   "10 Warm Mission Carb Balance Burrito Flour Tortillas (large)",
+   1
+  ],
+  [
+   "r-e1e9b77f",
+   "Burritos For The Week‼️",
+   "ingredients",
+   "13 Low Carb Tortillas",
+   "13 Mission Carb Balance Burrito Flour Tortillas",
+   2
+  ],
+  [
+   "r-e7e524fe",
+   "High Protein Cheesy Beef Stuffed Burritos",
+   "ingredients",
+   "low calorie tortilla wraps",
+   "Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-e7e524fe",
+   "High Protein Cheesy Beef Stuffed Burritos",
+   "instructions",
+   "Add the mixture onto eight low calorie tortilla wraps along with some cheddar cheese, rolling them into burritos.",
+   "Add the mixture onto eight Mission Carb Balance Burrito Flour Tortillas along with some cheddar cheese, rolling them into burritos.",
+   1
+  ],
+  [
+   "r-3f1bc884",
+   "Steak Nacho Burritos",
+   "ingredients",
+   "low calorie tortilla",
+   "1 Mission Carb Balance Burrito Flour Tortilla",
+   1
+  ],
+  [
+   "r-3f1bc884",
+   "Steak Nacho Burritos",
+   "instructions",
+   "Wrap everything in a low-calorie tortilla.",
+   "Wrap everything in a Mission Carb Balance Burrito Flour Tortilla.",
+   1
+  ],
+  [
+   "r-964b0586",
+   "Chicken Nacho Verde Burritos",
+   "ingredients",
+   "low calorie carb balance tortilla",
+   "1 Mission Carb Balance Burrito Flour Tortilla",
+   1
+  ],
+  [
+   "r-964b0586",
+   "Chicken Nacho Verde Burritos",
+   "instructions",
+   "Make your burrito using a low calorie carb balance tortilla.",
+   "Make your burrito using a Mission Carb Balance Burrito Flour Tortilla.",
+   1
+  ],
+  [
+   "r-b4086035",
+   "Steak Cheddar Burritos",
+   "ingredients",
+   "6 carb-balanced tortillas",
+   "6 Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-b4086035",
+   "Steak Cheddar Burritos",
+   "instructions",
+   "Take six carb-balanced tortillas.",
+   "Take six Mission Carb Balance Burrito Flour Tortillas.",
+   1
+  ],
+  [
+   "r-b23f51c4",
+   "Lean Ground Beef Burritos",
+   "ingredients",
+   "oil balance tortillas",
+   "Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-b23f51c4",
+   "Lean Ground Beef Burritos",
+   "instructions",
+   "7 Once the mixture cools down, take oil balance tortillas and fill them with the meat mixture.",
+   "7 Once the mixture cools down, take Mission Carb Balance Burrito Flour Tortillas and fill them with the meat mixture.",
+   1
+  ],
+  [
+   "r-4c3e1443",
+   "High-Protein Beef & Cheese Burritos",
+   "ingredients",
+   "three packs of carb balance tortillas",
+   "three packs of Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-3eae0938",
+   "Big Mac–Style Beef Wrap",
+   "ingredients",
+   "large flour tortillas - 2 pcs",
+   "large Mission Carb Balance Burrito Flour Tortillas - 2 pcs",
+   1
+  ],
+  [
+   "r-a358f7dd",
+   "Buffalo Chicken Burritos",
+   "ingredients",
+   "15 Small/Medium Warm Tortillas (Mission Low Carb Tortillas - or any low calorie/carb tortilla)",
+   "15 Small/Medium Warm Mission Carb Balance Soft Taco Flour Tortillas",
+   1
+  ],
+  [
+   "r-b0a72c0c",
+   "Cheesy Garlic Chicken Rolls",
+   "ingredients",
+   "15 Small/Medium Tortillas (Mission Carb Balance Tortillas)",
+   "15 Small/Medium Mission Carb Balance Soft Taco Flour Tortillas",
+   1
+  ],
+  [
+   "r-9d9a7a88",
+   "Cheesy Pepperoni Pizza Rolls",
+   "ingredients",
+   "12 Small/Medium Tortillas (Missions Carb Balance Tortillas)",
+   "12 Small/Medium Mission Carb Balance Soft Taco Flour Tortillas",
+   1
+  ],
+  [
+   "r-81353011",
+   "Philly Cheesesteak Rolls",
+   "ingredients",
+   "12 Warm Small/Medium Tortillas (Missions Carb Balance Tortillas)",
+   "12 Warm Small/Medium Mission Carb Balance Soft Taco Flour Tortillas",
+   1
+  ],
+  [
+   "r-16f05c5c",
+   "Firecracker Chicken Cottage Cheese Tortilla Lasagna",
+   "ingredients",
+   "3–4 medium flour tortillas",
+   "3–4 medium Mission Carb Balance Soft Taco Flour Tortillas",
+   1
+  ],
+  [
+   "r-07b74120",
+   "51g of protein and tastes like enchiladas? Say less!!",
+   "ingredients",
+   "8 zero carb tortillas",
+   "8 Mission Carb Balance Soft Taco Flour Tortillas",
+   1
+  ],
+  [
+   "r-68bd4a51",
+   "Stuffed Crust Pizza",
+   "ingredients",
+   "2 low-carb tortillas (e.g., from @missionfoodsus)",
+   "2 Mission Carb Balance Soft Taco Flour Tortillas",
+   1
+  ],
+  [
+   "r-5c934be7",
+   "Crispy Beef Tacos",
+   "ingredients",
+   "High-fiber tortillas",
+   "Mission Carb Balance Soft Taco Flour Tortillas",
+   1
+  ],
+  [
+   "r-5c934be7",
+   "Crispy Beef Tacos",
+   "instructions",
+   "Use high-fiber tortillas and lay down the ground beef on one side.",
+   "Use Mission Carb Balance Soft Taco Flour Tortillas and lay down the ground beef on one side.",
+   1
+  ],
+  [
+   "r-7cf2af60",
+   "Crispy In-N-Out Taquitos",
+   "ingredients",
+   "3 - 4 small low carb tortillas",
+   "3 - 4 small Mission Carb Balance Fajita Flour Tortillas",
+   1
+  ],
+  [
+   "r-7cf2af60",
+   "Crispy In-N-Out Taquitos",
+   "instructions",
+   "Add to a low carb tortillas with a half slice of cheddar and homemade spread (recipe below).",
+   "Add to a Mission Carb Balance Fajita Flour Tortilla with a half slice of cheddar and homemade spread (recipe below).",
+   1
+  ],
+  [
+   "r-8f61f784",
+   "MEXICAN PIZZAS 🇲🇽🍕",
+   "ingredients",
+   "16 Small La Banderita Carb Counter Tortillas",
+   "16 Small Mission Carb Balance Fajita Flour Tortillas",
+   1
+  ],
+  [
+   "r-0b926147",
+   "Smashed Chicken Parm Tacos with Caprese Salsa",
+   "ingredients",
+   "8 (4 inch) flour tortillas",
+   "8 Mission Carb Balance Street Taco Whole Wheat Tortillas (4.5 inch)",
+   1
+  ],
+  [
+   "r-020ff793",
+   "Pizza Quesadilla",
+   "ingredients",
+   "1 Large Burrito Tortilla (Mine wasn’t low carb, had 34 g carbs)",
+   "1 Large Mission Carb Balance Burrito Flour Tortilla",
+   1
+  ],
+  [
+   "r-068b9c05",
+   "Crockpot Pork Carnitas",
+   "ingredients",
+   "Great Value Corn Tortillas (30 ct) use 16 tortillas",
+   "Mission Carb Balance Street Taco Whole Wheat Tortillas (30 ct) use 16 tortillas",
+   1
+  ],
+  [
+   "r-67fb4050",
+   "Chicken Pesto Burritos",
+   "ingredients",
+   "(added)",
+   "Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-67fb4050",
+   "Chicken Pesto Burritos",
+   "instructions",
+   "Roll up the tortilla with the filling.",
+   "Roll up the Mission Carb Balance Burrito Flour Tortilla with the filling.",
+   1
+  ],
+  [
+   "r-aca921fc",
+   "PHILLY CHEESESTEAK BURRITOS 🌯🥩🧀",
+   "ingredients",
+   "(added)",
+   "9 Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-3ad8e1d9",
+   "Hot Honey Chicken Burrito",
+   "ingredients",
+   "(added)",
+   "1 Mission Carb Balance Burrito Flour Tortilla",
+   1
+  ],
+  [
+   "r-e6196d6c",
+   "Grilled Cheese Pizza Rolls",
+   "ingredients",
+   "(added)",
+   "8 Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-e6196d6c",
+   "Grilled Cheese Pizza Rolls",
+   "instructions",
+   "Divide mixture evenly into 8 wraps, roll tight like burritos, then place seam side down in a lightly oiled pan to seal the wrap closed.",
+   "Divide mixture evenly into 8 Mission Carb Balance Burrito Flour Tortillas, roll tight like burritos, then place seam side down in a lightly oiled pan to seal the wrap closed.",
+   1
+  ],
+  [
+   "r-994d22b0",
+   "Big Mac Sheet Pan Crunch Wraps",
+   "ingredients",
+   "(added)",
+   "8 Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-e6ac0bd9",
+   "Pollo Asado Quesadilla",
+   "ingredients",
+   "(added)",
+   "Mission Carb Balance Burrito Flour Tortillas",
+   1
+  ],
+  [
+   "r-e6ac0bd9",
+   "Pollo Asado Quesadilla",
+   "instructions",
+   "Take a low-calorie tortilla, spread fat-free mozzarella on it, add the diced chicken, and top with more cheese.",
+   "Take a Mission Carb Balance Burrito Flour Tortilla, spread fat-free mozzarella on it, add the diced chicken, and top with more cheese.",
+   1
+  ],
+  [
+   "r-dbfb1a6f",
+   "Mexican Shrimp Tacos",
+   "ingredients",
+   "(added)",
+   "Mission Carb Balance Soft Taco Flour Tortillas",
+   1
+  ],
+  [
+   "r-dbfb1a6f",
+   "Mexican Shrimp Tacos",
+   "instructions",
+   "Warm the low-carb tortillas in the same pan.",
+   "Warm the Mission Carb Balance Soft Taco Flour Tortillas in the same pan.",
+   1
+  ],
+  [
+   "r-539754c3",
+   "SALSA VERDE PORK TACOS 🌮",
+   "ingredients",
+   "(added)",
+   "Mission Carb Balance Soft Taco Flour Tortillas",
+   1
+  ],
+  [
+   "r-776c2694",
+   "Silver Dollar Smash Tacos",
+   "ingredients",
+   "(added)",
+   "Mission Carb Balance Street Taco Whole Wheat Tortillas",
+   1
+  ],
+  [
+   "aldi-01",
+   "Rotisserie Chicken & Black Bean Enchilada Roll-Ups",
+   "ingredients",
+   "20 flour tortillas (1 package)",
+   "20 L'oven Fresh Carb Wise Flour Tortilla Wraps",
+   1
+  ],
+  [
+   "aldi-12",
+   "Bean & Cheese Burritos",
+   "ingredients",
+   "10 Pueblo Lindo flour tortillas (17.5 oz pack)",
+   "10 L'oven Fresh Carb Wise Flour Tortilla Wraps",
+   1
+  ],
+  [
+   "aldi-47",
+   "Chicken, Cheese & Rice Skillet",
+   "ingredients",
+   "1 package fajita-size flour tortillas (optional)",
+   "1 package L'oven Fresh Carb Wise Flour Tortilla Wraps (optional)",
+   1
+  ],
+  [
+   "aldi-47",
+   "Chicken, Cheese & Rice Skillet",
+   "instructions",
+   "Top the rice with the chicken and pour the white queso over; garnish with cilantro and serve as is or in flour tortillas.",
+   "Top the rice with the chicken and pour the white queso over; garnish with cilantro and serve as is or in L'oven Fresh Carb Wise Flour Tortilla Wraps.",
+   1
+  ],
+  [
+   "aldi-36",
+   "Crockpot Carnitas Tacos with Slaw",
+   "ingredients",
+   "1 bag corn tortillas (30 count)",
+   "2 packages L'oven Fresh Carb Wise Flour Tortilla Wraps",
+   1
+  ]
+ ]
+}

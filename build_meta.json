@@ -1,0 +1,2923 @@
+{
+ "sizes": {
+  "r-7c560c63": 13.0,
+  "r-cd71805d": 13.0,
+  "r-ff627413": 13.0,
+  "r-994d22b0": 13.0,
+  "r-3eae0938": 13.0,
+  "r-a358f7dd": 13.0,
+  "r-ad0620f0": 13.0,
+  "r-e1e9b77f": 12.5,
+  "r-3b200102": 11.25,
+  "r-5120fb91": 13.0,
+  "r-3d8f9ab7": 13.0,
+  "r-1894a9e5": 11.75,
+  "r-d35ea1b4": 13.0,
+  "r-cd55ef6e": 13.0,
+  "r-0585d3e7": 12.75,
+  "r-cad48c27": 13.0,
+  "r-964b0586": 13.0,
+  "r-67fb4050": 13.0,
+  "r-16659bfd": 13.0,
+  "r-7046049f": 13.0,
+  "r-522138bf": 13.0,
+  "r-e7e524fe": 13.0,
+  "r-4c3e1443": 13.0,
+  "r-b6b26d2f": 13.0,
+  "r-0d75cd06": 13.0,
+  "r-41286343": 12.25,
+  "r-3ad8e1d9": 13.0,
+  "r-b23f51c4": 13.0,
+  "r-d88032c9": 13.0,
+  "r-fad170fd": 13.0,
+  "r-aca921fc": 13.0,
+  "r-04211a90": 13.0,
+  "r-9b23852d": 13.0,
+  "r-b4086035": 13.0,
+  "r-3f1bc884": 13.0,
+  "r-675bc1ff": 13.0,
+  "r-9ec6db51": 13.0,
+  "r-d4aa7f36": 13.0,
+  "r-430cabca": 13.0,
+  "r-c2703188": 13.0,
+  "r-4f652497": 13.0,
+  "r-3859048d": 13.0,
+  "r-20090bf1": 13.0,
+  "r-9e859f0d": 13.0,
+  "r-078cacd2": 13.0,
+  "r-0835630e": 13.0,
+  "r-28dafab7": 13.0,
+  "r-1564d663": 13.0,
+  "r-6eb7fa20": 13.0,
+  "r-013d4c2b": 13.0,
+  "r-068b9c05": 13.0,
+  "r-05f76ab1": 13.0,
+  "r-2f482111": 13.0,
+  "r-2f84bb13": 13.0,
+  "r-82d03de0": 13.0,
+  "r-4eaa552f": 13.0,
+  "r-44a7954f": 13.0,
+  "r-3d844e3b": 13.0,
+  "r-eca70ff2": 13.0,
+  "r-3ef1be19": 13.0,
+  "r-437af31d": 13.0,
+  "r-539754c3": 13.0,
+  "r-aff53a20": 9.5,
+  "r-e9a67132": 13.0,
+  "r-58c418ed": 13.0,
+  "r-1b7ee222": 13.0,
+  "r-04aba776": 13.0,
+  "r-723d6309": 13.0,
+  "r-4fc61591": 13.0,
+  "r-98bc41a0": 13.0,
+  "r-07b74120": 13.0,
+  "r-de36348f": 13.0,
+  "r-d308e5c9": 13.0,
+  "r-57ad1a61": 12.25,
+  "r-b50fceaa": 13.0,
+  "r-d2e2bb59": 13.0,
+  "r-2e56877c": 13.0,
+  "r-770d70fa": 13.0,
+  "r-e6604f7d": 13.0,
+  "r-bb58fb11": 13.0,
+  "r-82501c04": 13.0,
+  "r-94a03682": 12.25,
+  "r-2878e9e8": 13.0,
+  "r-16f05c5c": 13.0,
+  "r-0966bd26": 13.0,
+  "r-55b27f10": 13.0,
+  "r-bf404c4f": 13.0,
+  "r-99322fb8": 13.0,
+  "r-dadade18": 13.0,
+  "r-a4f89f73": 13.0,
+  "r-7f3d1c57": 13.0,
+  "r-9fb52be1": 13.0,
+  "r-561a1f97": 11.25,
+  "r-3f9e957b": 13.0,
+  "r-ba7c8940": 13.0,
+  "r-ca64cdab": 13.0,
+  "r-fba08153": 13.0,
+  "r-63aacec3": 12.25,
+  "r-1ace3d50": 13.0,
+  "r-4bf07f67": 13.0,
+  "r-5de89980": 13.0,
+  "r-536e5a7d": 13.0,
+  "r-7a5263f9": 13.0,
+  "r-1a7442ba": 13.0,
+  "r-71edae36": 11.75,
+  "r-98274e47": 13.0,
+  "r-feb5e118": 13.0,
+  "r-3bb70a7e": 13.0,
+  "r-441c5d0d": 13.0,
+  "r-5ccdc0dd": 13.0,
+  "r-a9a95e38": 13.0,
+  "r-303ded69": 13.0,
+  "r-128c2c87": 13.0,
+  "r-1c549d81": 13.0,
+  "r-32d9d0d6": 13.0,
+  "r-f65072cd": 13.0,
+  "r-ec0cfced": 13.0,
+  "r-a068d88c": 13.0,
+  "r-b1bda31b": 13.0,
+  "r-24caf5de": 13.0,
+  "r-bca1700d": 13.0,
+  "r-7d4775e9": 13.0,
+  "r-b0e02741": 13.0,
+  "r-fdbf55ec": 13.0,
+  "r-0a1f021b": 13.0,
+  "r-e5c3104f": 13.0,
+  "r-2e93c470": 12.25,
+  "r-35249100": 13.0,
+  "r-b0a72c0c": 13.0,
+  "r-5827fba4": 13.0,
+  "r-d05db24c": 13.0,
+  "r-26ac7ae8": 13.0,
+  "r-33252184": 13.0,
+  "r-0cbb56b6": 13.0,
+  "r-a8448551": 13.0,
+  "r-169b4e2a": 13.0,
+  "r-b355af57": 13.0,
+  "r-16db24b7": 13.0,
+  "r-aec0d904": 13.0,
+  "r-35789ccb": 13.0,
+  "r-618b0e8a": 13.0,
+  "r-011e4d43": 13.0,
+  "r-3b67f713": 13.0,
+  "r-067880f3": 13.0,
+  "r-4b76e0a7": 13.0,
+  "r-0994903e": 13.0,
+  "r-8827b694": 11.0,
+  "r-c5e5cda6": 13.0,
+  "r-db84af84": 11.5,
+  "r-303c65a6": 11.75,
+  "r-54a11c04": 13.0,
+  "r-27a9d104": 13.0,
+  "r-88295662": 13.0,
+  "r-b9e7827c": 13.0,
+  "r-5123dec0": 13.0,
+  "r-e80687ba": 13.0,
+  "r-41a14496": 13.0,
+  "r-66a91193": 13.0,
+  "r-612a049e": 13.0,
+  "r-ed32d286": 9.25,
+  "r-46cded21": 13.0,
+  "r-09abd628": 13.0,
+  "r-c52e8561": 11.25,
+  "r-94ae6e8a": 13.0,
+  "r-b7910596": 13.0,
+  "r-e22faf02": 13.0,
+  "r-6719e418": 13.0,
+  "r-c7affd84": 13.0,
+  "r-c0f09ec5": 13.0,
+  "r-988c3dc8": 13.0,
+  "r-5359d807": 13.0,
+  "r-45cf2b87": 10.25,
+  "r-97c25c1c": 13.0,
+  "r-2ace9a48": 11.0,
+  "r-cae9d55c": 13.0,
+  "r-a2bc9fb6": 13.0,
+  "r-567440bd": 13.0,
+  "r-ab1c3aca": 13.0,
+  "r-2a9b60a1": 13.0,
+  "r-784bbef4": 13.0,
+  "r-7987c897": 13.0,
+  "r-97e3e235": 13.0,
+  "r-e04e25fa": 12.75,
+  "r-06a7f855": 13.0,
+  "r-4937105a": 11.25,
+  "r-84c76339": 13.0,
+  "r-b7ff276a": 13.0,
+  "r-348bea5f": 13.0,
+  "r-f1669106": 13.0,
+  "r-fc007d17": 13.0,
+  "r-9a0e8fda": 13.0,
+  "r-d6be4361": 13.0,
+  "r-6ebc9f21": 13.0,
+  "r-42a0c387": 13.0,
+  "r-c839c6d5": 13.0,
+  "r-23660249": 13.0,
+  "r-628d6ec1": 13.0,
+  "r-e6315fc0": 12.25,
+  "r-b287887b": 13.0,
+  "r-740c099d": 13.0,
+  "r-f42b45c4": 13.0,
+  "r-f9afa2ed": 13.0,
+  "r-030b3996": 13.0,
+  "r-d7d8b159": 13.0,
+  "r-a863372d": 13.0,
+  "r-6e382046": 9.5,
+  "r-ef52b6c7": 13.0,
+  "r-4394b566": 13.0,
+  "r-ab5785d5": 12.5,
+  "r-28fdbd20": 13.0,
+  "r-85ad3e5a": 13.0,
+  "r-961ab3b6": 13.0,
+  "r-11acf7c7": 13.0,
+  "r-1eeb5395": 13.0,
+  "r-eaeed2b1": 13.0,
+  "r-faf4b163": 12.5,
+  "r-d5bf6014": 13.0,
+  "r-8136ab30": 13.0,
+  "r-ad4c789c": 13.0,
+  "r-cb300eda": 13.0,
+  "r-7a87ead2": 13.0,
+  "r-7812022e": 13.0,
+  "r-394fab82": 13.0,
+  "r-f1c7e4fc": 13.0,
+  "r-2b20de63": 13.0,
+  "r-4f8c102a": 13.0,
+  "r-32fa37af": 10.0,
+  "r-333528df": 13.0,
+  "r-63951417": 13.0,
+  "r-7faf088d": 13.0,
+  "r-cc723810": 13.0,
+  "r-db09afd7": 13.0,
+  "r-88fe33ae": 13.0,
+  "r-cbdd3b04": 13.0,
+  "r-20f599d3": 13.0,
+  "r-4078a462": 13.0,
+  "r-2c7f00b7": 13.0,
+  "r-2bb96498": 10.25,
+  "r-838b44bb": 13.0,
+  "r-253dd829": 13.0,
+  "r-e0a1702f": 13.0,
+  "r-18ba415e": 12.5,
+  "r-a829ca59": 13.0,
+  "r-0e4e47bb": 13.0,
+  "r-031e72f1": 10.75,
+  "r-544289c6": 13.0,
+  "r-2c11e9f6": 13.0,
+  "r-c2ff9149": 13.0,
+  "r-dee14a5b": 13.0,
+  "r-b06ca08d": 13.0,
+  "r-313c661a": 13.0,
+  "r-59c7b74a": 13.0,
+  "r-cd754a34": 11.75,
+  "r-093005db": 13.0,
+  "r-39f803e6": 11.75,
+  "r-4e770c0e": 13.0,
+  "r-5c934be7": 13.0,
+  "r-7cf2af60": 13.0,
+  "r-14f279b1": 13.0,
+  "r-8f333a8b": 13.0,
+  "r-0782e2b7": 9.75,
+  "r-5d06868d": 11.25,
+  "r-8acda530": 9.5,
+  "r-b3d7a06e": 13.0,
+  "r-dbfb1a6f": 10.75,
+  "r-a890199c": 13.0,
+  "r-e6ac0bd9": 13.0,
+  "r-0be631c8": 13.0,
+  "r-2197b56b": 13.0,
+  "r-776c2694": 13.0,
+  "r-0b926147": 13.0,
+  "r-a07449b6": 13.0,
+  "r-d5218fd6": 13.0,
+  "r-663d5dc8": 13.0,
+  "r-a76fdf9b": 13.0,
+  "r-47324bac": 13.0,
+  "r-42188110": 13.0,
+  "r-eaf31b71": 12.5,
+  "r-3e5a6b89": 13.0,
+  "r-6a876c6b": 13.0,
+  "r-8c1f3730": 13.0,
+  "r-77b7f3d6": 13.0,
+  "r-54200f58": 13.0,
+  "r-e1bf9ddd": 13.0,
+  "r-4d0c4168": 13.0,
+  "r-2a29c57b": 13.0,
+  "r-2261b6a7": 13.0,
+  "r-20aa48f5": 13.0,
+  "r-ec3772e8": 13.0,
+  "r-1607a6c1": 12.5,
+  "r-e4518ce6": 13.0,
+  "r-f5cbaad0": 13.0,
+  "r-51d577e3": 13.0,
+  "r-2a5ec8da": 13.0,
+  "r-7033aa7b": 13.0,
+  "r-d530ce1e": 13.0,
+  "r-341a8d0b": 12.25,
+  "r-496965c6": 13.0,
+  "r-57b3c1dc": 11.5,
+  "r-cd6ef4f7": 13.0,
+  "r-a4c2ae57": 13.0,
+  "r-530377ad": 13.0,
+  "r-4b399be0": 13.0,
+  "r-1c5b2088": 13.0,
+  "r-5216d83d": 13.0,
+  "r-b1a7fa39": 12.25,
+  "r-293e2efa": 11.0,
+  "r-f3d3d23f": 13.0,
+  "r-4482ea05": 13.0,
+  "r-a3afa1cf": 13.0,
+  "r-82300f00": 13.0,
+  "r-07e9789e": 13.0,
+  "r-4ff2b2af": 13.0,
+  "r-de5fb5a8": 13.0,
+  "r-1f1491d8": 13.0,
+  "r-15d951f0": 13.0,
+  "r-2141c6c7": 13.0,
+  "r-d98ab825": 13.0,
+  "r-ae375d6a": 13.0,
+  "r-8b3abeb4": 13.0,
+  "r-0270261f": 13.0,
+  "r-f34bb5a2": 13.0,
+  "r-f7c2e0e4": 13.0,
+  "r-497ba5f8": 13.0,
+  "r-9b9f9338": 9.25,
+  "r-9d9a7a88": 13.0,
+  "r-00f460ba": 13.0,
+  "r-c82e9324": 12.0,
+  "r-9a452eb1": 12.0,
+  "r-81594f91": 13.0,
+  "r-e0d65ffe": 13.0,
+  "r-35869d19": 13.0,
+  "r-e6196d6c": 13.0,
+  "r-36348af4": 13.0,
+  "r-092d43df": 13.0,
+  "r-d33d0b76": 13.0,
+  "r-8f61f784": 13.0,
+  "r-81353011": 13.0,
+  "r-020ff793": 13.0,
+  "r-9955d220": 13.0,
+  "r-2cf7bf01": 13.0,
+  "r-68bd4a51": 13.0,
+  "r-cc1e052c": 13.0,
+  "r-d800f138": 13.0,
+  "r-2b3eefd0": 13.0,
+  "r-a42d86a9": 13.0,
+  "r-db61b6c1": 13.0,
+  "r-9e394af6": 9.75,
+  "r-64ad07da": 13.0,
+  "r-7691c56c": 13.0,
+  "r-8a7b1838": 13.0,
+  "r-c4016a32": 13.0,
+  "r-430c780c": 13.0,
+  "r-442c2f66": 12.5,
+  "r-b4f70d93": 13.0,
+  "r-95b48c7b": 13.0,
+  "r-641d5a11": 13.0,
+  "r-5a984c24": 13.0,
+  "r-ea144451": 13.0,
+  "r-7c0db3c9": 13.0,
+  "r-717ec384": 13.0,
+  "r-8345d54e": 13.0,
+  "r-44398dae": 13.0,
+  "r-9431d611": 13.0,
+  "r-b4aea57e": 13.0,
+  "r-44ed785e": 11.0,
+  "r-f7bd336b": 13.0,
+  "r-ae7fda38": 13.0,
+  "r-73299bef": 13.0,
+  "r-fee750ac": 13.0,
+  "r-9a36286b": 13.0,
+  "r-e02eaf13": 13.0,
+  "r-2644e858": 13.0,
+  "r-908c8f28": 13.0,
+  "r-9e30ca87": 13.0,
+  "r-d0bedeaf": 10.5,
+  "r-5a0af162": 13.0,
+  "r-9c2a74e4": 13.0,
+  "r-19fec5a9": 13.0,
+  "r-4845358f": 13.0,
+  "r-7d820bb7": 13.0,
+  "r-8d5bd768": 10.75,
+  "r-c0458a5a": 13.0,
+  "r-eae7aba4": 13.0,
+  "r-3970f465": 13.0,
+  "r-15f8bcfb": 13.0,
+  "r-0764cc4b": 13.0,
+  "r-cc30cf0f": 10.75,
+  "r-43a0f901": 13.0,
+  "r-a58862ab": 13.0,
+  "r-ee566a4c": 13.0,
+  "r-fe01c46e": 13.0,
+  "r-1a1e74c8": 13.0,
+  "r-ae23a9ba": 13.0,
+  "r-b4ed9e13": 13.0,
+  "r-55b39860": 13.0,
+  "r-0f20b267": 13.0,
+  "r-c4e16870": 13.0,
+  "r-4fbde1c5": 13.0,
+  "r-dce7124b": 13.0,
+  "r-888d95bb": 13.0,
+  "r-ad2eedf7": 13.0,
+  "r-05d9b055": 13.0,
+  "r-cd56bd87": 13.0,
+  "r-aldi-41": 13.0,
+  "r-aldi-30": 13.0,
+  "r-aldi-02": 13.0,
+  "r-aldi-50": 13.0,
+  "r-aldi-26": 13.0,
+  "r-aldi-23": 13.0,
+  "r-aldi-04": 13.0,
+  "r-aldi-12": 13.0,
+  "r-aldi-05": 13.0,
+  "r-aldi-25": 13.0,
+  "r-aldi-16": 13.0,
+  "r-aldi-46": 13.0,
+  "r-aldi-07": 13.0,
+  "r-aldi-47": 13.0,
+  "r-aldi-21": 13.0,
+  "r-aldi-29": 13.0,
+  "r-aldi-08": 13.0,
+  "r-aldi-32": 13.0,
+  "r-aldi-10": 13.0,
+  "r-aldi-37": 13.0,
+  "r-aldi-36": 13.0,
+  "r-aldi-48": 13.0,
+  "r-aldi-40": 13.0,
+  "r-aldi-42": 13.0,
+  "r-aldi-15": 13.0,
+  "r-aldi-09": 13.0,
+  "r-aldi-33": 13.0,
+  "r-aldi-27": 13.0,
+  "r-aldi-45": 13.0,
+  "r-aldi-13": 13.0,
+  "r-aldi-18": 13.0,
+  "r-aldi-22": 13.0,
+  "r-aldi-19": 13.0,
+  "r-aldi-44": 13.0,
+  "r-aldi-43": 13.0,
+  "r-aldi-49": 13.0,
+  "r-aldi-24": 13.0,
+  "r-aldi-03": 13.0,
+  "r-aldi-06": 13.0,
+  "r-aldi-20": 13.0,
+  "r-aldi-01": 13.0,
+  "r-aldi-28": 13.0,
+  "r-aldi-11": 13.0,
+  "r-aldi-39": 13.0,
+  "r-aldi-31": 13.0,
+  "r-aldi-35": 13.0,
+  "r-aldi-38": 13.0,
+  "r-aldi-14": 13.0,
+  "r-aldi-17": 13.0,
+  "r-aldi-34": 13.0
+ },
+ "blank": [
+  [
+   "Cucumber Salad",
+   "3899c0aa-4c13-4be9-96e3-a15ac4ac3270",
+   "",
+   "no instructions"
+  ],
+  [
+   "Hawaiian Chicken Sheet Pan",
+   "e6e26501-92c9-44e1-9416-06fc4047fe76",
+   "",
+   "no instructions"
+  ],
+  [
+   "One Pan Baked Cod",
+   "cddb81ab-80e0-401d-a75e-0d136bd89c78",
+   "no ingredients",
+   ""
+  ],
+  [
+   "Better Macro Mini Tacos",
+   "ca771cea-9c11-476f-ac70-481a5039fab4",
+   "no ingredients",
+   "no instructions"
+  ],
+  [
+   "Garlic Butter Baked Scallops",
+   "c77020d3-eae3-4a10-8059-4a0f1606bd31",
+   "",
+   "no instructions"
+  ],
+  [
+   "Lemony Boursin Chicken Meatballs",
+   "c4841594-008a-4fa5-8ba1-8d20449b8660",
+   "",
+   "no instructions"
+  ],
+  [
+   "Burritos For The Week\u203c\ufe0f",
+   "ab0e0774-377d-4f06-90db-b11c277e92e6",
+   "",
+   "no instructions"
+  ],
+  [
+   "Cheesy Beef Rice Casserole",
+   "a78d253f-4870-465e-999f-bc9ad369538b",
+   "",
+   "no instructions"
+  ],
+  [
+   "Better Macro Mini Tacos",
+   "99f80f68-9358-4635-9bcd-ac827af73a1f",
+   "no ingredients",
+   "no instructions"
+  ],
+  [
+   "Cheesy Burger Bowls",
+   "6d77d219-7985-4bfc-b04b-ca2e1cccff73",
+   "",
+   "no instructions"
+  ],
+  [
+   "Tuscan Chicken Rolls",
+   "4df575b3-6f3e-4ced-bfc6-333767f77827",
+   "",
+   "no instructions"
+  ],
+  [
+   "facebook recipe",
+   "48ca73cd-416c-4863-84ca-c503eedb99a1",
+   "no ingredients",
+   "no instructions"
+  ]
+ ],
+ "partial": [],
+ "odd_serv": [
+  [
+   "Barbecue Bacon Chicken Wraps",
+   550
+  ],
+  [
+   "Buffalo Ranch Pasta",
+   430
+  ],
+  [
+   "Creamy Chicken Bacon Casserole",
+   440
+  ],
+  [
+   "Fiesta Pasta Ranch Bowls",
+   580
+  ],
+  [
+   "Fajita Chicken Bowls",
+   225
+  ],
+  [
+   "High Protein Meal Prep with Steak and Potatoes",
+   610
+  ],
+  [
+   "High Protein Meal Prep",
+   460
+  ],
+  [
+   "High-Protein Burritos",
+   490
+  ],
+  [
+   "Chicken Cabbage Stir-Fry",
+   320
+  ],
+  [
+   "Beef Taco Bowls",
+   497
+  ],
+  [
+   "Cowboy Pasta Salad",
+   635
+  ],
+  [
+   "Mushroom Stuffed Chicken",
+   420
+  ],
+  [
+   "Medium heat shaved steak pasta parm bowl",
+   535
+  ],
+  [
+   "CREAMY CAJUN STEAK & PARMESAN POTATOES",
+   578
+  ],
+  [
+   "High Protein Bake",
+   440
+  ],
+  [
+   "Chicken Cordon Bleu Casserole",
+   550
+  ]
+ ],
+ "chapters": {
+  "Burritos & Wraps": [
+   [
+    "Barbecue Bacon Chicken Wraps",
+    "r-7c560c63",
+    8
+   ],
+   [
+    "Beefy Queso Burrito",
+    "r-cd71805d",
+    9
+   ],
+   [
+    "Big Kahuna Wrap",
+    "r-ff627413",
+    10
+   ],
+   [
+    "Big Mac Sheet Pan Crunch Wraps",
+    "r-994d22b0",
+    11
+   ],
+   [
+    "Big Mac\u2013Style Beef Wrap",
+    "r-3eae0938",
+    12
+   ],
+   [
+    "Buffalo Chicken Burritos",
+    "r-a358f7dd",
+    13
+   ],
+   [
+    "Burritos",
+    "r-ad0620f0",
+    14
+   ],
+   [
+    "Burritos For The Week",
+    "r-e1e9b77f",
+    15
+   ],
+   [
+    "Cheesy Beefy Burritos",
+    "r-3b200102",
+    16
+   ],
+   [
+    "Cheesy Dipping Burritos",
+    "r-5120fb91",
+    17
+   ],
+   [
+    "Cheesy Southwest Burrito",
+    "r-3d8f9ab7",
+    18
+   ],
+   [
+    "Chick Fil A Breakfast Burritos",
+    "r-1894a9e5",
+    19
+   ],
+   [
+    "Chicken Bacon Ranch Burritos",
+    "r-d35ea1b4",
+    20
+   ],
+   [
+    "Chicken Burrito Bowls",
+    "r-cd55ef6e",
+    21
+   ],
+   [
+    "Chicken Caesar Wrap",
+    "r-0585d3e7",
+    22
+   ],
+   [
+    "Chicken Lettuce Wraps",
+    "r-cad48c27",
+    23
+   ],
+   [
+    "Chicken Nacho Verde Burritos",
+    "r-964b0586",
+    24
+   ],
+   [
+    "Chicken Pesto Burritos",
+    "r-67fb4050",
+    25
+   ],
+   [
+    "Chipotle Ranch Chicken Burritos",
+    "r-16659bfd",
+    26
+   ],
+   [
+    "Cottage Cheese Wrap Recipe",
+    "r-7046049f",
+    27
+   ],
+   [
+    "Green Chilies Chicken Burrito",
+    "r-522138bf",
+    28
+   ],
+   [
+    "High Protein Cheesy Beef Stuffed Burritos",
+    "r-e7e524fe",
+    29
+   ],
+   [
+    "High-Protein Beef & Cheese Burritos",
+    "r-4c3e1443",
+    30
+   ],
+   [
+    "High-Protein Burritos",
+    "r-b6b26d2f",
+    31
+   ],
+   [
+    "High-Protein Burritos",
+    "r-0d75cd06",
+    32
+   ],
+   [
+    "Honey Chipotle Chicken Burritos",
+    "r-41286343",
+    33
+   ],
+   [
+    "Hot Honey Chicken Burrito",
+    "r-3ad8e1d9",
+    34
+   ],
+   [
+    "Lean Ground Beef Burritos",
+    "r-b23f51c4",
+    35
+   ],
+   [
+    "Mediterranean Blend Bacon Breakfast Burritos",
+    "r-d88032c9",
+    36
+   ],
+   [
+    "Nashville Hot Chicken Burritos",
+    "r-fad170fd",
+    37
+   ],
+   [
+    "Philly Cheesesteak Burritos",
+    "r-aca921fc",
+    38
+   ],
+   [
+    "Protein Grilled Cheese Burritos",
+    "r-04211a90",
+    39
+   ],
+   [
+    "Southwest Chicken Burritos",
+    "r-9b23852d",
+    40
+   ],
+   [
+    "Steak Cheddar Burritos",
+    "r-b4086035",
+    41
+   ],
+   [
+    "Steak Nacho Burritos",
+    "r-3f1bc884",
+    42
+   ]
+  ],
+  "Crockpot & Slow Cooker": [
+   [
+    "Alfredo Pesto Chicken Pasta",
+    "r-675bc1ff",
+    44
+   ],
+   [
+    "Angus Chuck Roast",
+    "r-9ec6db51",
+    45
+   ],
+   [
+    "Bang Bang Chicken Fried Rice (Makes 10 Meal Preps!)",
+    "r-d4aa7f36",
+    46
+   ],
+   [
+    "Bang Bang Chicken Fried Rice (Makes 10 Meal Preps!)",
+    "r-430cabca",
+    47
+   ],
+   [
+    "Blended Buffalo Chicken Pasta",
+    "r-c2703188",
+    48
+   ],
+   [
+    "Buffalo Chicken Hot Pockets",
+    "r-4f652497",
+    49
+   ],
+   [
+    "Buffalo Chicken Mac & Cheese",
+    "r-3859048d",
+    50
+   ],
+   [
+    "Chili Crisp Honey Chicken & Rice",
+    "r-20090bf1",
+    51
+   ],
+   [
+    "Creamy Buffalo Chicken & Rice",
+    "r-9e859f0d",
+    52
+   ],
+   [
+    "Creamy Rustic Chicken Stroganoff",
+    "r-078cacd2",
+    53
+   ],
+   [
+    "Crock Pot Chicken Enchilada",
+    "r-0835630e",
+    54
+   ],
+   [
+    "Crockpot Buffalo Chicken Pasta",
+    "r-28dafab7",
+    55
+   ],
+   [
+    "Crockpot Chicken Pasta Meal",
+    "r-1564d663",
+    56
+   ],
+   [
+    "Crockpot Chicken Pot Pie",
+    "r-6eb7fa20",
+    57
+   ],
+   [
+    "Crockpot Marry Me Chicken Pasta",
+    "r-013d4c2b",
+    58
+   ],
+   [
+    "Crockpot Pork Carnitas",
+    "r-068b9c05",
+    59
+   ],
+   [
+    "Crockpot Southwest Chicken Bowls",
+    "r-05f76ab1",
+    60
+   ],
+   [
+    "Crockpot White Chicken Chili",
+    "r-2f482111",
+    61
+   ],
+   [
+    "French Onion Chicken Pasta",
+    "r-2f84bb13",
+    62
+   ],
+   [
+    "High Protein Chicken Fajita Enchilada Pasta Meal Prep",
+    "r-82d03de0",
+    63
+   ],
+   [
+    "Honey Garlic Beef, Broccoli & Rice",
+    "r-4eaa552f",
+    64
+   ],
+   [
+    "Lemon Garlic Chicken, Spinach & Rice",
+    "r-44a7954f",
+    65
+   ],
+   [
+    "Marry Me Chicken & Rice",
+    "r-3d844e3b",
+    66
+   ],
+   [
+    "Orange Chicken Bowls",
+    "r-eca70ff2",
+    67
+   ],
+   [
+    "Ranch Crack Chicken Bowls",
+    "r-3ef1be19",
+    68
+   ],
+   [
+    "Salsa Verde Chicken & Rice",
+    "r-437af31d",
+    69
+   ],
+   [
+    "Salsa Verde Pork Tacos",
+    "r-539754c3",
+    70
+   ],
+   [
+    "Slow Cooker Beef and Broccoli Bowls",
+    "r-aff53a20",
+    71
+   ],
+   [
+    "Slow Cooker Cabbage",
+    "r-e9a67132",
+    72
+   ],
+   [
+    "Slow Cooker Creamy Chicken Stroganoff",
+    "r-58c418ed",
+    73
+   ],
+   [
+    "Southern Hash Browns",
+    "r-1b7ee222",
+    74
+   ],
+   [
+    "Spicy Chicken Enchilada Pasta",
+    "r-04aba776",
+    75
+   ],
+   [
+    "Steak Fried Rice",
+    "r-723d6309",
+    76
+   ],
+   [
+    "Sweet Heat Chicken & Rice",
+    "r-4fc61591",
+    77
+   ],
+   [
+    "Thai Peanut Chicken Pasta",
+    "r-98bc41a0",
+    78
+   ]
+  ],
+  "High-Protein Meals": [
+   [
+    "51g of Protein and Tastes Like Enchiladas? Say Less",
+    "r-07b74120",
+    80
+   ],
+   [
+    "Airfried Salmon + Cucumber Protein Salad",
+    "r-de36348f",
+    81
+   ],
+   [
+    "Blueberry Protein Donuts",
+    "r-d308e5c9",
+    82
+   ],
+   [
+    "Buffalo Chicken Mac & Cheese (High Protein)",
+    "r-57ad1a61",
+    83
+   ],
+   [
+    "Chicken Protein Patties",
+    "r-b50fceaa",
+    84
+   ],
+   [
+    "Chicken Salad with 29g Protein and Only 172 Calories Per Cup",
+    "r-d2e2bb59",
+    85
+   ],
+   [
+    "Chocolate Protein Lava Mug Cake",
+    "r-2e56877c",
+    86
+   ],
+   [
+    "Cottage Cheese Breakfast Casserole",
+    "r-770d70fa",
+    87
+   ],
+   [
+    "Cottage Cheese Chocolate Mousse",
+    "r-e6604f7d",
+    88
+   ],
+   [
+    "Cottage Cheese Crisps",
+    "r-bb58fb11",
+    89
+   ],
+   [
+    "Creamy Chicken Potato Protein Bowl",
+    "r-82501c04",
+    90
+   ],
+   [
+    "Creamy Chicken with Cottage Cheese and Parmesan",
+    "r-94a03682",
+    91
+   ],
+   [
+    "Crispy Broccoli Cheddar Stuffed High Protein Hot Pocket",
+    "r-2878e9e8",
+    92
+   ],
+   [
+    "Firecracker Chicken Cottage Cheese Tortilla Lasagna",
+    "r-16f05c5c",
+    93
+   ],
+   [
+    "Fluffy Bodybuilders Cotton Candy Dessert",
+    "r-0966bd26",
+    94
+   ],
+   [
+    "High Protein Bake",
+    "r-55b27f10",
+    95
+   ],
+   [
+    "High Protein Beef Bolognese",
+    "r-bf404c4f",
+    96
+   ],
+   [
+    "High Protein Beefy Fried Rice",
+    "r-99322fb8",
+    97
+   ],
+   [
+    "High Protein Blueberry Cheesecake Squares",
+    "r-dadade18",
+    98
+   ],
+   [
+    "High Protein Calzone",
+    "r-a4f89f73",
+    99
+   ],
+   [
+    "High Protein Chicken Rice",
+    "r-7f3d1c57",
+    100
+   ],
+   [
+    "High Protein Chicken Tenders",
+    "r-9fb52be1",
+    101
+   ],
+   [
+    "High Protein Honey BBQ Chicken Mac & Cheese",
+    "r-561a1f97",
+    102
+   ],
+   [
+    "High Protein Lasagna Bowl, with Cottage Cheese & Lean Beef",
+    "r-3f9e957b",
+    103
+   ],
+   [
+    "High Protein Low Carb Lasagna",
+    "r-ba7c8940",
+    104
+   ],
+   [
+    "High Protein Meal Prep",
+    "r-ca64cdab",
+    105
+   ],
+   [
+    "High Protein Meal Prep with Steak and Potatoes",
+    "r-fba08153",
+    106
+   ],
+   [
+    "High Protein Orange Chicken",
+    "r-63aacec3",
+    107
+   ],
+   [
+    "High Protein Pepperoni Pizza",
+    "r-1ace3d50",
+    108
+   ],
+   [
+    "High Protein Pizza Casserole",
+    "r-4bf07f67",
+    109
+   ],
+   [
+    "High Protein Taco Bowl",
+    "r-5de89980",
+    110
+   ],
+   [
+    "High Protein Turkey Bake",
+    "r-536e5a7d",
+    111
+   ],
+   [
+    "High-Protein Beef Baked Enchiladas",
+    "r-7a5263f9",
+    112
+   ],
+   [
+    "High-Protein Beef Bowl",
+    "r-1a7442ba",
+    113
+   ],
+   [
+    "High-Protein BUTTER CHICKEN, with RICE",
+    "r-71edae36",
+    114
+   ],
+   [
+    "High-protein Hamburger Helper",
+    "r-98274e47",
+    115
+   ],
+   [
+    "Mississippi Muscle Bowls",
+    "r-feb5e118",
+    116
+   ],
+   [
+    "Muscle Building Dinner",
+    "r-3bb70a7e",
+    117
+   ],
+   [
+    "One Dish Creamy Salsa Chicken with Some Awesome Macros 35g of Protein | 325 Calories",
+    "r-441c5d0d",
+    118
+   ],
+   [
+    "Protein Garlic Parmesan Pasta",
+    "r-5ccdc0dd",
+    119
+   ],
+   [
+    "Protein Pasta Bake",
+    "r-a9a95e38",
+    120
+   ],
+   [
+    "Protein Pasta with Shaved Ribeye and Cottage Cheese Sauce",
+    "r-303ded69",
+    121
+   ],
+   [
+    "Pumpkin Protein Cheesecake",
+    "r-128c2c87",
+    122
+   ],
+   [
+    "Spinach and Cheese Calzone (High AF Protein)",
+    "r-1c549d81",
+    123
+   ],
+   [
+    "Sticky Orange Chicken Protein Bowl",
+    "r-32d9d0d6",
+    124
+   ],
+   [
+    "The Best Muscle Building Chicken Sandwich",
+    "r-f65072cd",
+    125
+   ],
+   [
+    "Vanilla Protein Cheesecake Cups",
+    "r-ec0cfced",
+    126
+   ]
+  ],
+  "Chicken": [
+   [
+    "Bacon Chicken Crack Bowls",
+    "r-a068d88c",
+    128
+   ],
+   [
+    "Bacon-Wrapped Pickle Chicken",
+    "r-b1bda31b",
+    129
+   ],
+   [
+    "Bang Bang Chicken Bakes",
+    "r-24caf5de",
+    130
+   ],
+   [
+    "BBQ Chicken Bake",
+    "r-bca1700d",
+    131
+   ],
+   [
+    "Best Chicken Dinner",
+    "r-7d4775e9",
+    132
+   ],
+   [
+    "Bocconcini di Pollo al Limone",
+    "r-b0e02741",
+    133
+   ],
+   [
+    "Buffalo Chicken Bowls",
+    "r-fdbf55ec",
+    134
+   ],
+   [
+    "Buffalo Chicken Bowls",
+    "r-0a1f021b",
+    135
+   ],
+   [
+    "Bundt Pan Chicken",
+    "r-e5c3104f",
+    136
+   ],
+   [
+    "Butter Chicken",
+    "r-2e93c470",
+    137
+   ],
+   [
+    "Cheesy Asparagus Stuffed Chicken",
+    "r-35249100",
+    138
+   ],
+   [
+    "Cheesy Garlic Chicken Rolls",
+    "r-b0a72c0c",
+    139
+   ],
+   [
+    "Cheesy Honey Mustard and Onion Chicken",
+    "r-5827fba4",
+    140
+   ],
+   [
+    "Chicken and Cheese Bake",
+    "r-d05db24c",
+    141
+   ],
+   [
+    "Chicken Au Poivre",
+    "r-26ac7ae8",
+    142
+   ],
+   [
+    "Chicken Bacon Fried Rice",
+    "r-33252184",
+    143
+   ],
+   [
+    "Chicken Bacon Parm Bowls",
+    "r-0cbb56b6",
+    144
+   ],
+   [
+    "Chicken Bacon Ranch Potato Bowl",
+    "r-a8448551",
+    145
+   ],
+   [
+    "Chicken Breast with Brie and Cranberry Sauce",
+    "r-169b4e2a",
+    146
+   ],
+   [
+    "Chicken Cabbage Stir-Fry",
+    "r-b355af57",
+    147
+   ],
+   [
+    "Chicken Cordon Bleu Casserole",
+    "r-16db24b7",
+    148
+   ],
+   [
+    "Chicken Dauphinoise",
+    "r-aec0d904",
+    149
+   ],
+   [
+    "Chicken Pesto Bakes",
+    "r-35789ccb",
+    150
+   ],
+   [
+    "Chicken Philly Cheesesteak",
+    "r-618b0e8a",
+    151
+   ],
+   [
+    "Chicken Spinach Mushroom Dish",
+    "r-011e4d43",
+    152
+   ],
+   [
+    "Chicken Thighs with Bacon, Mushrooms and Baby Potatoes",
+    "r-3b67f713",
+    153
+   ],
+   [
+    "Chicken Thighs with Creamy Mustard Sauce",
+    "r-067880f3",
+    154
+   ],
+   [
+    "Chipotle Honey Chicken",
+    "r-4b76e0a7",
+    155
+   ],
+   [
+    "Cranberry Balsamic Chicken",
+    "r-0994903e",
+    156
+   ],
+   [
+    "Creamy Chicken au Poivre Recipe",
+    "r-8827b694",
+    157
+   ],
+   [
+    "Creamy Chicken Bacon Casserole",
+    "r-c5e5cda6",
+    158
+   ],
+   [
+    "Creamy Chipotle Chicken & Potatoes",
+    "r-db84af84",
+    159
+   ],
+   [
+    "Creamy Garlic Chicken",
+    "r-303c65a6",
+    160
+   ],
+   [
+    "Creamy Spinach Artichoke Chicken with Rice",
+    "r-54a11c04",
+    161
+   ],
+   [
+    "Creamy Tuscan Chicken",
+    "r-27a9d104",
+    162
+   ],
+   [
+    "Crispy Honey Lime Chicken",
+    "r-88295662",
+    163
+   ],
+   [
+    "Crispy Lemon Chicken",
+    "r-b9e7827c",
+    164
+   ],
+   [
+    "Dump & Bake Cheesy Garlic Chicken & Broccoli Rice",
+    "r-5123dec0",
+    165
+   ],
+   [
+    "French Onion Chicken Bake",
+    "r-e80687ba",
+    166
+   ],
+   [
+    "Funeral Chicken and Potato Casserole",
+    "r-41a14496",
+    167
+   ],
+   [
+    "Garlic Parmesan Chicken Bites (Air Fryer Crack)",
+    "r-66a91193",
+    168
+   ],
+   [
+    "Garlic Parmesan Chicken Tenders",
+    "r-612a049e",
+    169
+   ],
+   [
+    "Greek Chicken and Lemon Rice (30 Minutes, One-Pot)",
+    "r-ed32d286",
+    170
+   ],
+   [
+    "Greek Lemon Chicken And Potatoes",
+    "r-46cded21",
+    171
+   ],
+   [
+    "Ground Chicken Nuggets with Garlic Parmesan Sauce",
+    "r-09abd628",
+    172
+   ],
+   [
+    "Hawaiian BBQ Chicken and Pineapple Foil Packets",
+    "r-c52e8561",
+    173
+   ],
+   [
+    "Healthy Bang Bang Chicken with Veggies",
+    "r-94ae6e8a",
+    174
+   ],
+   [
+    "Honey Butter Garlic Chicken",
+    "r-b7910596",
+    175
+   ],
+   [
+    "Honey Garlic Ground Chicken Rice Bowl",
+    "r-e22faf02",
+    176
+   ],
+   [
+    "Honey Sesame Chicken Rice",
+    "r-6719e418",
+    177
+   ],
+   [
+    "Hot Honey Chicken Tenders",
+    "r-c7affd84",
+    178
+   ],
+   [
+    "I Made a Couple Changes to Save Time and Added Beans for a Fiber Boost. But This One Is Great",
+    "r-c0f09ec5",
+    179
+   ],
+   [
+    "Keto Chicken Cordon Blue",
+    "r-988c3dc8",
+    180
+   ],
+   [
+    "Keto Pesto Chicken",
+    "r-5359d807",
+    181
+   ],
+   [
+    "Korean Chicken Fried Rice",
+    "r-45cf2b87",
+    182
+   ],
+   [
+    "Lemon Garlic Chicken",
+    "r-97c25c1c",
+    183
+   ],
+   [
+    "Lemon Pepper Chicken Bowl",
+    "r-2ace9a48",
+    184
+   ],
+   [
+    "Lemon Pepper Chicken Thighs",
+    "r-cae9d55c",
+    185
+   ],
+   [
+    "Lemon Yogurt Chicken",
+    "r-a2bc9fb6",
+    186
+   ],
+   [
+    "Loaf Pan Chicken Shawarma",
+    "r-567440bd",
+    187
+   ],
+   [
+    "Low-Carb Chicken Fries",
+    "r-ab1c3aca",
+    188
+   ],
+   [
+    "Make This Once Per Week",
+    "r-2a9b60a1",
+    189
+   ],
+   [
+    "Mediterranean Chicken & Potatoes",
+    "r-784bbef4",
+    190
+   ],
+   [
+    "Mozzarella-Stuffed Chicken",
+    "r-7987c897",
+    191
+   ],
+   [
+    "Mushroom Stuffed Chicken",
+    "r-97e3e235",
+    192
+   ],
+   [
+    "Nashville Hot Chicken Rice Bowl",
+    "r-e04e25fa",
+    193
+   ],
+   [
+    "One Pan Chicken Parmesan Cauliflower Steaks",
+    "r-06a7f855",
+    194
+   ],
+   [
+    "One Pan Garlic and Sage Chicken Thighs and Rice",
+    "r-4937105a",
+    195
+   ],
+   [
+    "One-Pan Chicken Pot Pie",
+    "r-84c76339",
+    196
+   ],
+   [
+    "Parmesan Chicken Donuts",
+    "r-b7ff276a",
+    197
+   ],
+   [
+    "Pineapple Teriyaki Chicken",
+    "r-348bea5f",
+    198
+   ],
+   [
+    "Pomegranate Glazed Chicken with Lemon Parsley Rice",
+    "r-f1669106",
+    199
+   ],
+   [
+    "Sesame Chicken Bowl",
+    "r-fc007d17",
+    200
+   ],
+   [
+    "Shredded Chicken Meal Prep 3 Ways",
+    "r-9a0e8fda",
+    201
+   ],
+   [
+    "Spatchcocked Chicken with Creamy Peppercorn Sauce",
+    "r-d6be4361",
+    202
+   ],
+   [
+    "Spicy Honey Garlic Bowl",
+    "r-6ebc9f21",
+    203
+   ],
+   [
+    "Sticky Honey Soy Chicken",
+    "r-42a0c387",
+    204
+   ],
+   [
+    "Tandoori Chicken with Yogurt Sauce",
+    "r-c839c6d5",
+    205
+   ],
+   [
+    "Three-Ingredient Chicken Nuggets",
+    "r-23660249",
+    206
+   ],
+   [
+    "Tuscan Chicken Bake",
+    "r-628d6ec1",
+    207
+   ],
+   [
+    "Tuscan Chicken Rice",
+    "r-e6315fc0",
+    208
+   ],
+   [
+    "Unstuffed Buffalo Chicken Peppers",
+    "r-b287887b",
+    209
+   ]
+  ],
+  "Beef & Turkey": [
+   [
+    "Animal Style Burger Bowls",
+    "r-740c099d",
+    211
+   ],
+   [
+    "Anna Garden's Famous Meatloaf",
+    "r-f42b45c4",
+    212
+   ],
+   [
+    "BBQ Bacon Potato Bowls",
+    "r-f9afa2ed",
+    213
+   ],
+   [
+    "Big Mac Casserole",
+    "r-030b3996",
+    214
+   ],
+   [
+    "Braised Short Ribs",
+    "r-d7d8b159",
+    215
+   ],
+   [
+    "Cheese Steak Pizza Bowls",
+    "r-a863372d",
+    216
+   ],
+   [
+    "Creamy Cajun Steak & Parmesan Potatoes",
+    "r-6e382046",
+    217
+   ],
+   [
+    "Delicious Beef and Potato Bowl",
+    "r-ef52b6c7",
+    218
+   ],
+   [
+    "Fall-Apart Chuck Roast & Creamy Mashed Potatoes",
+    "r-4394b566",
+    219
+   ],
+   [
+    "French Onion Meatball Skillet",
+    "r-ab5785d5",
+    220
+   ],
+   [
+    "Garlic Butter Steak Bites",
+    "r-28fdbd20",
+    221
+   ],
+   [
+    "Garlic Herb Steak Bowls",
+    "r-85ad3e5a",
+    222
+   ],
+   [
+    "Hot Honey Beef Bowls",
+    "r-961ab3b6",
+    223
+   ],
+   [
+    "In-N-Out",
+    "r-11acf7c7",
+    224
+   ],
+   [
+    "Keto Shepherd's Pie",
+    "r-1eeb5395",
+    225
+   ],
+   [
+    "Kiss My Balsamic Steak Pan",
+    "r-eaeed2b1",
+    226
+   ],
+   [
+    "Korean Beef Fried Rice Bowl",
+    "r-faf4b163",
+    227
+   ],
+   [
+    "Loaded Philly Cheesesteak Bowl",
+    "r-d5bf6014",
+    228
+   ],
+   [
+    "Mediterranean Eggplant Pocket Bake",
+    "r-8136ab30",
+    229
+   ],
+   [
+    "Mongolian Beef Rice",
+    "r-ad4c789c",
+    230
+   ],
+   [
+    "Philly Cheesesteak Bowls",
+    "r-cb300eda",
+    231
+   ],
+   [
+    "Philly Cheesesteak Bowls",
+    "r-7a87ead2",
+    232
+   ],
+   [
+    "Philly Cheesesteak Bowls",
+    "r-7812022e",
+    233
+   ],
+   [
+    "Philly Cheesesteak Casserole",
+    "r-394fab82",
+    234
+   ],
+   [
+    "PRIME RIB Garlic & Herb Crust",
+    "r-f1c7e4fc",
+    235
+   ],
+   [
+    "Sheet Pan Beef Kebabs",
+    "r-2b20de63",
+    236
+   ],
+   [
+    "Simple Beef Bake",
+    "r-4f8c102a",
+    237
+   ],
+   [
+    "Spicy Garlic Beef Bowl",
+    "r-32fa37af",
+    238
+   ],
+   [
+    "Teriyaki Beef Bowls",
+    "r-333528df",
+    239
+   ],
+   [
+    "The Best Mongolian Beef",
+    "r-63951417",
+    240
+   ],
+   [
+    "Turkey Korean-ish Bowls",
+    "r-7faf088d",
+    241
+   ]
+  ],
+  "Pork": [
+   [
+    "Apple Cider Pork Tenderloin, Christmas Eve Supper",
+    "r-cc723810",
+    243
+   ],
+   [
+    "Keto Pork Chops",
+    "r-db09afd7",
+    244
+   ],
+   [
+    "Pork au Poivre",
+    "r-88fe33ae",
+    245
+   ],
+   [
+    "Pork Chops with Onion Gravy and Mashed Potatoes",
+    "r-cbdd3b04",
+    246
+   ],
+   [
+    "Sweet & Spicy Pork Bowls",
+    "r-20f599d3",
+    247
+   ]
+  ],
+  "Seafood": [
+   [
+    "Baked Cod with Peppers",
+    "r-4078a462",
+    249
+   ],
+   [
+    "Baked Italian Cod",
+    "r-2c7f00b7",
+    250
+   ],
+   [
+    "Bang Bang Salmon Bites",
+    "r-2bb96498",
+    251
+   ],
+   [
+    "Creamy Garlic Butter Salmon",
+    "r-838b44bb",
+    252
+   ],
+   [
+    "Creamy Tucson Shrimp",
+    "r-253dd829",
+    253
+   ],
+   [
+    "Garlic Butter Cod, with Potatoes",
+    "r-e0a1702f",
+    254
+   ],
+   [
+    "Garlic Butter Shrimp Asparagus",
+    "r-18ba415e",
+    255
+   ],
+   [
+    "Grilled Surf & Turf",
+    "r-a829ca59",
+    256
+   ],
+   [
+    "Honey Soy Glazed Salmon Bowl",
+    "r-0e4e47bb",
+    257
+   ],
+   [
+    "Lemon Garlic Butter Cod",
+    "r-031e72f1",
+    258
+   ],
+   [
+    "Maple Pecan Salmon",
+    "r-544289c6",
+    259
+   ],
+   [
+    "Mediterranean Salmon Recipe",
+    "r-2c11e9f6",
+    260
+   ],
+   [
+    "Steak and Seafood Skillet",
+    "r-c2ff9149",
+    261
+   ]
+  ],
+  "Tacos, Bowls & Tex-Mex": [
+   [
+    "Baked Chicken Enchilada Bowls",
+    "r-dee14a5b",
+    263
+   ],
+   [
+    "Beef Taco Bowls",
+    "r-b06ca08d",
+    264
+   ],
+   [
+    "Big Mac Smash Tacos",
+    "r-313c661a",
+    265
+   ],
+   [
+    "Cheesy Mexican Keto Taco Casserole",
+    "r-59c7b74a",
+    266
+   ],
+   [
+    "Cheesy Nacho Bowls",
+    "r-cd754a34",
+    267
+   ],
+   [
+    "Chipotle Chicken Bowl with Black Bean & Corn Salsa",
+    "r-093005db",
+    268
+   ],
+   [
+    "Chipotle Taco Beef & Sweet Potato Bowls",
+    "r-39f803e6",
+    269
+   ],
+   [
+    "Creamy Taco Beef & Rice Bowls",
+    "r-4e770c0e",
+    270
+   ],
+   [
+    "Crispy Beef Tacos",
+    "r-5c934be7",
+    271
+   ],
+   [
+    "Crispy In-N-Out Taquitos",
+    "r-7cf2af60",
+    272
+   ],
+   [
+    "Dirty Southwest Bowl",
+    "r-14f279b1",
+    273
+   ],
+   [
+    "Fajita Chicken Bowls",
+    "r-8f333a8b",
+    274
+   ],
+   [
+    "Honey Chipotle Bowls",
+    "r-0782e2b7",
+    275
+   ],
+   [
+    "Honey Garlic Chipotle Chicken Bowls",
+    "r-5d06868d",
+    276
+   ],
+   [
+    "Loaded Nacho Bowls",
+    "r-8acda530",
+    277
+   ],
+   [
+    "Loaded Taco Cabbage Steaks",
+    "r-b3d7a06e",
+    278
+   ],
+   [
+    "Mexican Shrimp Tacos",
+    "r-dbfb1a6f",
+    279
+   ],
+   [
+    "One Pan Taco Skillet",
+    "r-a890199c",
+    280
+   ],
+   [
+    "Pollo Asado Quesadilla",
+    "r-e6ac0bd9",
+    281
+   ],
+   [
+    "Power Chicken Fajita Bowls",
+    "r-0be631c8",
+    282
+   ],
+   [
+    "Secret Diet Meal",
+    "r-2197b56b",
+    283
+   ],
+   [
+    "Silver Dollar Smash Tacos",
+    "r-776c2694",
+    284
+   ],
+   [
+    "Smashed Chicken Parm Tacos with Caprese Salsa",
+    "r-0b926147",
+    285
+   ],
+   [
+    "Street Corn Chicken Rice Bowls",
+    "r-a07449b6",
+    286
+   ],
+   [
+    "Street Corn Sweet Potato Bowls",
+    "r-d5218fd6",
+    287
+   ],
+   [
+    "Street Corn Sweet Potato Bowls",
+    "r-663d5dc8",
+    288
+   ],
+   [
+    "Taco Bowls",
+    "r-a76fdf9b",
+    289
+   ],
+   [
+    "Taco Mac & Cheese Meal Prep",
+    "r-47324bac",
+    290
+   ],
+   [
+    "Turkey Taco Sweet Potato Bowl",
+    "r-42188110",
+    291
+   ]
+  ],
+  "Pasta & Noodles": [
+   [
+    "1 Ingredient Pasta",
+    "r-eaf31b71",
+    293
+   ],
+   [
+    "BBQ Chicken Mac Bowl",
+    "r-3e5a6b89",
+    294
+   ],
+   [
+    "Buffalo Ranch Pasta",
+    "r-6a876c6b",
+    295
+   ],
+   [
+    "Cajun Chicken Alfredo",
+    "r-8c1f3730",
+    296
+   ],
+   [
+    "Caramelized Onion Pasta",
+    "r-77b7f3d6",
+    297
+   ],
+   [
+    "Cheesy Beef Alfredo Bowl",
+    "r-54200f58",
+    298
+   ],
+   [
+    "Cheesy Beef Pasta Skillet",
+    "r-e1bf9ddd",
+    299
+   ],
+   [
+    "Chicken Farfalle with Boursin and Sun-Dried Tomato Oil",
+    "r-4d0c4168",
+    300
+   ],
+   [
+    "Chicken Farfalle with Sun-Dried Tomatoes",
+    "r-2a29c57b",
+    301
+   ],
+   [
+    "Chicken Gnocchi Skillet",
+    "r-2261b6a7",
+    302
+   ],
+   [
+    "Chicken Pesto Meatballs with a Creamy Orzo",
+    "r-20aa48f5",
+    303
+   ],
+   [
+    "Chicken Piccata with Orzo Bake",
+    "r-ec3772e8",
+    304
+   ],
+   [
+    "Chili Cheese Pasta",
+    "r-1607a6c1",
+    305
+   ],
+   [
+    "Creamy Butternut Squash Pasta",
+    "r-e4518ce6",
+    306
+   ],
+   [
+    "Creamy Cajun Chicken Pasta",
+    "r-f5cbaad0",
+    307
+   ],
+   [
+    "Creamy Parmesan Chicken Gnocchi",
+    "r-51d577e3",
+    308
+   ],
+   [
+    "Creamy Tomato Chicken Gnocchi",
+    "r-2a5ec8da",
+    309
+   ],
+   [
+    "Fiesta Pasta Ranch Bowls",
+    "r-7033aa7b",
+    310
+   ],
+   [
+    "French Onion Beef Pasta",
+    "r-d530ce1e",
+    311
+   ],
+   [
+    "Fresh Pasta, Ready Fast",
+    "r-341a8d0b",
+    312
+   ],
+   [
+    "Garlic Shrimp Orzo",
+    "r-496965c6",
+    313
+   ],
+   [
+    "Greek Chicken Orzo Bake",
+    "r-57b3c1dc",
+    314
+   ],
+   [
+    "Greek Ranch Chicken + Lemony Orzo",
+    "r-cd6ef4f7",
+    315
+   ],
+   [
+    "Honey Chipotle Alfredo",
+    "r-a4c2ae57",
+    316
+   ],
+   [
+    "Honey Chipotle Mac & Cheese",
+    "r-530377ad",
+    317
+   ],
+   [
+    "Honey Garlic Chicken Noodles",
+    "r-4b399be0",
+    318
+   ],
+   [
+    "Honey Garlic Chicken Orzo",
+    "r-1c5b2088",
+    319
+   ],
+   [
+    "Jumbo Shells with Chicken Alfredo",
+    "r-5216d83d",
+    320
+   ],
+   [
+    "Korean Fried Chicken Mac",
+    "r-b1a7fa39",
+    321
+   ],
+   [
+    "Korean Fried Chicken Mac",
+    "r-293e2efa",
+    322
+   ],
+   [
+    "Lasagna Gnocchi",
+    "r-f3d3d23f",
+    323
+   ],
+   [
+    "Lemon Parm Chicken Orzo",
+    "r-4482ea05",
+    324
+   ],
+   [
+    "Marry Me Chicken Pasta",
+    "r-a3afa1cf",
+    325
+   ],
+   [
+    "Medium Heat Shaved Steak Pasta Parm Bowl",
+    "r-82300f00",
+    326
+   ],
+   [
+    "One Pan Chicken and Zucchini Orzo",
+    "r-07e9789e",
+    327
+   ],
+   [
+    "Orange Chicken Chow Mein",
+    "r-4ff2b2af",
+    328
+   ],
+   [
+    "Pepperoni Pizza Pasta",
+    "r-de5fb5a8",
+    329
+   ],
+   [
+    "Pepperoni Pizza Pasta",
+    "r-1f1491d8",
+    330
+   ],
+   [
+    "Philly Cheesesteak Pasta",
+    "r-15d951f0",
+    331
+   ],
+   [
+    "Rigatoni with Chicken, Pesto, and Burrata",
+    "r-2141c6c7",
+    332
+   ],
+   [
+    "Tuscan Chicken Gnocchi",
+    "r-d98ab825",
+    333
+   ],
+   [
+    "Tuscan Chicken Orzo",
+    "r-ae375d6a",
+    334
+   ],
+   [
+    "Viral Dirty Spaghetti Recipe",
+    "r-8b3abeb4",
+    335
+   ]
+  ],
+  "Pizza, Sandwiches & Handhelds": [
+   [
+    "Bang Bang Chicken Sliders",
+    "r-0270261f",
+    337
+   ],
+   [
+    "Buffalo Chicken Crust Pizza",
+    "r-f34bb5a2",
+    338
+   ],
+   [
+    "Buffalo Chicken Freezer Pizzas",
+    "r-f7c2e0e4",
+    339
+   ],
+   [
+    "Cabbage Bread Sandwich",
+    "r-497ba5f8",
+    340
+   ],
+   [
+    "Cheeseburger Wellington",
+    "r-9b9f9338",
+    341
+   ],
+   [
+    "Cheesy Pepperoni Pizza Rolls",
+    "r-9d9a7a88",
+    342
+   ],
+   [
+    "Chicken Bacon Buffalo Hot Pockets",
+    "r-00f460ba",
+    343
+   ],
+   [
+    "Chicken Bacon Ranch Pockets",
+    "r-c82e9324",
+    344
+   ],
+   [
+    "Chicken Crust Calzone",
+    "r-9a452eb1",
+    345
+   ],
+   [
+    "Copycat In-N-Out Dutchman",
+    "r-81594f91",
+    346
+   ],
+   [
+    "Easy Greek Style Gyros",
+    "r-e0d65ffe",
+    347
+   ],
+   [
+    "Flying Dutchman (Jumbo Style)",
+    "r-35869d19",
+    348
+   ],
+   [
+    "Grilled Cheese Pizza Rolls",
+    "r-e6196d6c",
+    349
+   ],
+   [
+    "Kiss My Pizza Bowl (No Crust, No Regrets)",
+    "r-36348af4",
+    350
+   ],
+   [
+    "Low Carb Reubens",
+    "r-092d43df",
+    351
+   ],
+   [
+    "Margarita Pizza Bowls",
+    "r-d33d0b76",
+    352
+   ],
+   [
+    "Mexican Pizzas",
+    "r-8f61f784",
+    353
+   ],
+   [
+    "Philly Cheesesteak Rolls",
+    "r-81353011",
+    354
+   ],
+   [
+    "Pizza Quesadilla",
+    "r-020ff793",
+    355
+   ],
+   [
+    "Pizza Rolls",
+    "r-9955d220",
+    356
+   ],
+   [
+    "Sheet Pan Pizza Potato Bowls",
+    "r-2cf7bf01",
+    357
+   ],
+   [
+    "Stuffed Crust Pizza",
+    "r-68bd4a51",
+    358
+   ],
+   [
+    "Tuna Sliders",
+    "r-cc1e052c",
+    359
+   ]
+  ],
+  "Salads": [
+   [
+    "Big Mac Salad",
+    "r-d800f138",
+    361
+   ],
+   [
+    "Carrot-and-Cabbage Salad",
+    "r-2b3eefd0",
+    362
+   ],
+   [
+    "Chicken Salad Bowl",
+    "r-a42d86a9",
+    363
+   ],
+   [
+    "Chipotle Chicken Dense Bean Salad (Big Back Friendly)",
+    "r-db61b6c1",
+    364
+   ],
+   [
+    "Cowboy Pasta Salad",
+    "r-9e394af6",
+    365
+   ],
+   [
+    "Cowboy Pasta Salad",
+    "r-64ad07da",
+    366
+   ],
+   [
+    "Cucumber Salad with Spicy Peanut Dressing",
+    "r-7691c56c",
+    367
+   ],
+   [
+    "Fresh Avocado Chicken Salad",
+    "r-8a7b1838",
+    368
+   ],
+   [
+    "Greek Feta Salad",
+    "r-c4016a32",
+    369
+   ],
+   [
+    "MELANIEM Greek Pasta Salad Meal Prep",
+    "r-430c780c",
+    370
+   ],
+   [
+    "Mexican Chicken Corn Salad",
+    "r-442c2f66",
+    371
+   ],
+   [
+    "Pearl Barley Salad",
+    "r-b4f70d93",
+    372
+   ],
+   [
+    "Strawberry Cucumber Salad",
+    "r-95b48c7b",
+    373
+   ],
+   [
+    "Street Taco Chicken Salad",
+    "r-641d5a11",
+    374
+   ],
+   [
+    "Summer Salt, Sea Breeze, Sweet Simplicity",
+    "r-5a984c24",
+    375
+   ],
+   [
+    "Winter Pear Salad With Maple Vinaigrette",
+    "r-ea144451",
+    376
+   ]
+  ],
+  "Soups, Stews & Chili": [
+   [
+    "Beef & Mushroom Barley Soup",
+    "r-7c0db3c9",
+    378
+   ],
+   [
+    "Butternut Squash & Turkey Sausage Soup",
+    "r-717ec384",
+    379
+   ],
+   [
+    "Cabbage Roll Soup",
+    "r-8345d54e",
+    380
+   ],
+   [
+    "Creamy Roasted Tomato Soup",
+    "r-44398dae",
+    381
+   ],
+   [
+    "Creamy Tortellini Soup with Chicken Sausage",
+    "r-9431d611",
+    382
+   ],
+   [
+    "Deconstructed Wonton Soup",
+    "r-b4aea57e",
+    383
+   ],
+   [
+    "Red Wine Beef Barley Soup",
+    "r-44ed785e",
+    384
+   ]
+  ],
+  "Sides, Veggies & Appetizers": [
+   [
+    "Baked Cauliflower Gruy\u00e8re",
+    "r-f7bd336b",
+    386
+   ],
+   [
+    "Cabbage Cooking Trick",
+    "r-ae7fda38",
+    387
+   ],
+   [
+    "Cheesy Garlic Cloud Bread",
+    "r-73299bef",
+    388
+   ],
+   [
+    "Cheesy Keto Snack",
+    "r-fee750ac",
+    389
+   ],
+   [
+    "Cottage Cheese Taco Dip",
+    "r-9a36286b",
+    390
+   ],
+   [
+    "Cranberry Brie Bites, Christmas Eve Supper",
+    "r-e02eaf13",
+    391
+   ],
+   [
+    "Cranberry Orange Relish with Whipped Feta and Pita",
+    "r-2644e858",
+    392
+   ],
+   [
+    "Garlic Parmesan Pull-Apart Bread, Christmas Eve Supper",
+    "r-908c8f28",
+    393
+   ],
+   [
+    "High Protein Ranch Dip",
+    "r-9e30ca87",
+    394
+   ],
+   [
+    "Keto Zucchini Casserole",
+    "r-d0bedeaf",
+    395
+   ],
+   [
+    "Low Carb Dumplings",
+    "r-5a0af162",
+    396
+   ],
+   [
+    "Maple Roasted Carrots With Butter & Thyme",
+    "r-9c2a74e4",
+    397
+   ],
+   [
+    "Roasted Honey-Paprika Cauliflower",
+    "r-19fec5a9",
+    398
+   ],
+   [
+    "Viral Onion Rings",
+    "r-4845358f",
+    399
+   ],
+   [
+    "Zucchini Sticks",
+    "r-7d820bb7",
+    400
+   ]
+  ],
+  "Sauces, Dressings & Marinades": [
+   [
+    "Chilli Lime Chicken Marinade with Coconut Crusted Crispy Potatoes and Fresh Mango Salsa",
+    "r-8d5bd768",
+    402
+   ],
+   [
+    "Cowboy Butter Ranch",
+    "r-c0458a5a",
+    403
+   ],
+   [
+    "Crack Chicken Marinade",
+    "r-eae7aba4",
+    404
+   ],
+   [
+    "Extra Ranch Dressing",
+    "r-3970f465",
+    405
+   ],
+   [
+    "Grilled Chicken Marinade",
+    "r-15f8bcfb",
+    406
+   ],
+   [
+    "Healthy Chicken Marinades",
+    "r-0764cc4b",
+    407
+   ],
+   [
+    "Healthy Sauce Recipes",
+    "r-cc30cf0f",
+    408
+   ],
+   [
+    "High-Protein Ranch Dressing",
+    "r-43a0f901",
+    409
+   ],
+   [
+    "Hot Honey Ranch",
+    "r-a58862ab",
+    410
+   ],
+   [
+    "Maple Dijon Dressing",
+    "r-ee566a4c",
+    411
+   ],
+   [
+    "Orange Sauce",
+    "r-fe01c46e",
+    412
+   ],
+   [
+    "Simple Seasoning Blend",
+    "r-1a1e74c8",
+    413
+   ],
+   [
+    "Tzatziki",
+    "r-ae23a9ba",
+    414
+   ],
+   [
+    "Wet, Wet Sauce",
+    "r-b4ed9e13",
+    415
+   ],
+   [
+    "Zippy Dressing",
+    "r-55b39860",
+    416
+   ]
+  ],
+  "Breakfast, Baking & Sweets": [
+   [
+    "AI Sweet Potato Cookie",
+    "r-0f20b267",
+    418
+   ],
+   [
+    "Banana Bread",
+    "r-c4e16870",
+    419
+   ],
+   [
+    "Churro Cheesecake",
+    "r-4fbde1c5",
+    420
+   ],
+   [
+    "Easiest Peach Cobbler",
+    "r-dce7124b",
+    421
+   ],
+   [
+    "Italian Love Cake",
+    "r-888d95bb",
+    422
+   ],
+   [
+    "Mediterranean Breakfast Biscuits",
+    "r-ad2eedf7",
+    423
+   ],
+   [
+    "No Bake Chocolate Eclair Cake",
+    "r-05d9b055",
+    424
+   ],
+   [
+    "Viral Brazilian Lemonade",
+    "r-cd56bd87",
+    425
+   ]
+  ],
+  "Poor College Kid Recipes (Aldi's)": [
+   [
+    "$10 Shepherd's Pie",
+    "r-aldi-41",
+    427
+   ],
+   [
+    "15-Minute Chicken Tikka Masala Skillet",
+    "r-aldi-30",
+    428
+   ],
+   [
+    "4-Ingredient Gnocchi, Chicken & Greens Dip Bake",
+    "r-aldi-02",
+    429
+   ],
+   [
+    "6-Can Slow Cooker Chili",
+    "r-aldi-50",
+    430
+   ],
+   [
+    "Aldi Egg Roll Bowl",
+    "r-aldi-26",
+    431
+   ],
+   [
+    "Bacon Mac & Cheese",
+    "r-aldi-23",
+    432
+   ],
+   [
+    "Baked Meatball Ziti",
+    "r-aldi-04",
+    433
+   ],
+   [
+    "Bean & Cheese Burritos",
+    "r-aldi-12",
+    434
+   ],
+   [
+    "Butter Chicken & Basmati Rice",
+    "r-aldi-05",
+    435
+   ],
+   [
+    "Cheese Tortellini with Pesto & Roasted Tomatoes",
+    "r-aldi-25",
+    436
+   ],
+   [
+    "Cheesy Kielbasa Rice Skillet",
+    "r-aldi-16",
+    437
+   ],
+   [
+    "Chicken Bacon Ranch Pasta Bake",
+    "r-aldi-46",
+    438
+   ],
+   [
+    "Chicken Burrito Rice Bowls",
+    "r-aldi-07",
+    439
+   ],
+   [
+    "Chicken, Cheese & Rice Skillet",
+    "r-aldi-47",
+    440
+   ],
+   [
+    "Chicken Parmesan Pasta",
+    "r-aldi-21",
+    441
+   ],
+   [
+    "Chicken Tomato-Basil Sausage Burst Tomato Penne",
+    "r-aldi-29",
+    442
+   ],
+   [
+    "Creamy Chicken Gnocchi Soup",
+    "r-aldi-08",
+    443
+   ],
+   [
+    "Creamy Sausage Shells",
+    "r-aldi-32",
+    444
+   ],
+   [
+    "Creamy Tuscan Chicken Pasta",
+    "r-aldi-10",
+    445
+   ],
+   [
+    "Crockpot BBQ Pulled Pork Sandwiches",
+    "r-aldi-37",
+    446
+   ],
+   [
+    "Crockpot Carnitas Tacos with Slaw",
+    "r-aldi-36",
+    447
+   ],
+   [
+    "Crockpot Swedish Meatballs & Egg Noodles",
+    "r-aldi-48",
+    448
+   ],
+   [
+    "Egg Roll in a Bowl with Rice",
+    "r-aldi-40",
+    449
+   ],
+   [
+    "Hawaiian Roll Cheeseburger Sliders",
+    "r-aldi-42",
+    450
+   ],
+   [
+    "Honey Garlic Chicken Thighs & Potatoes",
+    "r-aldi-15",
+    451
+   ],
+   [
+    "Honey Garlic Shrimp & Broccoli",
+    "r-aldi-09",
+    452
+   ],
+   [
+    "Honey Mustard Chicken & Potatoes",
+    "r-aldi-33",
+    453
+   ],
+   [
+    "Italian Pork Tenderloin Sheet Pan Dinner",
+    "r-aldi-27",
+    454
+   ],
+   [
+    "Kielbasa Alfredo Pasta",
+    "r-aldi-45",
+    455
+   ],
+   [
+    "Kielbasa Fried Rice",
+    "r-aldi-13",
+    456
+   ],
+   [
+    "Kielbasa, Potatoes & Cabbage",
+    "r-aldi-18",
+    457
+   ],
+   [
+    "Lemon Butter Shrimp & Rice",
+    "r-aldi-22",
+    458
+   ],
+   [
+    "Lemon Parmesan Chicken & Green Beans",
+    "r-aldi-19",
+    459
+   ],
+   [
+    "One-Pan Cheeseburger Rice",
+    "r-aldi-44",
+    460
+   ],
+   [
+    "One-Pan Cheesy Kielbasa Pasta",
+    "r-aldi-43",
+    461
+   ],
+   [
+    "One-Pan Lemon Pepper Chicken & Rice",
+    "r-aldi-49",
+    462
+   ],
+   [
+    "One-Pot Pesto Alfredo Sausage Pasta",
+    "r-aldi-24",
+    463
+   ],
+   [
+    "Onion Beef, Smashed Potato & Broccoli Casserole",
+    "r-aldi-03",
+    464
+   ],
+   [
+    "Pork Chops with Apples & Potatoes",
+    "r-aldi-06",
+    465
+   ],
+   [
+    "Pork Fried Rice",
+    "r-aldi-20",
+    466
+   ],
+   [
+    "Rotisserie Chicken & Black Bean Enchilada Roll-Ups",
+    "r-aldi-01",
+    467
+   ],
+   [
+    "Sausage, Butternut Squash & Pumpkin-Tomato Flatbread Pizzas",
+    "r-aldi-28",
+    468
+   ],
+   [
+    "Sausage Gnocchi Skillet",
+    "r-aldi-11",
+    469
+   ],
+   [
+    "Sheet Pan Pierogi, Sausage & Peppers",
+    "r-aldi-39",
+    470
+   ],
+   [
+    "Shrimp Fried Rice",
+    "r-aldi-31",
+    471
+   ],
+   [
+    "Smothered Pork Chops & Potatoes",
+    "r-aldi-35",
+    472
+   ],
+   [
+    "Spaghetti & Meatballs with Texas Toast",
+    "r-aldi-38",
+    473
+   ],
+   [
+    "Stuffed Shells",
+    "r-aldi-14",
+    474
+   ],
+   [
+    "Turkey Chili Mac",
+    "r-aldi-17",
+    475
+   ],
+   [
+    "Turkey Taco Rice Skillet",
+    "r-aldi-34",
+    476
+   ]
+  ]
+ },
+ "chap_pages": {
+  "Burritos & Wraps": 7,
+  "Crockpot & Slow Cooker": 43,
+  "High-Protein Meals": 79,
+  "Chicken": 127,
+  "Beef & Turkey": 210,
+  "Pork": 242,
+  "Seafood": 248,
+  "Tacos, Bowls & Tex-Mex": 262,
+  "Pasta & Noodles": 292,
+  "Pizza, Sandwiches & Handhelds": 336,
+  "Salads": 360,
+  "Soups, Stews & Chili": 377,
+  "Sides, Veggies & Appetizers": 385,
+  "Sauces, Dressings & Marinades": 401,
+  "Breakfast, Baking & Sweets": 417,
+  "Poor College Kid Recipes (Aldi's)": 426
+ },
+ "total": 476,
+ "toc_page": 2
+}

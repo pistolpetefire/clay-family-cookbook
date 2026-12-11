@@ -1,0 +1,36 @@
+# Clay Family Cookbook
+
+A living recipe book for the Clay family. New recipes are added from time to time, and each update is published as a new revision.
+
+**Latest PDF:** [Clay-Family-Cookbook.pdf](Clay-Family-Cookbook.pdf) (always the newest revision) · [Revision 2 release](../../releases/tag/rev2)
+
+## Chapters (454 recipes, 16 chapters)
+
+1. Burritos & Wraps - 35 recipes
+2. Crockpot & Slow Cooker - 35 recipes
+3. High-Protein Meals - 47 recipes
+4. Chicken - 82 recipes
+5. Beef & Turkey - 31 recipes
+6. Pork - 5 recipes
+7. Seafood - 13 recipes
+8. Tacos, Bowls & Tex-Mex - 29 recipes
+9. Pasta & Noodles - 43 recipes
+10. Pizza, Sandwiches & Handhelds - 23 recipes
+11. Salads - 16 recipes
+12. Soups, Stews & Chili - 7 recipes
+13. Sides, Veggies & Appetizers - 15 recipes
+14. Sauces, Dressings & Marinades - 15 recipes
+15. Breakfast, Baking & Sweets - 8 recipes
+16. Poor College Kid Recipes (Aldi's) - 50 recipes
+
+## Revision log
+
+- **Revision 1:** First edition, 404 recipes.
+- **Revision 2 (Dec 11, 2026):** Added the 50-recipe *Poor College Kid Recipes (Aldi's)* chapter and switched tortillas to Mission Carb Balance (or Aldi L'oven Fresh Carb Wise in the Aldi chapter). 454 recipes, 16 chapters.
+
+## Building a new revision
+
+1. Update the recipe data (all_recipes.json, aldi_college_recipes.json).
+2. Rebuild: python3 build_book.py --reuse (keeps existing page sizing; omit --reuse for a full re-fit). Add --refit to re-fit pages changed by edits.
+3. Check: python3 verify.py.
+4. Commit, then tag and publish a GitHub Release revN with the PDF attached as Clay-Family-Cookbook-RevN.pdf.
