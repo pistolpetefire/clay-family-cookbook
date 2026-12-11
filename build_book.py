@@ -4,6 +4,10 @@ from weasyprint import HTML
 
 OUT = '/workspace/recime-cookbook/Clay-Family-Cookbook.pdf'
 
+# ---------- revision (bump for each published revision) ----------
+REVISION = 2
+REVISION_DATE = "December 11, 2026"
+
 # ---------- cleaning ----------
 REPL = {'\u2011':'-', '\u2010':'-', '\u02da':'\u00b0', '\u2043':'\u2013', '\u25a0':'', '\u2063':'', '\u200b':'', '\u200d':'',
         '\ufe0f':'', '\ufe0e':'', '\u203c':'', '\u00a0':' ', '\u2022':'', '\u2192':'\u2192'}
@@ -201,6 +205,7 @@ def build(sizes):
 <h1 class="ctitle">Clay Family<br/>Cookbook</h1>
 <div class="csub">Family Recipe Collection</div>{COVER_SVG}
 <div class="ccount">{N} recipes &nbsp;&middot;&nbsp; {len(ORDER)} chapters</div>
+<div class="crev">Revision {REVISION} &nbsp;&middot;&nbsp; {REVISION_DATE}</div>
 <div class="cfoot">Gathered from our ReciMe kitchen &middot; 2026</div></div></section>''')
     toc = ['<section class="toc" id="contents"><h1 class="tochead">Contents</h1><div class="toccols">']
     for ci, ch in enumerate(ORDER, 1):

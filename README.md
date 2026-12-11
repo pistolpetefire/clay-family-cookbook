@@ -2,7 +2,9 @@
 
 A living recipe book for the Clay family. New recipes are added from time to time, and each update is published as a new revision.
 
-**Latest PDF:** [Clay-Family-Cookbook.pdf](Clay-Family-Cookbook.pdf) (always the newest revision) · [Revision 2 release](https://github.com/pistolpetefire/clay-family-cookbook/releases/tag/rev2)
+**Latest PDF (direct link, always the newest revision):** https://pistolpetefire.github.io/clay-family-cookbook/Clay-Family-Cookbook.pdf
+
+The file name stays Clay-Family-Cookbook.pdf for every revision; the revision number is printed on the cover page. Also available in the repo: [Clay-Family-Cookbook.pdf](Clay-Family-Cookbook.pdf) · [Revision 2 release](https://github.com/pistolpetefire/clay-family-cookbook/releases/tag/rev2)
 
 ## Chapters (454 recipes, 16 chapters)
 
