@@ -4,6 +4,7 @@ import re
 # regex | kcal protein carbs fat per 100g | grams per cup | grams per piece | default grams
 # First match wins, so specific entries come before general ones.
 T = r"""
+(carb balance).*burrito|burrito.*(carb balance) ; 155 14 45 8.5 ; 0 71 213
 (curry|simmer|tikka|korma|butter chicken|stir[- ]fry) sauce ; 110 2 9 7 ; 260 425 120
 unagi|eel sauce ; 200 3 45 0 ; 280 0 30
 seaweed|nori ; 190 30 40 2 ; 20 3 12
@@ -264,6 +265,96 @@ onions?\b|shallot ; 40 1.1 9 .1 ; 160 150 150
 cilantro|coriander|parsley|basil|dill\b|mint|rosemary|thyme|sage\b|herbs ; 30 2 5 .5 ; 40 2 4
 msg|methi|horseradish|peprika|salt|pepper|paprika|cumin|chil+i (powder|flake)|oregano|seasoning|spice|cinnamon|turmeric|curry|masala|cayenne|nutmeg|bay lea|tajin|taj|taheen|powder|flakes|garnish|everything bagel|sumac|zaatar|allspice|clove ; 0 0 0 0 ; 0 0 0
 """
+# fiber, grams per 100 g; first match wins, anything unlisted has none
+F = r"""
+broth|stock|bouillon|spray|\boil\b|water|extract|sweetener ; 0
+(carb balance|carb wise).*burrito|burrito.*carb balance ; 39
+(carb balance|carb wise|low[- ]carb|keto|zero net|xtreme).*(tortilla|wrap)|(tortilla|wrap)s?.*(carb balance|carb wise|low[- ]carb) ; 33
+(low[- ]carb|keto) (bread|bun|bagel) ; 20
+corn tortillas?|tortilla chips|corn chips|tostada|taco shell ; 6
+tortillas?|flatbread|\bwraps?\b|naan|pita ; 3
+chickpea pasta|banza ; 14
+(protein|barilla).*(pasta|spaghetti|penne|noodle|elbow|rotini|shells)|protein pasta|barilla ; 7
+(pasta|spaghetti|noodle).*cooked|cooked.*(pasta|spaghetti|noodle) ; 1.8
+pasta sauce|spaghetti sauce|marinara|pizza sauce ; 1.8
+pasta|penne|rotini|spaghetti|fettuc|linguine|macaroni|elbow|rigatoni|farfalle|orzo|noodles|shells|lasagna noodle ; 3
+(cooked|leftover|pouch|microwav).*rice|rice.*cooked ; .4
+cauliflower rice ; 2
+rice (vinegar|wine|noodle|paper)|vinegar ; 0
+brown rice ; 3.5
+rice ; 1.3
+quinoa.*cooked|cooked.*quinoa ; 2.8
+quinoa ; 7
+barley|farro ; 12
+oats|oatmeal ; 10
+granola ; 7
+chia ; 34
+flax ; 27
+sesame seed ; 12
+pumpkin seed|sunflower seed|pepitas ; 7
+peanut butter powder|pb ?fit ; 8
+peanut butter|almond butter|nut butter ; 6
+tahini ; 9
+almond flour ; 11
+coconut flour ; 38
+flour ; 2.7
+cornflakes|cereal|cracker|graham ; 3
+cocoa|cacao ; 33
+chocolate chips|chocolate ; 6
+peanuts?|almonds?|pecans?|walnuts?|pistachio|nuts|pine nut|cashew ; 8
+coconut (flake|shred)|shredded coconut ; 14
+(green|wax) beans? ; 3
+refried ; 4
+(black|pinto|kidney|red|white|cannellini|navy|great northern|chili|ranch|butter) beans?|chickpeas|garbanzo|\bbeans\b ; 6
+lentils ; 11
+edamame ; 5
+hummus ; 6
+corn(?! ?(starch|flour)) ; 2.4
+peas\b ; 4.5
+(mixed|frozen|stir[- ]fry) (veg|vegetable)|veggies|vegetables ; 3.5
+broccoli ; 2.6
+cauliflower ; 2
+brussels ; 3.8
+cabbage|slaw ; 2.5
+spinach|kale|arugula|greens|chard ; 2.5
+lettuce|romaine ; 1.8
+carrots? ; 2.8
+celery ; 1.6
+mushroom ; 1
+asparagus ; 2.1
+zucchini|squash ; 1.1
+cucumber ; .7
+sweet potato ; 3
+pumpkin ; 2.9
+potato(?! ?starch) ; 2.1
+sun[- ]?dried tomato ; 12
+tomato paste ; 4
+tomato sauce|passata|puree ; 1.5
+salsa|pico|rotel|diced tomato|crushed tomato|tomato ; 1.2
+onion powder|garlic powder ; 9
+fried onion ; 2
+green onion|scallion|chives ; 2.6
+onion|shallot ; 1.7
+garlic(?! salt) ; 2.1
+ginger ; 2
+(bell|sweet|red|green|yellow|orange) pepper(?!.*flake)|bell ?peppers|poblano ; 2
+jalap|serrano|green chil ; 2.8
+chipotle ; 7
+pickle|relish|sauerkraut|kimchi ; 1.5
+olives? ; 3.2
+avocado(?!.*(oil|spray|mayo)) ; 6.7
+guacamole ; 6
+banana(?!.*pepper) ; 2.6
+raspberr|blackberr ; 6
+blueberr|strawberr|berries|berry|cherries ; 2.4
+apple(?! ?(cider|juice|sauce|butter)) ; 2.4
+pomegranate ; 4
+dates?\b|raisins|craisins|dried (cranberr|fruit|apricot) ; 7
+mango|pineapple|peach|orange(?! juice)|pear\b|kiwi ; 2
+cilantro|parsley|basil|dill ; 2.5
+"""
+FIB = [(re.compile(a.strip()), float(b)) for a, b in (l.rsplit(';', 1) for l in F.strip().split('\n'))]
+
 TAB = []
 for line in T.strip().split('\n'):
     pat, m, g = [x.strip() for x in line.rsplit(';', 2)]
@@ -319,10 +410,14 @@ def line(raw):
             if pat.search(whole):
                 ent = (pat, m, g); break
     if not ent:
-        return (0, 0, 0, 0, False) if re.search(r'\d', s) else (0, 0, 0, 0, True)
+        return (0, 0, 0, 0, 0, not re.search(r'\d', s))
     _, mac, (cupg, eachg, dflt) = ent
     if not any(mac):
-        return (0, 0, 0, 0, True)
+        sp = re.match(r'\s*([\d.]+)\s*(tbsp|tablespoons?|tsp|teaspoons?)\b', head)
+        if sp and re.search(r'paprika|cumin|chil+i powder|cinnamon|italian seasoning|oregano|curry powder', probe):
+            g = float(sp.group(1)) * (7 if sp.group(2).startswith('tb') else 2.3)
+            return (0, 0, 0, 0, .3 * g, True)
+        return (0, 0, 0, 0, 0, True)
     grams = None
     can = re.search(r'\b(cans?|jars?|bags?|blocks?|box(es)?|packs?|packets?|packages?|pkg|containers?|cartons?|tubs?|bottles?|rolls?(?= of))\b', whole)
     count = re.match(r'\s*' + NUM + r'(?:\s*(?:-|to)\s*' + NUM + r')?', head)
@@ -368,10 +463,12 @@ def line(raw):
     if re.search(r'\bdry\b|uncooked', whole) and re.search(r'rice|pasta', whole) and mac[0] < 200:
         mac = [360, 9, 78, 1]
     grams = min(grams, 4000)
-    return tuple(v * grams / 100 for v in mac) + (True,)
+    fib = next((v for pat, v in FIB if pat.search(probe)), 0)
+    fib = min(fib, mac[2])
+    return tuple(v * grams / 100 for v in mac) + (fib * grams / 100, True)
 
 def recipe(ings):
-    tot = [0, 0, 0, 0]; miss = []; seen = set()
+    tot = [0, 0, 0, 0, 0]; miss = []; seen = set()
     measured = ' '.join(norm(i) for i in ings if re.search(r'\d', i))
     for i in ings:
         key = norm(i)
@@ -387,8 +484,8 @@ def recipe(ings):
         if measured and not re.search(r'\d', key) and len(key.split()) <= 2 and r[0] > 150 \
            and sum(bool(re.search(r'\d', x)) for x in ings) > .6 * len(ings):
             continue
-        if not r[4]: miss.append(i)
-        tot = [a + b for a, b in zip(tot, r[:4])]
+        if not r[5]: miss.append(i)
+        tot = [a + b for a, b in zip(tot, r[:5])]
     return tot, miss
 
 def per_serving(ings, stated, hint_text, sauce=False, trust=False):
@@ -405,4 +502,4 @@ def per_serving(ings, stated, hint_text, sauce=False, trust=False):
         n, assumed = max(2, round(tot[0] / 550)), True
     k = n or 1
     cal = tot[0] / k
-    return (dict(cal=int(round(cal / 10.0) * 10), p=round(tot[1] / k), c=round(tot[2] / k), f=round(tot[3] / k)), n, assumed)
+    return (dict(cal=int(round(cal / 10.0) * 10), p=round(tot[1] / k), c=round(tot[2] / k), f=round(tot[3] / k), fb=round(tot[4] / k)), n, assumed)

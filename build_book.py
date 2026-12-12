@@ -287,7 +287,7 @@ def recipe_html(rec, chap_no, f):
     if not n: head = 'Whole batch'
     elif rec['assumed']: head = f'Per serving &middot; 1/{n} of recipe'
     else: head = 'Per serving' + (f' &middot; makes {n}')
-    cells = ''.join(f'<td><b>{v}</b><span>{k}</span></td>' for k, v in (('Calories', m['cal']), ('Protein', f"{m['p']}g"), ('Carbs', f"{m['c']}g"), ('Fat', f"{m['f']}g")))
+    cells = ''.join(f'<td><b>{v}</b><span>{k}</span></td>' for k, v in (('Calories', m['cal']), ('Protein', f"{m['p']}g"), ('Carbs', f"{m['c']}g"), ('Fat', f"{m['f']}g"), ('Fiber', f"{m['fb']}g")))
     note = 'Estimated from the ingredient list.'
     if sum(bool(re.search(r'\d|½|¼|¾|⅓|⅔', i)) for i in rec['ings']) < 0.5 * len(rec['ings']):
         note = 'Rough estimate: the source gives few amounts.'

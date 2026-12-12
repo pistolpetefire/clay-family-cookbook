@@ -17,7 +17,7 @@ h2{font:700 24px/1.2 Georgia,serif;color:#3F4A3C;margin:6px 0}
 h3{color:#B5532E;font-size:14px;letter-spacing:2px;text-transform:uppercase;margin:20px 0 8px}
 .sub{list-style:none;font-weight:700;margin:10px 0 4px -20px}
 li{margin-bottom:7px}
-.mac{display:grid;grid-template-columns:repeat(4,1fr);background:#F6EEDF;border-radius:10px;text-align:center;padding:10px 4px;margin-top:20px}
+.mac{display:grid;grid-template-columns:repeat(5,1fr);background:#F6EEDF;border-radius:10px;text-align:center;padding:10px 4px;margin-top:20px}
 .mac b{display:block;font:700 20px Georgia,serif}.mac span{font-size:11px;text-transform:uppercase;color:#6b5d50}
 .note{font-size:13px;color:#8a7a6a;font-style:italic;margin-top:6px}
 a{color:#9a5b3a}
@@ -73,7 +73,7 @@ function route(){
   const head=!r.n?'Whole batch':r.a?`Per serving (1/${r.n} of recipe)`:`Per serving (makes ${r.n})`;
   $('recipe').innerHTML=`<h2>${esc(r.t)}</h2><div class="note">${esc(r.ch)}</div>
   <h3>Ingredients</h3>${block('ul',r.i,r.ih)}<h3>Instructions</h3>${block('ol',r.s,r.sh)}
-  <div class="mac">${[['Calories',r.m.cal],['Protein',r.m.p+'g'],['Carbs',r.m.c+'g'],['Fat',r.m.f+'g']].map(([k,v])=>`<div><b>${v}</b><span>${k}</span></div>`).join('')}</div>
+  <div class="mac">${[['Calories',r.m.cal],['Protein',r.m.p+'g'],['Carbs',r.m.c+'g'],['Fat',r.m.f+'g'],['Fiber',r.m.fb+'g']].map(([k,v])=>`<div><b>${v}</b><span>${k}</span></div>`).join('')}</div>
   <div class="note">${head}. Estimated from the ingredient list.</div>
   ${r.url&&/^https?:/.test(r.url)?`<p><a href="${esc(r.url)}">Source: ${esc(r.src||'original recipe')}</a></p>`:''}`;
   $('home').hidden=true;$('recipe').hidden=false;scrollTo(0,0);
