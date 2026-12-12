@@ -4,9 +4,9 @@ A living recipe book for the Clay family. New recipes are added from time to tim
 
 **Latest PDF (direct link, always the newest revision):** https://pistolpetefire.github.io/clay-family-cookbook/Clay-Family-Cookbook.pdf
 
-The file name stays Clay-Family-Cookbook.pdf for every revision; the revision number is printed on the cover page. Also available in the repo: [Clay-Family-Cookbook.pdf](Clay-Family-Cookbook.pdf) · [Revision 2 release](https://github.com/pistolpetefire/clay-family-cookbook/releases/tag/rev2)
+The file name stays Clay-Family-Cookbook.pdf for every revision; the revision number is printed on the cover page. Also available in the repo: [Clay-Family-Cookbook.pdf](Clay-Family-Cookbook.pdf) · [Revision 3 release](https://github.com/pistolpetefire/clay-family-cookbook/releases/tag/rev3)
 
-## Chapters (454 recipes, 16 chapters)
+## Chapters (605 recipes, 17 chapters)
 
 1. Burritos & Wraps - 35 recipes
 2. Crockpot & Slow Cooker - 35 recipes
@@ -24,15 +24,17 @@ The file name stays Clay-Family-Cookbook.pdf for every revision; the revision nu
 14. Sauces, Dressings & Marinades - 15 recipes
 15. Breakfast, Baking & Sweets - 8 recipes
 16. Poor College Kid Recipes (Aldi's) - 50 recipes
+17. Shredz Macro Masterpiece - 151 recipes
 
 ## Revision log
 
 - **Revision 1:** First edition, 404 recipes.
 - **Revision 2 (Dec 11, 2026):** Added the 50-recipe *Poor College Kid Recipes (Aldi's)* chapter and switched tortillas to Mission Carb Balance (or Aldi L'oven Fresh Carb Wise in the Aldi chapter). 454 recipes, 16 chapters.
+- **Revision 3 (Dec 11, 2026):** Added the 151-recipe *Shredz Macro Masterpiece* chapter by Hunter Micheletto (@hunt4shredz), including 10 sauces. 605 recipes, 17 chapters.
 
 ## Building a new revision
 
-1. Update the recipe data (all_recipes.json, aldi_college_recipes.json).
+1. Update the recipe data (all_recipes.json, aldi_college_recipes.json). A new standalone chapter goes in its own JSON file in extra_chapters/ (e.g. 17.json), named by chapter number so it loads last.
 2. Rebuild: python3 build_book.py --reuse (keeps existing page sizing; omit --reuse for a full re-fit). Add --refit to re-fit pages changed by edits.
 3. Check: python3 verify.py.
 4. Commit, then tag and publish a GitHub Release revN with the PDF attached as Clay-Family-Cookbook-RevN.pdf.

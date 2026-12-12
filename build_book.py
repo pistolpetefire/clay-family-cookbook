@@ -5,7 +5,7 @@ from weasyprint import HTML
 OUT = '/workspace/recime-cookbook/Clay-Family-Cookbook.pdf'
 
 # ---------- revision (bump for each published revision) ----------
-REVISION = 2
+REVISION = 3
 REVISION_DATE = "December 11, 2026"
 
 # ---------- cleaning ----------
@@ -61,6 +61,7 @@ def clean_title(t):
 STEP_RE = re.compile(r'^\s*(?:step\s*\d+\s*[:.)\-\u2013]?|\d+\s*[.)]+\s*[)]?|\d+\s*[:\-\u2013]\s+|\(\d+\)|[-*\u2013\u2014])\s*', re.I)
 SUBHEAD_RE = re.compile(r'^(how to|make the|making the|prep the|prepare the|cook the|cooking the|for the|to make|assemble|assembly|combine|the sauce|sauce|marinade|topping|toppings|to serve|serving)\b', re.I)
 def is_heading(s, max_len=48):
+    if s.startswith('@@H@@'): return True
     if len(s.split()) <= 7 and not re.search(r'[.!?,;)]$', s) and SUBHEAD_RE.match(s) and not re.search(r'\d', s): return True
     return (s.endswith(':') and len(s) <= max_len and not re.search(r'\d+\s*(g|oz|cup|tbsp|tsp|lb)', s, re.I))
 def clean_step(s):
@@ -71,6 +72,8 @@ def clean_step(s):
         s = STEP_RE.sub('', s, count=1).strip()
     return s
 def clean_ing(s):
+    if isinstance(s, str) and s.startswith('@@H@@'):
+        return '@@H@@' + clean(s[5:]).rstrip(':').strip()
     s = clean(s)
     s = re.sub(r'^[-*\u2013\u2014]\s*', '', s)
     return s
@@ -135,6 +138,43 @@ for r in aldi_raw:
                src_label=clean(r.get('source_label')) or None, src_url=r.get('source_url') or None,
                recime=None, chapter=ALDI_CH, cost=aldi_cost(r), aldi=True)
     book[ALDI_CH].append(rec)
+
+# ---------- EXTRA CHAPTERS (one JSON file per chapter in extra_chapters/) ----------
+# File format: {"chapter": "Name", "source_label": "Author or book", "source_url": null,
+#               "recipes": [{"id": "x-01", "title": ..., "ingredients": [...], "instructions": [...],
+#                            "servings": 4, "prep_time": "10m", "cook_time": "20m", "notes": null}]}
+import glob as _glob
+def parse_servings(v):
+    if v is None: return None, None
+    s = str(v).strip()
+    if not s: return None, None
+    if re.fullmatch(r'\d+', s):
+        n = int(s); return (n if 0 < n <= 50 else None), None
+    m = re.fullmatch(r'(\d+)\s*(bites?|mini)', s, re.I)
+    if m: return None, f'Makes {m.group(1)} {m.group(2).lower()}'
+    m = re.fullmatch(r'(\d+)\s*[-\u2013]\s*(\d+)', s)
+    if m: return None, f'Serves {m.group(1)}\u2013{m.group(2)}'
+    return None, None   # e.g. "Makes" with no number
+def fmt_time2(t):
+    if not t: return None
+    t = str(t).strip()
+    t = re.sub(r'\b(\d+)\s*Mins?\b', r'\1 min', t, flags=re.I)
+    t = re.sub(r'\b(\d+(?:-\d+)?)\s*Hours?\b', r'\1 hr', t, flags=re.I)
+    return fmt_time(t) if re.fullmatch(r'\d+[hm]', t) else t
+for _f in sorted(_glob.glob('/workspace/recime-cookbook/extra_chapters/*.json')):
+    _d = json.load(open(_f)); _ch = _d['chapter']
+    if _ch not in ORDER: ORDER.append(_ch)
+    book.setdefault(_ch, [])
+    for r in _d['recipes']:
+        ings = [x for x in (clean_ing(i) for i in r['ingredients']) if x]
+        steps = [x for x in (clean_step(i) for i in r['instructions']) if x]
+        if not ings or not steps:
+            blank.append((r['title'], r['id'], 'no ingredients' if not ings else '', 'no instructions' if not steps else '')); continue
+        serv, serv_label = parse_servings(r.get('servings'))
+        book[_ch].append(dict(id=r['id'], slug='r-'+r['id'], title=clean_title(r['title']), ings=ings, steps=steps, serv=serv, serv_label=serv_label,
+            prep=fmt_time2(r.get('prep_time')), cook=fmt_time2(r.get('cook_time')),
+            src_label=clean(r.get('source_label') or _d.get('source_label')) or None,
+            src_url=r.get('source_url') or _d.get('source_url') or None, recime=None, chapter=_ch))
 for k in ORDER: book[k].sort(key=lambda x: re.sub(r'[^a-z0-9 ]', '', x['title'].lower()))
 N = sum(len(v) for v in book.values())
 
@@ -158,6 +198,7 @@ CSS = open('/workspace/recime-cookbook/book.css').read()
 def recipe_html(rec, chap_no, f):
     pills = []
     if rec['serv']: pills.append(f'<span class="pill">Serves {rec["serv"]}</span>')
+    elif rec.get('serv_label'): pills.append(f'<span class="pill">{esc(rec["serv_label"])}</span>')
     if rec['prep']: pills.append(f'<span class="pill">Prep {esc(rec["prep"])}</span>')
     if rec['cook']: pills.append(f'<span class="pill">Cook {esc(rec["cook"])}</span>')
     if rec.get('cost'): pills.append(f'<span class="pill cost">Est. Aldi cost: {esc(rec["cost"])}</span>')
@@ -166,7 +207,7 @@ def recipe_html(rec, chap_no, f):
     # ingredients
     li = []
     for i in rec['ings']:
-        if is_heading(i): li.append(f'<li class="sub">{esc(i.rstrip(":"))}</li>')
+        if is_heading(i): li.append(f'<li class="sub">{esc(i.replace("@@H@@", "").rstrip(":"))}</li>')
         else: li.append(f'<li>{esc(i)}</li>')
     ing_html = f'<ul class="ings">{"".join(li)}</ul>' if rec['ings'] else '<p class="missing">Ingredients were not listed in ReciMe.</p>'
     st = []; n = 0
