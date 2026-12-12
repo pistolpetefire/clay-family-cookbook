@@ -34,7 +34,7 @@ The file name stays Clay-Family-Cookbook.pdf for every revision; the revision nu
 - **Revision 2 (Dec 11, 2026):** Added the 50-recipe *Poor College Kid Recipes (Aldi's)* chapter and switched tortillas to Mission Carb Balance (or Aldi L'oven Fresh Carb Wise in the Aldi chapter). 454 recipes, 16 chapters.
 - **Revision 3 (Dec 11, 2026):** Added the 151-recipe *Shredz Macro Masterpiece* chapter by Hunter Micheletto (@hunt4shredz), including 10 sauces. 605 recipes, 17 chapters.
 
-- **Revision 4 (Dec 12, 2026):** Renamed to *Kev's Collection of Recipes* with a new cover portrait; Home and Search buttons on every page; added a search page; added estimated macros to every recipe; removed recipes with missing or broken instructions and exact duplicates; fixed typos. 546 recipes.
+- **Revision 4 (Dec 12, 2026):** Renamed to *Kev's Collection of Recipes* with a new chef-dog cover; Home and Search buttons on every page; added a search page; added estimated macros to every recipe; removed recipes with missing or broken instructions and exact duplicates; fixed typos. 546 recipes.
 
 ## Building a new revision
 

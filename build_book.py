@@ -311,9 +311,9 @@ COVER_SVG = '''<svg class="orn" viewBox="0 0 200 40" xmlns="http://www.w3.org/20
 def build(sizes):
     parts = [f'<!doctype html><html><head><meta charset="utf-8"><title>Kev\'s Collection of Recipes</title><meta name="author" content="Kev"><style>{CSS}</style></head><body>']
     parts.append(f'''<section class="cover"><div class="frame">
-<div class="kicker">From Our Kitchen to Yours</div><img class="portrait" src="kev.svg" alt="Kev"/>
+<img class="portrait" src="chef-dog.svg" alt="Chef dog"/>
 <h1 class="ctitle">Kev’s Collection<br/>of Recipes</h1>
-<div class="csub">Family Recipe Collection</div>{COVER_SVG}
+{COVER_SVG}
 <div class="ccount">{N} recipes &nbsp;&middot;&nbsp; {len(ORDER)} chapters</div>
 <div class="crev">Revision {REVISION} &nbsp;&middot;&nbsp; {REVISION_DATE}</div>
 <div class="cfoot">Gathered from our ReciMe kitchen &middot; 2026</div><a class="homebtn onpage" href="#contents">&#8962; Home</a><a class="homebtn onpage search" href="{SITE}">Search</a></div></section>''')
