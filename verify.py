@@ -1,6 +1,6 @@
 import json, fitz, re, subprocess, collections
-meta = json.load(open('/workspace/recime-cookbook/build_meta.json'))
-doc = fitz.open('/workspace/recime-cookbook/Clay-Family-Cookbook.pdf')
+meta = json.load(open('build_meta.json'))
+doc = fitz.open('Clay-Family-Cookbook.pdf')
 print('pages', doc.page_count, 'meta total', meta['total'])
 # page text
 txt = [doc[i].get_text() for i in range(doc.page_count)]

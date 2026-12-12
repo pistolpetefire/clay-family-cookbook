@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kev's Collection of Recipes</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FFFDF8;color:#2e2924;font:17px/1.45 -apple-system,system-ui,sans-serif;padding-bottom:84px}
+header{background:#3F4A3C;color:#F6EEDF;padding:18px 16px;text-align:center}
+h1{margin:0;font:700 24px Georgia,serif}
+main{max-width:720px;margin:0 auto;padding:14px}
+label{display:block;font-size:13px;font-weight:700;color:#B5532E;margin:8px 0 4px;text-transform:uppercase;letter-spacing:1px}
+select,input{width:100%;font-size:17px;padding:11px;border:1px solid #cdb8a0;border-radius:10px;background:#fff;color:#2e2924}
+#count{color:#6b5d50;font-size:14px;margin:12px 2px 6px}
+.item{display:block;padding:12px 4px;border-bottom:1px solid #e2cdb8;text-decoration:none;color:inherit}
+.item b{display:block;font-family:Georgia,serif}.item span{font-size:13px;color:#6b5d50}
+h2{font:700 24px/1.2 Georgia,serif;color:#3F4A3C;margin:6px 0}
+h3{color:#B5532E;font-size:14px;letter-spacing:2px;text-transform:uppercase;margin:20px 0 8px}
+.sub{list-style:none;font-weight:700;margin:10px 0 4px -20px}
+li{margin-bottom:7px}
+.mac{display:grid;grid-template-columns:repeat(4,1fr);background:#F6EEDF;border-radius:10px;text-align:center;padding:10px 4px;margin-top:20px}
+.mac b{display:block;font:700 20px Georgia,serif}.mac span{font-size:11px;text-transform:uppercase;color:#6b5d50}
+.note{font-size:13px;color:#8a7a6a;font-style:italic;margin-top:6px}
+a{color:#9a5b3a}
+nav{position:fixed;left:0;right:0;bottom:0;background:#FFFDF8;border-top:1px solid #e2cdb8;text-align:center;padding:10px 10px calc(10px + env(safe-area-inset-bottom))}
+nav a{display:inline-block;background:#B5532E;color:#fff;text-decoration:none;font-weight:700;border-radius:20px;padding:10px 22px;margin:0 4px}
+[hidden]{display:none!important}
+</style></head><body>
+<header><h1>Kev's Collection of Recipes</h1></header>
+<main>
+<section id="home">
+<label for="cat">Find recipes</label>
+<select id="cat">
+<option value="">All recipes (__COUNT__)</option>
+<option value="high-protein">High protein (30g+)</option>
+<option value="healthy">Healthy (550 cal or less, 25g+ protein, 20g or less fat)</option>
+<option value="low-cal">Low calorie (400 or less)</option>
+<option value="low-carb">Low carb (20g or less)</option>
+<option value="chicken">Chicken</option><option value="beef">Beef</option><option value="turkey">Turkey</option>
+<option value="pork">Pork</option><option value="seafood">Seafood</option><option value="eggs">Eggs</option>
+<option value="pasta">Pasta</option><option value="rice">Rice</option><option value="potatoes">Potatoes</option>
+<option value="crockpot">Crockpot</option><option value="breakfast">Breakfast</option><option value="dessert">Dessert</option>
+<option value="meatless">Meatless</option>
+<option value="other">Other (type a keyword)</option>
+</select>
+<div id="otherbox" hidden><label for="q">Keyword</label><input id="q" type="search" placeholder="e.g. cottage cheese, buffalo, lime" autocomplete="off"></div>
+<div id="count"></div><div id="list"></div>
+</section>
+<article id="recipe" hidden></article>
+</main>
+<nav><a href="#">&#8962; Home</a><a href="Clay-Family-Cookbook.pdf">Full book (PDF)</a></nav>
+<script>
+const R=__DATA__;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+R.forEach(r=>r.hay=(r.t+' '+r.ch+' '+r.i.join(' ')+' '+r.tags.join(' ')).toLowerCase());
+function list(){
+  const c=$('cat').value, other=c==='other';
+  $('otherbox').hidden=!other;
+  const words=other?$('q').value.toLowerCase().split(/[\s,]+/).filter(Boolean):[];
+  const hit=R.filter(r=>other?words.every(w=>r.hay.includes(w)):(!c||r.tags.includes(c)))
+             .sort((a,b)=>a.t.localeCompare(b.t));
+  $('count').textContent=hit.length+(hit.length===1?' recipe':' recipes');
+  $('list').innerHTML=hit.map(r=>`<a class="item" href="#${r.id}"><b>${esc(r.t)}</b><span>${r.m.cal} cal · ${r.m.p}g protein${r.n?'':' (whole batch)'} · ${esc(r.ch)}</span></a>`).join('');
+}
+function block(tag,items,heads){
+  return `<${tag}>`+items.map((x,k)=>heads[k]?`<li class="sub">${esc(x)}</li>`:`<li>${esc(x)}</li>`).join('')+`</${tag}>`;
+}
+let back=0;
+function route(){
+  const r=R.find(x=>x.id===location.hash.slice(1));
+  if(!r){$('recipe').hidden=true;$('home').hidden=false;scrollTo(0,back);return}
+  if(!$('home').hidden) back=scrollY;
+  const head=!r.n?'Whole batch':r.a?`Per serving (1/${r.n} of recipe)`:`Per serving (makes ${r.n})`;
+  $('recipe').innerHTML=`<h2>${esc(r.t)}</h2><div class="note">${esc(r.ch)}</div>
+  <h3>Ingredients</h3>${block('ul',r.i,r.ih)}<h3>Instructions</h3>${block('ol',r.s,r.sh)}
+  <div class="mac">${[['Calories',r.m.cal],['Protein',r.m.p+'g'],['Carbs',r.m.c+'g'],['Fat',r.m.f+'g']].map(([k,v])=>`<div><b>${v}</b><span>${k}</span></div>`).join('')}</div>
+  <div class="note">${head}. Estimated from the ingredient list.</div>
+  ${r.url&&/^https?:/.test(r.url)?`<p><a href="${esc(r.url)}">Source: ${esc(r.src||'original recipe')}</a></p>`:''}`;
+  $('home').hidden=true;$('recipe').hidden=false;scrollTo(0,0);
+}
+$('cat').onchange=list; $('q').oninput=list; onhashchange=route; list(); route();
+</script></body></html>

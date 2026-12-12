@@ -1,4 +1,4 @@
-# Clay Family Cookbook
+# Kev's Collection of Recipes
 
 A living recipe book for the Clay family. New recipes are added from time to time, and each update is published as a new revision.
 
@@ -6,22 +6,24 @@ A living recipe book for the Clay family. New recipes are added from time to tim
 
 The file name stays Clay-Family-Cookbook.pdf for every revision; the revision number is printed on the cover page. Also available in the repo: [Clay-Family-Cookbook.pdf](Clay-Family-Cookbook.pdf) · [Revision 3 release](https://github.com/pistolpetefire/clay-family-cookbook/releases/tag/rev3)
 
-## Chapters (605 recipes, 17 chapters)
+**Search page:** https://pistolpetefire.github.io/clay-family-cookbook/
 
-1. Burritos & Wraps - 35 recipes
-2. Crockpot & Slow Cooker - 35 recipes
-3. High-Protein Meals - 47 recipes
-4. Chicken - 82 recipes
-5. Beef & Turkey - 31 recipes
+## Chapters (546 recipes, 17 chapters)
+
+1. Burritos & Wraps - 28 recipes
+2. Crockpot & Slow Cooker - 31 recipes
+3. High-Protein Meals - 41 recipes
+4. Chicken - 69 recipes
+5. Beef & Turkey - 29 recipes
 6. Pork - 5 recipes
 7. Seafood - 13 recipes
-8. Tacos, Bowls & Tex-Mex - 29 recipes
-9. Pasta & Noodles - 43 recipes
-10. Pizza, Sandwiches & Handhelds - 23 recipes
-11. Salads - 16 recipes
-12. Soups, Stews & Chili - 7 recipes
-13. Sides, Veggies & Appetizers - 15 recipes
-14. Sauces, Dressings & Marinades - 15 recipes
+8. Tacos, Bowls & Tex-Mex - 22 recipes
+9. Pasta & Noodles - 34 recipes
+10. Pizza, Sandwiches & Handhelds - 21 recipes
+11. Salads - 13 recipes
+12. Soups, Stews & Chili - 6 recipes
+13. Sides, Veggies & Appetizers - 13 recipes
+14. Sauces, Dressings & Marinades - 12 recipes
 15. Breakfast, Baking & Sweets - 8 recipes
 16. Poor College Kid Recipes (Aldi's) - 50 recipes
 17. Shredz Macro Masterpiece - 151 recipes
@@ -32,9 +34,11 @@ The file name stays Clay-Family-Cookbook.pdf for every revision; the revision nu
 - **Revision 2 (Dec 11, 2026):** Added the 50-recipe *Poor College Kid Recipes (Aldi's)* chapter and switched tortillas to Mission Carb Balance (or Aldi L'oven Fresh Carb Wise in the Aldi chapter). 454 recipes, 16 chapters.
 - **Revision 3 (Dec 11, 2026):** Added the 151-recipe *Shredz Macro Masterpiece* chapter by Hunter Micheletto (@hunt4shredz), including 10 sauces. 605 recipes, 17 chapters.
 
+- **Revision 4 (Dec 12, 2026):** Renamed to *Kev's Collection of Recipes* with a new cover portrait; Home and Search buttons on every page; added a search page; added estimated macros to every recipe; removed recipes with missing or broken instructions and exact duplicates; fixed typos. 546 recipes.
+
 ## Building a new revision
 
 1. Update the recipe data (all_recipes.json, aldi_college_recipes.json). A new standalone chapter goes in its own JSON file in extra_chapters/ (e.g. 17.json), named by chapter number so it loads last.
 2. Rebuild: python3 build_book.py --reuse (keeps existing page sizing; omit --reuse for a full re-fit). Add --refit to re-fit pages changed by edits.
-3. Check: python3 verify.py.
+3. Run python3 make_site.py to regenerate the search page, then check with python3 verify.py. Book fonts (Playfair Display, Lato, Lora, Great Vibes) must be installed.
 4. Commit, then tag and publish a GitHub Release revN with the PDF attached as Clay-Family-Cookbook-RevN.pdf.

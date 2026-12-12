@@ -1,5 +1,5 @@
 import json, re
-recs = json.load(open('/workspace/recime-cookbook/all_recipes.json'))
+recs = json.load(open('all_recipes.json'))
 
 def T(r): return r['title'].lower()
 def ING(r): return ' '.join(r['ingredients']).lower()
