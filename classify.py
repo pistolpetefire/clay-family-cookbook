@@ -12,12 +12,12 @@ OVR = {
  'spatchcocked chicken':'Chicken',
  'chicken breast with brie':'Chicken',
  'chicken thighs with creamy mustard':'Chicken',
- 'cheesy keto snack':'Sides, Veggies & Appetizers',
+ 'cheesy keto snack':'Appetizers',
  '1 ingredient pasta':'Pasta & Noodles',
  'healthy sauce recipes':'Sauces, Dressings & Marinades',
  'i made a couple changes':'Chicken',
  'wet, wet sauce':'Sauces, Dressings & Marinades',
- 'cabbage cooking trick':'Sides, Veggies & Appetizers',
+ 'cabbage cooking trick':'Sides & Veggies',
  'shredded chicken meal prep':'Chicken',
  'summer salt, sea breeze':'Salads',
  'cabbage bread sandwich':'Pizza, Sandwiches & Handhelds',
@@ -37,10 +37,10 @@ OVR = {
  'chicken burrito bowls':'Burritos & Wraps',
  'pizza quesadilla':'Pizza, Sandwiches & Handhelds',
  'fluffy bodybuilders':'Breakfast, Baking & Sweets',
- 'cranberry orange relish':'Sides, Veggies & Appetizers',
- 'cranberry brie bites':'Sides, Veggies & Appetizers',
- 'garlic parmesan pull-apart':'Sides, Veggies & Appetizers',
- 'cheesy garlic cloud bread':'Sides, Veggies & Appetizers',
+ 'cranberry orange relish':'Appetizers',
+ 'cranberry brie bites':'Appetizers',
+ 'garlic parmesan pull-apart':'Sides & Veggies',
+ 'cheesy garlic cloud bread':'Sides & Veggies',
  'chicken salad with 29g':'Salads',
  'chicken salad bowl':'Salads',
  'fresh avocado chicken salad':'Salads',
@@ -49,7 +49,7 @@ OVR = {
  'street taco chicken salad':'Salads',
  'mexican chicken corn salad':'Salads',
  'airfried salmon + cucumber':'Salads',
- 'slow cooker cabbage':'Sides, Veggies & Appetizers',
+ 'slow cooker cabbage':'Sides & Veggies',
  'chicken lettuce wraps':'Burritos & Wraps',
  'chicken caesar wrap':'Burritos & Wraps',
  'big mac sheet pan crunch':'Burritos & Wraps',
@@ -62,12 +62,12 @@ OVR = {
  'orange sauce':'Sauces, Dressings & Marinades',
  'tzatziki':'Sauces, Dressings & Marinades',
  'viral brazilian lemonade':'Breakfast, Baking & Sweets',
- 'low carb dumplings':'Sides, Veggies & Appetizers',
- 'cottage cheese crisps':'Sides, Veggies & Appetizers',
- 'high protein ranch dip':'Sides, Veggies & Appetizers',
- 'cottage cheese taco dip':'Sides, Veggies & Appetizers',
- 'keto zucchini casserole':'Sides, Veggies & Appetizers',
- 'baked cauliflower gruy':'Sides, Veggies & Appetizers',
+ 'low carb dumplings':'Sides & Veggies',
+ 'cottage cheese crisps':'Sides & Veggies',
+ 'high protein ranch dip':'Appetizers',
+ 'cottage cheese taco dip':'Appetizers',
+ 'keto zucchini casserole':'Sides & Veggies',
+ 'baked cauliflower gruy':'Sides & Veggies',
  'loaded taco cabbage steaks':'Tacos, Bowls & Tex-Mex',
  'deconstructed wonton soup':'Soups, Stews & Chili',
  'chilli lime chicken marinade':'Sauces, Dressings & Marinades',
@@ -96,8 +96,9 @@ OVR = {
  'salsa verde pork tacos':'Pork',
  'pepperoni pizza pasta':'Pasta & Noodles',
  'protein pasta with shaved ribeye':'Pasta & Noodles',
- 'southern hash browns':'Sides, Veggies & Appetizers',
+ 'southern hash browns':'Sides & Veggies',
  'chicken bacon ranch pockets':'Pizza, Sandwiches & Handhelds',
+ 'kielbasa puff pastry roll-ups':'Appetizers',
 }
 def ov(r):
     t=T(r)
@@ -106,6 +107,7 @@ def ov(r):
     return None
 
 RULES = [
+ ('Appetizers', r'appetizer|roll-ups|pigs in a blanket|\bdip\b'),
  ('Burritos & Wraps', r'burrito|crunch ?wrap|\bwraps?\b'),
  ('Breakfast, Baking & Sweets', r'cheesecake|mousse|cobbler|banana bread|\bcake\b|cookie|dessert|lemonade|protein donuts|eclair'),
  ('Breakfast, Baking & Sweets', r'breakfast|biscuit|hash brown'),
@@ -117,7 +119,7 @@ RULES = [
  ('Pasta & Noodles', r'pasta|spaghetti|lasagna|gnocchi|orzo|(?<!big )\bmac\b|noodle|tortellini|farfalle|rigatoni|shells|alfredo|bolognese|chow mein|hamburger helper'),
  ('Seafood', r'salmon|\bcod\b|shrimp|scallop|tuna|seafood|fish|surf'),
  ('Pork', r'pork|carnitas'),
- ('Sides, Veggies & Appetizers', r'cabbage|cauliflower|carrot|zucchini sticks|onion rings|\bbread\b|brie|crisps|\bdip\b|snack'),
+ ('Sides & Veggies', r'cabbage|cauliflower|carrot|zucchini sticks|onion rings|\bbread\b|brie|crisps|snack'),
  ('Beef & Turkey', r'beef|steak|ribeye|burger|big mac|meatloaf|prime rib|chuck roast|short rib|philly|cheesesteak|gyro|kebab|mongolian|shepherd|meatball|turkey'),
  ('Chicken', r'chicken|pollo'),
 ]
@@ -141,4 +143,4 @@ def classify(r):
     if re.search(HP, T(r)) and base not in ('Sauces, Dressings & Marinades',) and not re.search(r'\bdip\b|dressing', T(r)):
         return 'High-Protein Meals'
     return base
-ORDER = ['Burritos & Wraps','Crockpot & Slow Cooker','High-Protein Meals','Chicken','Beef & Turkey','Pork','Seafood','Tacos, Bowls & Tex-Mex','Pasta & Noodles','Pizza, Sandwiches & Handhelds','Salads','Soups, Stews & Chili','Sides, Veggies & Appetizers','Sauces, Dressings & Marinades','Breakfast, Baking & Sweets',"Poor College Kid Recipes (Aldi's)"]
+ORDER = ['Appetizers','Burritos & Wraps','Crockpot & Slow Cooker','High-Protein Meals','Chicken','Beef & Turkey','Pork','Seafood','Tacos, Bowls & Tex-Mex','Pasta & Noodles','Pizza, Sandwiches & Handhelds','Salads','Soups, Stews & Chili','Sides & Veggies','Sauces, Dressings & Marinades','Breakfast, Baking & Sweets',"Poor College Kid Recipes (Aldi's)"]

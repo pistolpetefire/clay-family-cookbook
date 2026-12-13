@@ -8,25 +8,26 @@ The file name stays Clay-Family-Cookbook.pdf for every revision; the revision nu
 
 **Search page:** https://pistolpetefire.github.io/clay-family-cookbook/
 
-## Chapters (548 recipes, 17 chapters)
+## Chapters (549 recipes, 18 chapters)
 
-1. Burritos & Wraps - 28 recipes
-2. Crockpot & Slow Cooker - 31 recipes
-3. High-Protein Meals - 41 recipes
-4. Chicken - 71 recipes
-5. Beef & Turkey - 29 recipes
-6. Pork - 5 recipes
-7. Seafood - 13 recipes
-8. Tacos, Bowls & Tex-Mex - 22 recipes
-9. Pasta & Noodles - 34 recipes
-10. Pizza, Sandwiches & Handhelds - 21 recipes
-11. Salads - 13 recipes
-12. Soups, Stews & Chili - 6 recipes
-13. Sides, Veggies & Appetizers - 13 recipes
-14. Sauces, Dressings & Marinades - 12 recipes
-15. Breakfast, Baking & Sweets - 8 recipes
-16. Poor College Kid Recipes (Aldi's) - 50 recipes
-17. Shredz Macro Masterpiece - 151 recipes
+1. Appetizers - 6 recipes
+2. Burritos & Wraps - 28 recipes
+3. Crockpot & Slow Cooker - 31 recipes
+4. High-Protein Meals - 41 recipes
+5. Chicken - 71 recipes
+6. Beef & Turkey - 29 recipes
+7. Pork - 5 recipes
+8. Seafood - 13 recipes
+9. Tacos, Bowls & Tex-Mex - 22 recipes
+10. Pasta & Noodles - 34 recipes
+11. Pizza, Sandwiches & Handhelds - 21 recipes
+12. Salads - 13 recipes
+13. Soups, Stews & Chili - 6 recipes
+14. Sides & Veggies - 8 recipes
+15. Sauces, Dressings & Marinades - 12 recipes
+16. Breakfast, Baking & Sweets - 8 recipes
+17. Poor College Kid Recipes (Aldi's) - 50 recipes
+18. Shredz Macro Masterpiece - 151 recipes
 
 ## Revision log
 
