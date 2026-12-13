@@ -605,7 +605,7 @@
    "title": "Cheesy Beef and Rice, Stuffed Peppers",
    "ingredients": [
     "4 large bell peppers (roughly 700g)",
-    "1 lb (428g) 93/7 lean beef",
+    "1 lb (428g) 93/7 lean ground beef",
     "1 cup (112g) nonfat mozzarella cheese",
     "1 cup (150g) onion, diced",
     "1 pouch (240g) Seeds Of Change",
@@ -945,8 +945,8 @@
    "id": "c17-033",
    "title": "Shredz Crockpot Chili",
    "ingredients": [
-    "2 lb (907g) lean 93/7 Ground",
-    "Beef  1 large (225) onion, diced",
+    "2 lb (907g) 93/7 lean ground beef",
+    "1 large (225g) onion, diced",
     "3 cloves (10g) garlic, minced",
     "2 tsp (4g) cumin powder",
     "2 tbsp (24g) chili powder",
@@ -1040,7 +1040,7 @@
    "id": "c17-036",
    "title": "Cheesy Potato Burrito",
    "ingredients": [
-    "1 lb 93/7 (453g) raw lean ground beef",
+    "1 lb 93/7 lean ground beef (453g)",
     "1 packet (27g) taco seasoning (low sodium)",
     "3 medium (360g) bell peppers, chopped",
     "3/4 (150g) white onion, chopped",
@@ -1795,7 +1795,7 @@
    "title": "Chipotle Burritos",
    "ingredients": [
     "@@H@@FOR THE BURRITOS:",
-    "2 lbs (900g) lean ground beef (90% lean or higher)",
+    "2 lbs (900g) 93/7 lean ground beef",
     "3 large (450g) bell peppers, diced",
     "1/2 onion, diced (75g)",
     "2 packets (56g) low-sodium taco seasoning",
@@ -1884,7 +1884,7 @@
    "title": "Nacho Cheese Burritos",
    "ingredients": [
     "@@H@@FOR THE BURRITO:",
-    "1 lb (450g) lean ground beef (93/7)",
+    "1 lb (450g) 93/7 lean ground beef",
     "1 packet (28g) low-sodium taco seasoning",
     "1 medium jalapeño, chopped (20g)",
     "1 medium white onion, chopped (150g)",
@@ -2032,7 +2032,7 @@
    "id": "c17-068",
    "title": "Mini Beef Tacos",
    "ingredients": [
-    "1 lb (450g) lean ground beef",
+    "1 lb (450g) 93/7 lean ground beef",
     "1/2 cup (56g) non-fat cheddar cheese",
     "16 Mission Carb Balance Street Taco Tortillas",
     "1 medium red bell pepper, chopped (150g)",
@@ -2059,7 +2059,7 @@
    "title": "Crunch Wrap Supreme",
    "ingredients": [
     "@@H@@FOR THE CRUNCH WRAP:",
-    "1/4 lb (113g) cooked lean beef",
+    "1/4 lb (113g) cooked 93/7 lean ground beef",
     "1-2 teaspoons (2-4g) taco seasoning",
     "2 Mission Carb Balance Burrito Flour Tortillas (10”) (one cut into a smaller circle, roughly 5-6”)",
     "1 tostada",
@@ -2094,7 +2094,7 @@
    "title": "Smash Burger Quesadillas",
    "ingredients": [
     "@@H@@FOR THE BURGER:",
-    "1 lb (450g) lean ground beef (93/7)",
+    "1 lb (450g) 93/7 lean ground beef",
     "12 oz (340g) center-cut bacon",
     "1/2 medium red onion, chopped (75g)",
     "4 Mission Carb Balance Burrito Flour Tortillas (10”)",
@@ -2133,7 +2133,7 @@
    "ingredients": [
     "@@H@@FOR THE BURGER AND FRIES:",
     "1 medium russet potato (150g)",
-    "6 oz (170g) lean ground beef",
+    "6 oz (170g) 93/7 lean ground beef",
     "Light spray of olive oil",
     "Salt and pepper, to taste",
     "Garlic powder, to taste",
@@ -2536,7 +2536,7 @@
    "id": "c17-082",
    "title": "Taco Bowls",
    "ingredients": [
-    "1 lb (450g) lean ground beef (93/7)",
+    "1 lb (450g) 93/7 lean ground beef",
     "1 medium bell pepper, diced (150g)",
     "1 medium onion, diced (150g)",
     "1 packet (28g) low-sodium taco seasoning",
@@ -3670,7 +3670,7 @@
     "2 large sweet potatoes (approx. 600g), cubed",
     "Light cooking spray (about 1 tsp total)",
     "½ white onion (75g), diced",
-    "1 lb (454g) lean ground beef (93/7)",
+    "1 lb (454g) 93/7 lean ground beef",
     "3 garlic cloves, minced",
     "¼ cup (60g) tomato paste",
     "½ cup (56g) shredded reduced-fat cheddar cheese",
@@ -3709,7 +3709,7 @@
     "2 large sweet potatoes (600g total), cubed",
     "Light cooking spray (1 tsp total)",
     "½ red onion (75g), diced",
-    "1 lb (454g) lean ground beef (93/7)",
+    "1 lb (454g) 93/7 lean ground beef",
     "3 garlic cloves, minced",
     "¼ cup (60ml) chicken broth",
     "¼ cup (60g) fire-roasted diced tomatoes",
@@ -4309,7 +4309,7 @@
    "title": "Garlic Butter Beef & Potato Bowl",
    "ingredients": [
     "@@H@@Beef Mixture:",
-    "1 lb (454g) lean ground beef (93/7 or 96/4)",
+    "1 lb (454g) 93/7 lean ground beef",
     "1 tbsp (15mL) olive oil",
     "1 tbsp (14g) butter (optional, for extra flavor)",
     "1 tbsp (15mL) low-sodium soy sauce",
