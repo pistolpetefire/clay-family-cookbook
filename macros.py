@@ -126,8 +126,8 @@ pasta|penne|rotini|spaghetti|fettuc|linguine|macaroni|elbow|shells|rigatoni|farf
 turkey bacon ; 220 26 3 12 ; 110 15 60
 (real )?bacon (bits|pieces|crumbles) ; 470 40 3 32 ; 110 85 85
 bacon ; 430 30 1.5 34 ; 110 22 88
-pepperoni ; 500 20 2 45 ; 130 2 56
 turkey pepperoni ; 250 31 2 12 ; 130 2 56
+pepperoni ; 500 20 2 45 ; 130 2 56
 salami|chorizo|italian sausage|ground sausage|breakfast sausage|\bsausage|bratwurst|hot ?dogs? ; 310 15 3 27 ; 140 75 454
 kielbasa ; 300 12 5 26 ; 140 397 397
 deli|lunch meat|sliced turkey|sliced ham|prosciutto ; 120 19 3 3 ; 140 28 112
