@@ -157,6 +157,7 @@ shrimp|prawns?|scallops?|crab|lobster|calamari ; 85 18 1 1 ; 145 15 454
 \bcod\b|tilapia|white fish|halibut|mahi|haddock|pollock|\bfish\b(?! sauce) ; 90 19 0 1 ; 140 140 450
 anchov ; 210 29 0 10 ; 0 3 3
 tofu|tempeh ; 110 12 3 6 ; 250 396 396
+zing zang|bloody mary mix ; 21 .5 4.4 0 ; 245 0 120
 (diced|crushed|fire[- ]roasted|whole peeled|stewed|petite) tomato|canned tomato|rotel|tomatoes (with|and) green|can.*tomatoes(?!.*paste) ; 30 1.3 6 .2 ; 240 283 400
 sun[- ]?dried tomato ; 210 5 23 14 ; 110 4 40
 tomato paste ; 82 4.3 19 .5 ; 262 170 33
