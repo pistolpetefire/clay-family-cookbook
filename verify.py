@@ -14,7 +14,7 @@ print('recipes', len(expected), 'dup pages', sum(1 for v in pages_used.values() 
 bad_title = [t for t,p in expected.values() if norm(t)[:25] not in norm(txt[p-1])]
 print('title not on page', len(bad_title), bad_title[:5])
 # overflow: recipe page followed by a page that is neither recipe nor divider
-starts = set(p for t,p in expected.values()) | set(meta['chap_pages'].values())
+starts = set(p for t,p in expected.values()) | set(meta['chap_pages'].values()) | set(meta.get('ref_pages', {}).values())
 toc_pages = list(range(meta['toc_page'], min(meta['chap_pages'].values())))
 print('toc pages', toc_pages)
 orphan = [i for i in range(min(meta['chap_pages'].values()), doc.page_count+1) if i not in starts]
@@ -22,6 +22,7 @@ print('orphan/overflow pages', orphan)
 # TOC links (named destinations)
 exp_by_dest = {slug: p for slug,(t,p) in expected.items()}
 for i,ch in enumerate(meta['chapters'],1): exp_by_dest[f'ch{i}'] = meta['chap_pages'][ch]
+exp_by_dest.update(meta.get('ref_pages', {}))
 dests = {}; bad = []
 for pno in toc_pages:
     for l in doc[pno-1].get_links():

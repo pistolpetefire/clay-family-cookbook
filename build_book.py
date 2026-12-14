@@ -308,6 +308,25 @@ COVER_SVG = '''<svg class="orn" viewBox="0 0 200 40" xmlns="http://www.w3.org/20
 <path d="M100 6 C92 14 92 26 100 34 C108 26 108 14 100 6 Z" fill="#B5532E" fill-opacity="0.15"/>
 <path d="M86 20 C90 12 96 12 100 20 C104 28 110 28 114 20"/><circle cx="82" cy="20" r="2" fill="#B5532E"/><circle cx="118" cy="20" r="2" fill="#B5532E"/></g></svg>'''
 
+REF = json.load(open('kitchen_reference.json'))
+def reference_html():
+    t, o = REF['temps'], REF['oven']
+    rows = ''.join(f'<tr><td class="rk">{esc(a)}</td><td class="rd">{esc(b)}</td><td class="rt">{esc(c)}</td><td class="rr">{esc(d)}</td></tr>' for a, b, c, d in t['rows'])
+    p1 = f'''<section class="refpage" id="ref-temps"><div class="rfoot"><span class="src">Source: <a href="{esc(t['source_url'])}">{esc(t['source'])}</a></span></div>
+<header class="band"><div class="chap">Kitchen Reference</div><h2 class="reftitle">{esc(t['title'])}</h2></header>
+<p class="refintro">{esc(t['intro'])}</p>
+<table class="reft"><thead><tr><th>Food</th><th>Includes</th><th>Done at</th><th>Rest / check</th></tr></thead><tbody>{rows}</tbody></table>
+<p class="refnote">Color is not a safe sign of doneness. A burger can brown before it reaches 160°F, so use a thermometer.</p></section>'''
+    body = ''
+    for g, items in o['groups']:
+        body += f'<tr class="rg"><td colspan="3">{esc(g)}</td></tr>' + ''.join(f'<tr><td class="rk2">{esc(a)}</td><td class="rt">{esc(b)}</td><td class="rt">{esc(c)}</td></tr>' for a, b, c in items)
+    p2 = f'''<section class="refpage" id="ref-oven"><div class="rfoot"><span class="src">Source: <a href="{esc(o['source_url'])}">USDA / FoodSafety.gov roasting charts</a></span></div>
+<header class="band"><div class="chap">Kitchen Reference</div><h2 class="reftitle">{esc(o['title'])}</h2></header>
+<p class="refintro">{esc(o['intro'])}</p>
+<table class="reft oven"><thead><tr><th>Food</th><th>Oven</th><th>Time</th></tr></thead><tbody>{body}</tbody></table>
+<p class="refnote">{esc(o['source'])}</p></section>'''
+    return p1 + p2
+
 def build(sizes):
     parts = [f'<!doctype html><html><head><meta charset="utf-8"><title>Kev\'s Collection of Recipes</title><meta name="author" content="Kev"><style>{CSS}</style></head><body>']
     parts.append(f'''<section class="cover"><div class="frame">
@@ -322,6 +341,8 @@ def build(sizes):
         toc.append(f'<div class="tch"><a href="#ch{ci}"><span class="tnum">{ci:02d}</span> {esc(ch)}</a></div>')
         for rec in book[ch]:
             toc.append(f'<div class="tr"><a href="#{rec["slug"]}">{esc(rec["title"])}</a></div>')
+    toc.append('<div class="tch"><a href="#ref"><span class="tnum">REF</span> Kitchen Reference</a></div>')
+    toc.append('<div class="tr"><a href="#ref-temps">Safe Internal Temperatures</a></div><div class="tr"><a href="#ref-oven">Oven Temperatures &amp; Times</a></div>')
     toc.append('</div></section>')
     parts += toc
     for ci, ch in enumerate(ORDER, 1):
@@ -330,6 +351,10 @@ def build(sizes):
 <a class="homebtn divhome" href="#contents">&#8962; Home</a><a class="homebtn divhome search" href="{SITE}">Search</a></section>''')
         for rec in book[ch]:
             parts.append(recipe_html(rec, f'{ci:02d}', sizes[rec['slug']]))
+    parts.append(f'''<section class="divider" id="ref"><div class="dnum">Reference</div>{COVER_SVG}
+<h1 class="dtitle">Kitchen Reference</h1><div class="dcount">Safe temps &amp; oven times</div>
+<a class="homebtn divhome" href="#contents">&#8962; Home</a><a class="homebtn divhome search" href="{SITE}">Search</a></section>''')
+    parts.append(reference_html())
     parts.append('</body></html>')
     return ''.join(parts)
 
@@ -353,7 +378,7 @@ if __name__ == '__main__':
     MAXF = 13.0
     def overflows(doc, ap):
         total = len(doc.pages)
-        starts = sorted(set(ap[k] for k in ap if k.startswith('r-') or re.fullmatch(r'ch\d+', k)))
+        starts = sorted(set(ap[k] for k in ap if k.startswith('r-') or re.fullmatch(r'ch\d+', k) or k == 'ref'))
         over = []
         for s in order:
             p = ap[s]; nxt = next((q for q in starts if q > p), total)
@@ -384,6 +409,6 @@ if __name__ == '__main__':
     print('final pages', total, 'overflow', len(over), flush=True)
     assert not over
     doc.write_pdf(OUT)
-    json.dump(dict(sizes=sizes, blank=blank, partial=partial, odd_serv=odd_serv, chapters={k: [(r['title'], r['slug'], ap[r['slug']]+1) for r in book[k]] for k in ORDER}, chap_pages={k: ap[f'ch{i}']+1 for i,k in enumerate(ORDER,1)}, total=total, toc_page=ap['contents']+1),
+    json.dump(dict(sizes=sizes, blank=blank, partial=partial, odd_serv=odd_serv, chapters={k: [(r['title'], r['slug'], ap[r['slug']]+1) for r in book[k]] for k in ORDER}, chap_pages={k: ap[f'ch{i}']+1 for i,k in enumerate(ORDER,1)}, total=total, toc_page=ap['contents']+1, ref_pages={k: ap[k]+1 for k in ('ref', 'ref-temps', 'ref-oven')}),
               open('build_meta.json','w'), indent=1)
     print('done', OUT)

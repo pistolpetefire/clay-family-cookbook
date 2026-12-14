@@ -29,6 +29,8 @@ The file name stays Clay-Family-Cookbook.pdf for every revision; the revision nu
 17. Poor College Kid Recipes (Aldi's) - 50 recipes
 18. Shredz Macro Masterpiece - 151 recipes
 
+**Kitchen Reference** (back of the book and on the search page): safe internal temperatures for meats, poultry, fish and eggs, and an oven temperature and time chart, from USDA / FoodSafety.gov. Data lives in kitchen_reference.json.
+
 ## Revision log
 
 - **Revision 1:** First edition, 404 recipes.

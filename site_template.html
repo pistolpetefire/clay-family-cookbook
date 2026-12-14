@@ -31,6 +31,13 @@ nav a{display:inline-block;background:#B5532E;color:#fff;text-decoration:none;fo
 .clear{background:none;color:#9a5b3a;padding:4px 0;text-decoration:underline}
 .has{color:#3F4A3C;font-weight:600}
 [hidden]{display:none!important}
+.rt{width:100%;border-collapse:collapse;font-size:15px;margin-bottom:6px}
+.rt th{text-align:left;font-size:12px;color:#B5532E;text-transform:uppercase;letter-spacing:1px;border-bottom:2px solid #B5532E;padding:6px 4px}
+.rt td{padding:7px 4px;border-bottom:1px solid #e2cdb8;vertical-align:top}
+.rt td.t{font-weight:700;color:#B5532E;white-space:nowrap}
+.rt tr.g td{background:#3F4A3C;color:#F6EEDF;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:1px}
+.rt small{display:block;color:#6b5d50;white-space:normal;font-weight:400}
+.reflink{display:block;margin:12px 0 2px;padding:12px;border-radius:10px;background:#F6EEDF;color:#3F4A3C;font-weight:700;text-decoration:none;text-align:center}
 </style></head><body>
 <header><h1>Kev's Collection of Recipes</h1></header>
 <main>
@@ -57,6 +64,7 @@ nav a{display:inline-block;background:#B5532E;color:#fff;text-decoration:none;fo
 <div class="row"><input id="addq" type="search" placeholder="e.g. feta, pesto, jalapeño" autocomplete="off"><button id="addb" type="button">Add</button></div>
 <button class="clear" id="clr" type="button">Clear all</button>
 </div>
+<a class="reflink" href="#ref">&#127777; Safe temps &amp; oven cooking times</a>
 <div id="count"></div><div id="list"></div>
 </section>
 <article id="recipe" hidden></article>
@@ -64,6 +72,7 @@ nav a{display:inline-block;background:#B5532E;color:#fff;text-decoration:none;fo
 <nav><a href="#">&#8962; Home</a><a href="Clay-Family-Cookbook.pdf">Full book (PDF)</a></nav>
 <script>
 const R=__DATA__;
+const REF=__REF__;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 R.forEach(r=>r.hay=(r.t+' '+r.ch+' '+r.i.join(' ')+' '+r.tags.join(' ')).toLowerCase());
@@ -121,7 +130,17 @@ function block(tag,items,heads){
   return `<${tag}>`+items.map((x,k)=>heads[k]?`<li class="sub">${esc(x)}</li>`:`<li>${esc(x)}</li>`).join('')+`</${tag}>`;
 }
 let back=0;
+function refPage(){
+  const t=REF.temps,o=REF.oven;
+  return `<h2>Kitchen Reference</h2><h3>${esc(t.title)}</h3><div class="note">${esc(t.intro)}</div>
+  <table class="rt"><tr><th>Food</th><th>Done at</th></tr>${t.rows.map(([a,b,c,d])=>`<tr><td><b>${esc(a)}</b>${b?`<small>${esc(b)}</small>`:''}</td><td class="t">${esc(c)}${d?`<small>${/^\d/.test(d)?'rest '+esc(d):esc(d)}</small>`:''}</td></tr>`).join('')}</table>
+  <p><a href="${esc(t.source_url)}">Source: ${esc(t.source)}</a></p>
+  <h3>${esc(o.title)}</h3><div class="note">${esc(o.intro)}</div>
+  <table class="rt"><tr><th>Food</th><th>Oven</th><th>Time</th></tr>${o.groups.map(([g,rows])=>`<tr class="g"><td colspan="3">${esc(g)}</td></tr>`+rows.map(([a,b,c])=>`<tr><td>${esc(a)}</td><td class="t">${esc(b)}</td><td class="t">${esc(c)}</td></tr>`).join('')).join('')}</table>
+  <div class="note">${esc(o.source)}</div><p><a href="${esc(o.source_url)}">USDA / FoodSafety.gov roasting charts</a></p>`;
+}
 function route(){
+  if(location.hash==='#ref'){if(!$('home').hidden) back=scrollY;$('recipe').innerHTML=refPage();$('home').hidden=true;$('recipe').hidden=false;scrollTo(0,0);return}
   const r=R.find(x=>x.id===location.hash.slice(1));
   if(!r){$('recipe').hidden=true;$('home').hidden=false;scrollTo(0,back);return}
   if(!$('home').hidden) back=scrollY;

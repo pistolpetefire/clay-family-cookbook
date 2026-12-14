@@ -1,0 +1,74 @@
+{
+ "temps": {
+  "title": "Safe Internal Temperatures",
+  "intro": "Check with an instant-read thermometer in the thickest part, away from bone, fat or gristle. Rest time means let the meat sit before cutting or eating.",
+  "source": "USDA / FoodSafety.gov safe minimum internal temperature chart",
+  "source_url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+  "rows": [
+   ["Chicken, turkey & other poultry", "Whole bird, breasts, thighs, legs, wings, ground poultry, poultry sausage, stuffing", "165°F", ""],
+   ["Ground beef, pork, lamb, veal", "Burgers, meatballs, meatloaf, pork or beef sausage", "160°F", ""],
+   ["Beef, bison, veal, goat, lamb", "Steaks, roasts, chops", "145°F", "3 min"],
+   ["Pork", "Chops, tenderloin, roasts, steaks", "145°F", "3 min"],
+   ["Ham", "Fresh or raw ham", "145°F", "3 min"],
+   ["Ham", "Precooked, to reheat (140°F if packaged in a USDA-inspected plant)", "165°F", ""],
+   ["Fish", "Salmon, tuna, cod, tilapia and other fillets or whole fish", "145°F", "or opaque and flakes with a fork"],
+   ["Shrimp, lobster, crab, scallops", "", "No temp", "cook until pearly white and opaque"],
+   ["Clams, oysters, mussels", "", "No temp", "cook until the shells open"],
+   ["Eggs", "Fried, scrambled, boiled", "No temp", "cook until yolk and white are firm"],
+   ["Egg dishes", "Frittata, quiche, egg bites", "160°F", ""],
+   ["Casseroles", "With or without meat", "165°F", ""],
+   ["Leftovers", "Any kind, when reheating", "165°F", ""],
+   ["Venison & rabbit", "Wild or farm-raised", "160°F", ""]
+  ]
+ },
+ "oven": {
+  "title": "Oven Temperatures & Times",
+  "intro": "Times are for a preheated oven and are a starting point: ovens, pan size and thickness all change them. For meat, always go by the internal temperature on the other chart, not the clock.",
+  "source": "Meat and poultry rows: USDA / FoodSafety.gov roasting charts. Rows marked * are common kitchen guidance.",
+  "source_url": "https://www.foodsafety.gov/food-safety-charts/meat-poultry-charts",
+  "groups": [
+   ["Chicken & Turkey", [
+    ["Chicken breast, boneless (about 4 oz)", "350°F", "20–30 min"],
+    ["Chicken breast, boneless (6–8 oz) *", "400°F", "20–25 min"],
+    ["Chicken breast, bone-in (6–8 oz)", "350°F", "30–40 min"],
+    ["Chicken thighs or legs, bone-in", "350°F", "40–50 min"],
+    ["Chicken drumsticks", "350°F", "35–45 min"],
+    ["Chicken wings", "350°F", "30–40 min"],
+    ["Whole chicken, 3–4 lb", "350°F", "1¼–1½ hr"],
+    ["Whole chicken, 5–7 lb", "350°F", "2–2¼ hr"],
+    ["Whole turkey, 12–14 lb, unstuffed", "325°F", "3–3¾ hr"],
+    ["Whole turkey, 14–18 lb, unstuffed", "325°F", "3¾–4¼ hr"]
+   ]],
+   ["Beef & Pork", [
+    ["Beef rib roast, boneless (4–6 lb)", "325°F", "28–33 min per lb"],
+    ["Beef round or rump roast (2½–4 lb)", "325°F", "30–35 min per lb"],
+    ["Beef tenderloin, whole (4–6 lb)", "425°F", "45–60 min total"],
+    ["Meatloaf, 2 lb loaf *", "350°F", "60–75 min"],
+    ["Meatballs, 1½ inch *", "400°F", "15–20 min"],
+    ["Pork tenderloin (½–1½ lb)", "425°F", "20–27 min total"],
+    ["Pork loin roast (2–5 lb)", "350°F", "20 min per lb"],
+    ["Pork chops, boneless 1 inch *", "400°F", "15–20 min"],
+    ["Pork ribs (2–4 lb)", "350°F", "1½–2 hr"],
+    ["Boston butt (3–6 lb)", "350°F", "45 min per lb"],
+    ["Ham, fully cooked, half bone-in (5–7 lb)", "325°F", "18–24 min per lb"],
+    ["Bacon on a sheet pan *", "400°F", "15–20 min"]
+   ]],
+   ["Fish & Seafood", [
+    ["Salmon fillet, about 1 inch thick *", "400°F", "12–15 min"],
+    ["White fish fillet (cod, tilapia) *", "400°F", "10–15 min"],
+    ["Shrimp, large *", "400°F", "8–10 min"]
+   ]],
+   ["Veggies & Sides", [
+    ["Potatoes, whole baked *", "400°F", "45–60 min"],
+    ["Sweet potatoes, whole *", "400°F", "45–60 min"],
+    ["Potato cubes or wedges *", "425°F", "25–35 min"],
+    ["Broccoli or cauliflower florets *", "425°F", "18–25 min"],
+    ["Green beans or asparagus *", "425°F", "10–15 min"],
+    ["Brussels sprouts, halved *", "400°F", "20–25 min"],
+    ["Carrots, cut *", "425°F", "20–30 min"],
+    ["Bell peppers, onions or zucchini *", "425°F", "15–20 min"],
+    ["Casserole, 9x13 (reheat to 165°F) *", "350°F", "30–45 min"]
+   ]]
+  ]
+ }
+}

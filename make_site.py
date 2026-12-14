@@ -44,5 +44,5 @@ for ci, ch in enumerate(ORDER, 1):
 
 blob = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 tpl = open('site_template.html').read()
-open('index.html', 'w').write(tpl.replace('__DATA__', blob).replace('__COUNT__', str(len(data))))
+open('index.html', 'w').write(tpl.replace('__DATA__', blob).replace('__COUNT__', str(len(data))).replace('__REF__', json.dumps(json.load(open('kitchen_reference.json')), ensure_ascii=False).replace('</', '<\\/')))
 print('index.html', len(data), 'recipes')
