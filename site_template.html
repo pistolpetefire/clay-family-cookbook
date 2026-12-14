@@ -23,6 +23,13 @@ li{margin-bottom:7px}
 a{color:#9a5b3a}
 nav{position:fixed;left:0;right:0;bottom:0;background:#FFFDF8;border-top:1px solid #e2cdb8;text-align:center;padding:10px 10px calc(10px + env(safe-area-inset-bottom))}
 nav a{display:inline-block;background:#B5532E;color:#fff;text-decoration:none;font-weight:700;border-radius:20px;padding:10px 22px;margin:0 4px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 8px}
+.chip{font-size:15px;padding:7px 12px;border:1px solid #cdb8a0;border-radius:18px;background:#fff;color:#2e2924;cursor:pointer}
+.chip.on{background:#3F4A3C;border-color:#3F4A3C;color:#F6EEDF}
+.chip.mine:after{content:" \00d7"}
+.row{display:flex;gap:8px}.row input{flex:1}.row button,.clear{font-size:15px;font-weight:700;border:0;border-radius:10px;background:#B5532E;color:#fff;padding:0 16px}
+.clear{background:none;color:#9a5b3a;padding:4px 0;text-decoration:underline}
+.has{color:#3F4A3C;font-weight:600}
 [hidden]{display:none!important}
 </style></head><body>
 <header><h1>Kev's Collection of Recipes</h1></header>
@@ -31,6 +38,7 @@ nav a{display:inline-block;background:#B5532E;color:#fff;text-decoration:none;fo
 <label for="cat">Find recipes</label>
 <select id="cat">
 <option value="">All recipes (__COUNT__)</option>
+<option value="have">What can I make? (pick ingredients I have)</option>
 <option value="high-protein">High protein (30g+)</option>
 <option value="healthy">Healthy (550 cal or less, 25g+ protein, 20g or less fat)</option>
 <option value="low-cal">Low calorie (400 or less)</option>
@@ -43,6 +51,12 @@ nav a{display:inline-block;background:#B5532E;color:#fff;text-decoration:none;fo
 <option value="other">Other (type a keyword)</option>
 </select>
 <div id="otherbox" hidden><label for="q">Keyword</label><input id="q" type="search" placeholder="e.g. cottage cheese, buffalo, lime" autocomplete="off"></div>
+<div id="havebox" hidden>
+<label>Tap what you have</label><div class="chips" id="chips"></div>
+<label for="addq">Something else?</label>
+<div class="row"><input id="addq" type="search" placeholder="e.g. feta, pesto, jalapeño" autocomplete="off"><button id="addb" type="button">Add</button></div>
+<button class="clear" id="clr" type="button">Clear all</button>
+</div>
 <div id="count"></div><div id="list"></div>
 </section>
 <article id="recipe" hidden></article>
@@ -53,9 +67,50 @@ const R=__DATA__;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 R.forEach(r=>r.hay=(r.t+' '+r.ch+' '+r.i.join(' ')+' '+r.tags.join(' ')).toLowerCase());
+const NB='(?!\\s*(broth|stock|bouillon|base|season|soup))';
+const ING=[['Chicken','chicken'+NB],['Ground beef','ground beef|beef \\(93|93/7|lean beef|beef mince'],['Steak','steak(?!\\s*sauce|\\s*season)|ribeye|sirloin|flank'],
+['Ground turkey','ground turkey|turkey'+NB],['Pork','pork(?!\\s*rind)|carnitas|\\bham\\b'],['Sausage','sausage|kielbasa|chorizo'],['Bacon','bacon'],
+['Shrimp','shrimp'],['Salmon','salmon'],['Eggs','\\beggs?\\b(?! noodle)|egg whites?'],
+['Mozzarella','mozzarella'],['Cheddar','cheddar'],['Parmesan','parmesan|parmigiano'],['Cream cheese','cream cheese'],['Cottage cheese','cottage cheese'],
+['Greek yogurt','greek yogurt|plain yogurt'],['Salad mix / lettuce','lettuce|romaine|salad mix|spring mix|iceberg|mixed greens|salad greens'],
+['Spinach','spinach'],['Carrots','carrot'],['Broccoli','broccoli'],['Bell peppers','bell pepper|red pepper|green pepper|yellow pepper|orange pepper|sweet pepper|mini pepper'],
+['Onion','onion(?!\\s*powder)'],['Mushrooms','mushroom'],['Tomatoes','tomato(?!\\s*(paste|sauce))|cherry tomatoes'],['Potatoes','(?<!sweet )potato(?!\\s*starch)'],
+['Sweet potatoes','sweet potato'],['Rice','\\brice\\b(?! (vinegar|wine|paper|cake))'],['Pasta','pasta(?! sauce)|spaghetti|penne|macaroni|orzo|rigatoni|shells|linguine|fettuc|gnocchi|noodle'],
+['Tortillas','tortilla'],['Beans','beans?\\b(?<!green beans?)|chickpea'],['Corn','\\bcorn\\b(?!\\s*starch)'],['Zucchini','zucchini'],['Cabbage / coleslaw','cabbage|coleslaw|slaw'],
+['Avocado','avocado|guacamole'],['Marinara','marinara|pasta sauce|pizza sauce|tomato sauce'],['Salsa','salsa'],['Ranch','ranch'],['Buffalo sauce','buffalo|hot sauce'],['Pickles','pickle']]
+ .map(([n,p])=>({n,re:new RegExp(p,'i')}));
+R.forEach(r=>r.ingtxt=r.i.filter((x,k)=>!r.ih[k]).join('\n'));
+const st=JSON.parse(localStorage.getItem('have')||'{"on":[],"mine":[]}');
+const save=()=>localStorage.setItem('have',JSON.stringify(st));
+const wre=w=>new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/s$/,'')+'(e?s)?','i');
+function haveList(){
+  return [...ING.filter(g=>st.on.includes(g.n)),...st.mine.map(w=>({n:w,re:wre(w)}))];
+}
+function chips(){
+  $('chips').innerHTML=ING.map(g=>`<button type="button" class="chip${st.on.includes(g.n)?' on':''}" data-n="${esc(g.n)}">${esc(g.n)}</button>`).join('')
+    +st.mine.map(w=>`<button type="button" class="chip on mine" data-m="${esc(w)}">${esc(w)}</button>`).join('');
+}
+$('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;
+  if(b.dataset.m!=null)st.mine=st.mine.filter(w=>w!==b.dataset.m);
+  else{const n=b.dataset.n;st.on=st.on.includes(n)?st.on.filter(x=>x!==n):[...st.on,n]}
+  save();chips();list()};
+function addMine(){$('addq').value.split(',').map(w=>w.trim().toLowerCase()).filter(w=>w&&!st.mine.includes(w)).forEach(w=>st.mine.push(w));
+  $('addq').value='';save();chips();list()}
+$('addb').onclick=addMine;$('addq').onkeydown=e=>{if(e.key==='Enter')addMine()};
+$('clr').onclick=()=>{st.on=[];st.mine=[];save();chips();list()};
+function haveSearch(){
+  const H=haveList();
+  if(!H.length){$('count').textContent='Tap a few ingredients above to see what you can make.';$('list').innerHTML='';return}
+  const hit=R.map(r=>{const m=H.filter(g=>g.re.test(r.ingtxt));return{r,m}}).filter(x=>x.m.length)
+    .sort((a,b)=>b.m.length-a.m.length||a.r.i.length-b.r.i.length||a.r.t.localeCompare(b.r.t));
+  $('count').textContent=hit.length?`${hit.length} recipes use your ingredients, best matches first`:'No recipes use those ingredients yet.';
+  $('list').innerHTML=hit.map(({r,m})=>`<a class="item" href="#${r.id}"><b>${esc(r.t)}</b><span class="has">Uses ${m.length} of ${H.length}: ${esc(m.map(g=>g.n).join(', '))}</span><br><span>${r.m.cal} cal · ${r.m.p}g protein${r.n?'':' (whole batch)'} · ${esc(r.ch)}</span></a>`).join('');
+}
 function list(){
   const c=$('cat').value, other=c==='other';
-  $('otherbox').hidden=!other;
+  $('otherbox').hidden=!other; $('havebox').hidden=c!=='have';
+  localStorage.setItem('cat',c);
+  if(c==='have') return haveSearch();
   const words=other?$('q').value.toLowerCase().split(/[\s,]+/).filter(Boolean):[];
   const hit=R.filter(r=>other?words.every(w=>r.hay.includes(w)):(!c||r.tags.includes(c)))
              .sort((a,b)=>a.t.localeCompare(b.t));
@@ -78,5 +133,6 @@ function route(){
   ${r.url&&/^https?:/.test(r.url)?`<p><a href="${esc(r.url)}">Source: ${esc(r.src||'original recipe')}</a></p>`:''}`;
   $('home').hidden=true;$('recipe').hidden=false;scrollTo(0,0);
 }
-$('cat').onchange=list; $('q').oninput=list; onhashchange=route; list(); route();
+if(localStorage.getItem('cat')==='have')$('cat').value='have';
+chips(); $('cat').onchange=list; $('q').oninput=list; onhashchange=route; list(); route();
 </script></body></html>
