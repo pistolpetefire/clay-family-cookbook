@@ -69,7 +69,7 @@ cream cheese|mascarpone|boursin ; 350 6 4 34 ; 232 227 112
 (reduced|light|lite|2%|part[- ]skim|low[- ]fat|50%).*(cheddar|mozz|mexican|cheese|jack|colby)|(cheddar|mozz\w*) .*(reduced|light|part[- ]skim) ; 280 27 4 17 ; 112 227 112
 parm|reggiano|romano|pecorino|asiago ; 400 35 4 27 ; 100 0 28
 feta|goat cheese|cotija|queso fresco|gorgonzola|blue cheese|brie ; 280 16 3 23 ; 150 170 56
-mozz ; 290 22 3 21 ; 112 227 112
+oaxaca|mozz ; 290 22 3 21 ; 112 227 112
 ricotta ; 140 10 5 9 ; 246 425 200
 velveeta|american cheese|cheese slices?|slices? .*cheese|provolone|cheese sticks?|string cheese ; 320 20 6 24 ; 112 21 42
 (queso|cheese) (sauce|dip|soup)|queso(?!.*fresco)|nacho cheese ; 150 5 8 11 ; 250 425 120
@@ -171,6 +171,9 @@ cherry tomato|grape tomato ; 18 .9 3.9 .2 ; 150 17 150
 tomato ; 18 .9 3.9 .2 ; 180 120 180
 salsa|pico ; 35 1.5 7 .2 ; 260 450 120
 enchilada sauce ; 40 1 6 1.5 ; 245 283 283
+(ancho|pasilla|mulato) chil ; 290 11 55 8 ; 0 15 15
+guajillo ; 290 11 55 8 ; 0 6 6
+(de )?arbol|chiles? de arbol ; 320 12 55 10 ; 0 1 1
 green chil|chiles\b|chilies\b ; 25 1 5 .2 ; 150 113 113
 chipotle paste|chipotle.*adobo|adobo|chipotle pepper|chipotles ; 90 3 14 3 ; 240 14 50
 buffalo sauce|buffalo wing ; 60 0 4 5 ; 240 340 120
@@ -334,6 +337,7 @@ pumpkin ; 2.9
 tater tots ; 2.2
 potato(?! ?starch) ; 2.1
 sun[- ]?dried tomato ; 12
+guajillo|ancho|pasilla|mulato|arbol ; 22
 tomato paste ; 4
 tomato sauce|passata|puree ; 1.5
 salsa|pico|rotel|diced tomato|crushed tomato|tomato ; 1.2
