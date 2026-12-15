@@ -15280,5 +15280,39 @@
   ],
   "notes": "All the cheeseburger flavor in one cozy pot. Blend the cottage cheese until totally smooth for a creamy soup.",
   "website_url": null
+ },
+ {
+  "id": "b5e9243b-ef4d-40fb-9c5e-73e81f85f0e1",
+  "url": null,
+  "title": "Beef & Noodle Stroganoff",
+  "cookbook": "Beef recipes",
+  "source_label": "Chaos, Coffee & Sarcasm (TikTok)",
+  "source_url": null,
+  "servings": 6,
+  "prep_time": null,
+  "cook_time": null,
+  "ingredients": [
+   "1 lb Lean ground beef (93/7)",
+   "1 small onion, diced",
+   "8 oz sliced mushrooms",
+   "2 garlic cloves, minced",
+   "1 can (10.5 oz) cream of mushroom soup",
+   "1 cup beef broth",
+   "1 cup sour cream",
+   "1 tsp Worcestershire sauce",
+   "1 tsp garlic powder",
+   "1 tsp onion powder",
+   "1/2 tsp salt",
+   "1/2 tsp black pepper",
+   "12 oz egg noodles"
+  ],
+  "instructions": [
+   "Cook the noodles: cook the egg noodles according to the package directions. Drain and set aside.",
+   "Brown the beef: in a large skillet over medium heat, cook the ground beef and onion until the beef is no longer pink. Drain any excess grease.",
+   "Add flavor: stir in the mushrooms and garlic. Cook 3 to 5 minutes, until the mushrooms are tender.",
+   "Make it creamy: add the cream of mushroom soup, beef broth, Worcestershire sauce, garlic powder, onion powder, salt and pepper. Stir and simmer for 5 to 7 minutes.",
+   "Finish it off: reduce the heat and stir in the sour cream until smooth. Add the cooked noodles and toss to coat. Serve warm."
+  ],
+  "notes": "The source doesn't list servings; 6 servings is an estimate used for the nutrition numbers."
  }
 ]
