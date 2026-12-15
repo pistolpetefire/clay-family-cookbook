@@ -122,6 +122,7 @@ tortellini|ravioli ; 290 12 45 7 ; 110 567 454
 zucchini noodles|zoodles|spaghetti squash|shirataki|konjac ; 25 1 5 .2 ; 150 400 400
 spaghetti sauce|pasta sauce|marinara|pizza sauce|red sauce|prego|traditional sauce|tomato basil ; 55 1.7 8 1.8 ; 250 680 500
 alfredo ; 140 3 6 12 ; 250 425 425
+orzo ; 370 13 75 1.5 ; 160 0 400
 pasta|penne|rotini|spaghetti|fettuc|linguine|macaroni|elbow|shells|rigatoni|farfalle|fusilli|orzo|cavatappi|conchiglie|bow ?tie|lasagna (noodle|sheet)|noodles|bucatini|pappardelle|rotelle|cellentani ; 370 13 75 1.5 ; 100 454 400
 (chicken|turkey) sausage|turkey smoked|turkey kielbasa ; 150 15 4 8 ; 135 75 340
 turkey bacon ; 220 26 3 12 ; 110 15 60
