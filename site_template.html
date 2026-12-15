@@ -44,6 +44,18 @@ a{color:var(--clay-d);text-underline-offset:3px}
 .mast h1{margin:0;font:700 25px/1.12 var(--serif);letter-spacing:-.01em;text-wrap:balance}
 .mast p{margin:4px 0 0;font-size:14px;color:var(--sage-ink);font-variant-numeric:tabular-nums}
 
+/* new adds */
+.new{margin:18px 0 0;padding:14px 16px 6px;border-radius:var(--r);background:var(--cream)}
+.new h2{display:flex;align-items:center;gap:8px;margin:0 0 2px;font:900 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay-d)}
+.new h2::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--clay)}
+.new a{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--cream-2);text-decoration:none;color:inherit;min-height:48px}
+.new a:first-of-type{border-top:0}
+.new a:active{opacity:.7}
+.new .nt{flex:1;min-width:0}
+.new b{display:block;font:700 17px/1.25 var(--serif);color:var(--ink);text-wrap:pretty}
+.new .nt span{display:block;font-size:13px;color:var(--ink-2);margin-top:2px}
+.new .ico{width:18px;height:18px;color:var(--ink-3)}
+
 /* mode switch */
 .seg{display:grid;grid-template-columns:1fr 1fr;background:var(--cream);border-radius:999px;padding:4px;margin:18px 0 0}
 .seg button{border:0;background:none;border-radius:999px;padding:10px 6px;font-weight:700;font-size:15px;color:var(--ink-2);min-height:44px}
@@ -178,6 +190,7 @@ nav a.on .ico{stroke-width:2.4}
 <div><h1>Kev's Collection of Recipes</h1><p>__COUNT__ recipes · __CHAPTERS__ chapters</p></div>
 </div></header>
 <main class="wrap">
+<section class="new" id="new" aria-labelledby="new-h" hidden><h2 id="new-h">New adds</h2><div id="newlist"></div></section>
 <div class="seg" role="tablist" aria-label="How to find recipes">
 <button type="button" role="tab" id="t-browse" aria-selected="true">Browse &amp; search</button>
 <button type="button" role="tab" id="t-have" aria-selected="false">What can I make?</button>
@@ -220,6 +233,7 @@ nav a.on .ico{stroke-width:2.4}
 <script>
 const R=__DATA__;
 const REF=__REF__;
+const NEW=__NEW__;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 R.forEach(r=>r.hay=(r.t+' '+r.ch+' '+r.i.join(' ')+' '+r.tags.join(' ')).toLowerCase());
@@ -240,6 +254,16 @@ const ING=[['Chicken','chicken'+NB],['Ground beef','ground beef|beef \\(93|93/7|
 ['Avocado','avocado|guacamole'],['Marinara','marinara|pasta sauce|pizza sauce|tomato sauce'],['Salsa','salsa'],['Ranch','ranch'],['Buffalo sauce','buffalo|hot sauce'],['Pickles','pickle']]
  .map(([n,p])=>({n,re:new RegExp(p,'i')}));
 R.forEach(r=>r.ingtxt=r.i.filter((x,k)=>!r.ih[k]).join('\n'));
+
+/* ---------- new adds (filled in by make_site.py on each rebuild) ---------- */
+const NEW_SHOW=3;
+(function(){
+  const fmt=d=>new Date(d).toLocaleDateString(undefined,{month:'short',day:'numeric'});
+  const rows=NEW.map(([id,d])=>[R.find(r=>r.id===id),d]).filter(x=>x[0]).slice(0,NEW_SHOW);
+  if(!rows.length)return;
+  $('newlist').innerHTML=rows.map(([r,d])=>`<a href="#${r.id}"><span class="nt"><b>${esc(r.t)}</b><span>${esc(r.ch)} · added ${fmt(d)}</span></span><svg class="ico"><use href="#i-right"/></svg></a>`).join('');
+  $('new').hidden=false;
+})();
 
 /* ---------- saved state ---------- */
 const st=JSON.parse(localStorage.getItem('have')||'{"on":[],"mine":[]}');

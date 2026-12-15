@@ -44,7 +44,46 @@ for ci, ch in enumerate(ORDER, 1):
                          sv=(f"Serves {r['serv']}" if r.get('serv') else r.get('serv_label')),
                          pr=r.get('prep'), ck=r.get('cook'), cost=r.get('cost')))
 
+# ---------- "New adds" on the home page ----------
+# Fully automatic: the committed index.html already lists every recipe id, so any id that isn't in it
+# yet is a new add and gets stamped with the build time. The newest NEW_KEEP stay in index.html (const NEW).
+# If index.html has no NEW list (first run, or it was deleted), it's rebuilt from the git history of index.html.
+import datetime, subprocess
+NEW_KEEP = 20
+def _ids(txt):
+    m = re.search(r'^const R=(\[.*\]);$', txt, re.M)
+    return [x['id'] for x in json.loads(m.group(1))] if m else None
+def _from_git():
+    seen, first = {}, True
+    try:
+        revs = subprocess.check_output(['git', 'log', '--reverse', '--format=%H %cI', '--', 'index.html'], text=True).split()
+    except (OSError, subprocess.CalledProcessError):
+        return []
+    for h, d in zip(revs[::2], revs[1::2]):
+        try:
+            ids = _ids(subprocess.check_output(['git', 'show', f'{h}:index.html'], text=True))
+        except subprocess.CalledProcessError:
+            continue
+        if ids is None: continue
+        for i in ids: seen.setdefault(i, None if first else d)
+        first = False
+    return sorted(([i, d] for i, d in seen.items() if d), key=lambda x: x[1], reverse=True)
+try:
+    prev = open('index.html').read()
+except OSError:
+    prev = ''
+m = re.search(r'^const NEW=(\[.*\]);$', prev, re.M)
+old_ids = _ids(prev)
+if m and old_ids is not None:
+    adds = json.loads(m.group(1))
+    now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat()
+    adds = [[d['id'], now] for d in data if d['id'] not in set(old_ids)][::-1] + adds
+else:
+    adds = _from_git()
+have = {d['id'] for d in data}
+adds = [a for a in adds if a[0] in have][:NEW_KEEP]
+
 blob = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 tpl = open('site_template.html').read()
-open('index.html', 'w').write(tpl.replace('__DATA__', blob).replace('__COUNT__', str(len(data))).replace('__CHAPTERS__', str(len(ORDER))).replace('__REF__', json.dumps(json.load(open('kitchen_reference.json')), ensure_ascii=False).replace('</', '<\\/')))
-print('index.html', len(data), 'recipes')
+open('index.html', 'w').write(tpl.replace('__DATA__', blob).replace('__NEW__', json.dumps(adds)).replace('__COUNT__', str(len(data))).replace('__CHAPTERS__', str(len(ORDER))).replace('__REF__', json.dumps(json.load(open('kitchen_reference.json')), ensure_ascii=False).replace('</', '<\\/')))
+print('index.html', len(data), 'recipes; newest:', ', '.join(next(d['t'] for d in data if d['id'] == a[0]) for a in adds[:3]))
