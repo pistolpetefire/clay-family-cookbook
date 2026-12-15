@@ -8,7 +8,7 @@ The file name stays Clay-Family-Cookbook.pdf for every revision; the revision nu
 
 **Search page:** https://pistolpetefire.github.io/clay-family-cookbook/
 
-## Chapters (560 recipes, 18 chapters)
+## Chapters (561 recipes, 18 chapters)
 
 1. Appetizers - 6 recipes
 2. Burritos & Wraps - 28 recipes
@@ -26,7 +26,7 @@ The file name stays Clay-Family-Cookbook.pdf for every revision; the revision nu
 14. Sides & Veggies - 8 recipes
 15. Sauces, Dressings & Marinades - 12 recipes
 16. Breakfast, Baking & Sweets - 8 recipes
-17. Poor College Kid Recipes (Aldi's) - 50 recipes
+17. Poor College Kid Recipes (Aldi's) - 51 recipes
 18. Shredz Macro Masterpiece - 151 recipes
 
 **Kitchen Reference** (back of the book and on the search page): safe internal temperatures for meats, poultry, fish and eggs, and an oven temperature and time chart, from USDA / FoodSafety.gov. Data lives in kitchen_reference.json.
