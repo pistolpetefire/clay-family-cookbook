@@ -95,6 +95,7 @@ bread ?crumbs|panko|bread crumbs ; 390 13 72 5 ; 108 0 54
 croutons ; 420 11 70 10 ; 30 0 30
 breads?\b|toast|sourdough|texas ; 265 9 49 3.5 ; 45 36 144
 pizza (dough|crust) ; 270 8 50 3.5 ; 0 250 400
+(refrigerated|canned) biscuits?|grands biscuit ; 295 7 40 12 ; 0 58 464
 (crescent|biscuit)|puff pastry|pie crust|phyllo ; 380 6 40 21 ; 0 60 320
 self[- ]rising|flour(?!.*(tortilla|wrap))|bisquick|pancake mix|kodiak ; 364 10 76 1 ; 120 0 60
 almond flour|almond meal ; 590 21 20 52 ; 96 0 48

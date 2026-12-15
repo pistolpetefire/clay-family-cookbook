@@ -7,6 +7,7 @@ def ALL(r): return (r['title']+' '+' '.join(r['ingredients'])+' '+' '.join(r['in
 
 # manual overrides by title substring (lowercase) -> chapter
 OVR = {
+'chicken pot pie biscuit bake':'Chicken',
  'ground chicken nuggets':'Chicken',
  'tandoori chicken':'Chicken',
  'spatchcocked chicken':'Chicken',
