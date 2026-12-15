@@ -330,6 +330,7 @@ zucchini|squash ; 1.1
 cucumber ; .7
 sweet potato ; 3
 pumpkin ; 2.9
+tater tots ; 2.2
 potato(?! ?starch) ; 2.1
 sun[- ]?dried tomato ; 12
 tomato paste ; 4
