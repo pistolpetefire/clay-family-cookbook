@@ -15351,5 +15351,38 @@
   ],
   "notes": "The source doesn't give a serving count; 6 servings is an estimate used for the nutrition numbers.",
   "website_url": null
+ },
+ {
+  "id": "3eb41e8d-cb31-488b-9c8a-4faa0db9ec5e",
+  "url": null,
+  "title": "Loaded Potato Soup",
+  "cookbook": "Soup recipes",
+  "source_label": "Chaos, Coffee & Sarcasm (TikTok)",
+  "source_url": null,
+  "servings": 6,
+  "prep_time": null,
+  "cook_time": null,
+  "ingredients": [
+   "3 lb russet potatoes (6 to 8 medium), peeled and diced",
+   "1 small onion, diced",
+   "4 cups chicken broth",
+   "1 cup whole milk",
+   "1 cup heavy cream",
+   "4 oz cream cheese (1/2 block), cubed",
+   "2 cups shredded cheddar cheese, plus extra for topping",
+   "6 slices bacon, cooked and crumbled (or bacon bits)",
+   "2 green onions, sliced",
+   "Salt and pepper, to taste"
+  ],
+  "instructions": [
+   "Cook the bacon until crispy, then crumble and set aside.",
+   "In a large pot or Dutch oven, sauté the diced onion for 3 to 4 minutes, until softened.",
+   "Add the diced potatoes and chicken broth. Bring to a boil, then reduce the heat, cover and simmer 12 to 15 minutes, until the potatoes are tender.",
+   "Stir in the milk, heavy cream and cream cheese. Whisk until smooth and creamy.",
+   "Add the shredded cheddar and stir until melted.",
+   "Season with salt and pepper to taste.",
+   "Ladle into bowls and top with the crumbled bacon, extra cheddar and sliced green onions."
+  ],
+  "notes": "Creamy, cheesy and so cozy. The source gives no serving count; macros assume about 6 servings."
  }
 ]
