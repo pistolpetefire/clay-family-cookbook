@@ -99,6 +99,7 @@ OVR = {
  'southern hash browns':'Sides & Veggies',
  'chicken bacon ranch pockets':'Pizza, Sandwiches & Handhelds',
  'kielbasa puff pastry roll-ups':'Appetizers',
+ 'creamy chicken & dumplings':'Soups, Stews & Chili',
 }
 def ov(r):
     t=T(r)
