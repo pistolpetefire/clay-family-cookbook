@@ -238,7 +238,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 R.forEach(r=>r.hay=(r.t+' '+r.ch+' '+r.i.join(' ')+' '+r.tags.join(' ')).toLowerCase());
 const CATS=[['','All'],['high-protein','High protein','30g or more protein per serving'],['healthy','Healthy','550 cal or less, 25g+ protein, 20g or less fat per serving'],
-['low-cal','Low calorie','400 calories or less per serving'],['low-carb','Low carb','20g carbs or less per serving'],['chicken','Chicken'],['beef','Beef'],['turkey','Turkey'],
+['low-cal','Low calorie','500 calories or less per serving'],['low-carb','Low carb','20g carbs or less per serving'],['chicken','Chicken'],['beef','Beef'],['turkey','Turkey'],
 ['pork','Pork'],['seafood','Seafood'],['eggs','Eggs'],['pasta','Pasta'],['rice','Rice'],['potatoes','Potatoes'],['crockpot','Crockpot'],['breakfast','Breakfast'],
 ['dessert','Dessert'],['meatless','Meatless']];
 const NB='(?!\\s*(broth|stock|bouillon|base|season|soup))';

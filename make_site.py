@@ -23,7 +23,7 @@ for ci, ch in enumerate(ORDER, 1):
         if m['p'] >= 30: tags.append('high-protein')
         if r['mserv'] and m['cal'] <= 550 and m['p'] >= 25 and m['f'] <= 20: tags.append('healthy')
         if r['mserv'] and m['c'] <= 20: tags.append('low-carb')
-        if r['mserv'] and m['cal'] <= 400: tags.append('low-cal')
+        if r['mserv'] and m['cal'] <= 500: tags.append('low-cal')
         tag('chicken', r'chicken(?!\s*(broth|stock|bouillon|base|season))')
         tag('beef', r'(beef(?!\s*(broth|stock|bouillon|base|season|bacon))|steak(?!\s*sauce)|ribeye|brisket)')
         tag('turkey', r'turkey')
