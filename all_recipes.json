@@ -15142,5 +15142,39 @@
   ],
   "notes": "Blended cottage cheese tastes like ricotta, with way more protein.",
   "website_url": null
+ },
+ {
+  "id": "44ce6dfc-73f5-4171-aa9f-bea64ab2e45a",
+  "url": null,
+  "title": "Greek Lemon Chicken & Rice Bake",
+  "cookbook": "Chicken recipes",
+  "source_label": "FoodandFit101 (TikTok)",
+  "source_url": null,
+  "servings": 4,
+  "prep_time": "15m",
+  "cook_time": "60m",
+  "ingredients": [
+   "1 1/2 lb (680 g) chicken breast",
+   "1 tbsp olive oil",
+   "1 lemon (zest + 3 tbsp juice)",
+   "2 tsp dried oregano, divided",
+   "1 cup (185 g) long-grain rice, uncooked",
+   "2 1/4 cups (540 ml) chicken broth, hot",
+   "1 onion (110 g), diced",
+   "3 garlic cloves, minced",
+   "2 cups cherry tomatoes",
+   "1/2 cup (75 g) crumbled feta",
+   "1/4 cup (40 g) black olives",
+   "Fresh parsley, salt and pepper"
+  ],
+  "instructions": [
+   "Preheat the oven to 375°F (190°C). In a 9x13-inch dish, stir together the rice, onion, garlic, hot broth, lemon juice and 1 tsp of the oregano.",
+   "Cut the chicken into 2-inch chunks and toss with the oil, lemon zest, remaining oregano, salt and pepper. Arrange on top of the rice.",
+   "Cover tightly with foil and bake 45 to 50 minutes, until the rice is tender and the chicken reaches 165°F (74°C).",
+   "Uncover, scatter the tomatoes over the top and bake 10 minutes more, until they burst.",
+   "Top with the feta, olives and parsley."
+  ],
+  "notes": "Use hot broth and cover the dish tightly with foil so the rice steams evenly.",
+  "website_url": null
  }
 ]
