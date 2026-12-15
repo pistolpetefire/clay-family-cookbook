@@ -158,6 +158,7 @@ shrimp|prawns?|scallops?|crab|lobster|calamari ; 85 18 1 1 ; 145 15 454
 anchov ; 210 29 0 10 ; 0 3 3
 tofu|tempeh ; 110 12 3 6 ; 250 396 396
 zing zang|bloody mary mix ; 21 .5 4.4 0 ; 245 0 120
+stuffing mix|stove top ; 393 10.7 71 5.4 ; 100 0 170
 (diced|crushed|fire[- ]roasted|whole peeled|stewed|petite) tomato|canned tomato|rotel|tomatoes (with|and) green|can.*tomatoes(?!.*paste) ; 30 1.3 6 .2 ; 240 283 400
 sun[- ]?dried tomato ; 210 5 23 14 ; 110 4 40
 tomato paste ; 82 4.3 19 .5 ; 262 170 33
@@ -231,7 +232,7 @@ sweet potato ; 86 1.6 20 .1 ; 135 180 450
 tater tots|hash ?browns|fries|wedges frozen|potato waffles ; 170 2 25 7 ; 130 9 450
 mashed potato ; 90 2 16 2 ; 210 600 600
 potato|little yellows|russets? ; 77 2 17.5 .1 ; 150 170 700
-(black|pinto|kidney|red|chili|ranch) beans?|chickpeas|garbanzo|\bbeans?\b(?!.*(green|sprout|vanilla)) ; 100 6.5 18 .6 ; 200 250 425
+(black|pinto|kidney|red|chili|ranch) beans?|chickpeas|garbanzo|(?<!green )(?<!wax )\bbeans?\b(?!.*(green|sprout|vanilla)) ; 100 6.5 18 .6 ; 200 250 425
 refried ; 90 5 15 1.5 ; 240 454 454
 lentils ; 350 25 60 1 ; 190 0 190
 edamame ; 120 11 9 5 ; 155 0 155
@@ -304,6 +305,7 @@ cocoa|cacao ; 33
 chocolate chips|chocolate ; 6
 peanuts?|almonds?|pecans?|walnuts?|pistachio|nuts|pine nut|cashew ; 8
 coconut (flake|shred)|shredded coconut ; 14
+stuffing mix|stove top ; 3.6
 (green|wax) beans? ; 3
 refried ; 4
 (black|pinto|kidney|red|white|cannellini|navy|great northern|chili|ranch|butter) beans?|chickpeas|garbanzo|\bbeans\b ; 6
