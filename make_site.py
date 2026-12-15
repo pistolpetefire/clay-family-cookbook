@@ -40,9 +40,11 @@ for ci, ch in enumerate(ORDER, 1):
         data.append(dict(id=r['slug'], t=r['title'], ch=ch, i=ings, s=steps,
                          ih=[is_heading(x) for x in r['ings']], sh=[is_heading(x) for x in r['steps']],
                          m=m, n=r['mserv'], a=r['assumed'], tags=tags, url=r.get('src_url'), src=r.get('src_label'),
-                         pg=pages.get(r['slug'])))
+                         pg=pages.get(r['slug']),
+                         sv=(f"Serves {r['serv']}" if r.get('serv') else r.get('serv_label')),
+                         pr=r.get('prep'), ck=r.get('cook'), cost=r.get('cost')))
 
 blob = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 tpl = open('site_template.html').read()
-open('index.html', 'w').write(tpl.replace('__DATA__', blob).replace('__COUNT__', str(len(data))).replace('__REF__', json.dumps(json.load(open('kitchen_reference.json')), ensure_ascii=False).replace('</', '<\\/')))
+open('index.html', 'w').write(tpl.replace('__DATA__', blob).replace('__COUNT__', str(len(data))).replace('__CHAPTERS__', str(len(ORDER))).replace('__REF__', json.dumps(json.load(open('kitchen_reference.json')), ensure_ascii=False).replace('</', '<\\/')))
 print('index.html', len(data), 'recipes')

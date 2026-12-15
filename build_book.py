@@ -271,7 +271,7 @@ def recipe_html(rec, chap_no, f):
     for s in rec['steps']:
         if is_heading(s): st.append(f'<div class="ssub">{esc(s.rstrip(":"))}</div>')
         else:
-            n += 1; st.append(f'<div class="step"><span class="num">{n}</span><div class="txt">{esc(s)}</div></div>')
+            n += 1; st.append(f'<div class="step"><span class="num"><i>{n}</i></span><div class="txt">{esc(s)}</div></div>')
     step_html = ''.join(st) if rec['steps'] else '<p class="missing">Instructions were not listed in ReciMe.</p>'
     if not rec['ings'] or not rec['steps']:
         if rec['src_url']:
@@ -297,7 +297,8 @@ def recipe_html(rec, chap_no, f):
     title_cls = 'title long' if len(rec['title']) > 48 else 'title'
     return f'''<section class="recipe" id="{rec['slug']}" style="font-size:{f}pt">
 <div class="rfoot"><span class="src">{src}</span></div>
-<header class="band"><div class="chap">Chapter {chap_no} &middot; {esc(rec['chapter'])}</div>
+<div class="rhead"><b>{chap_no}</b> {esc(rec['chapter'])}</div>
+<header class="band">
 <h2 class="{title_cls}">{esc(rec['title'])}</h2><div class="pills">{''.join(pills)}</div></header>
 <table class="body"><tr><td class="lcol"><h3>Ingredients</h3>{ing_html}</td><td class="rcol"><h3>Instructions</h3>{step_html}</td></tr></table>
 {macro_html}
@@ -308,12 +309,15 @@ COVER_SVG = '''<svg class="orn" viewBox="0 0 200 40" xmlns="http://www.w3.org/20
 <path d="M100 6 C92 14 92 26 100 34 C108 26 108 14 100 6 Z" fill="#B5532E" fill-opacity="0.15"/>
 <path d="M86 20 C90 12 96 12 100 20 C104 28 110 28 114 20"/><circle cx="82" cy="20" r="2" fill="#B5532E"/><circle cx="118" cy="20" r="2" fill="#B5532E"/></g></svg>'''
 
+DIV_SVG = COVER_SVG.replace('#B5532E', '#E9B38F').replace('class="orn"', 'class="orn dorn"')
+
 REF = json.load(open('kitchen_reference.json'))
 def reference_html():
     t, o = REF['temps'], REF['oven']
     rows = ''.join(f'<tr><td class="rk">{esc(a)}</td><td class="rd">{esc(b)}</td><td class="rt">{esc(c)}</td><td class="rr">{esc(d)}</td></tr>' for a, b, c, d in t['rows'])
     p1 = f'''<section class="refpage" id="ref-temps"><div class="rfoot"><span class="src">Source: <a href="{esc(t['source_url'])}">{esc(t['source'])}</a></span></div>
-<header class="band"><div class="chap">Kitchen Reference</div><h2 class="reftitle">{esc(t['title'])}</h2></header>
+<div class="rhead"><b>REF</b> Kitchen Reference</div>
+<header class="band"><h2 class="reftitle">{esc(t['title'])}</h2></header>
 <p class="refintro">{esc(t['intro'])}</p>
 <table class="reft"><thead><tr><th>Food</th><th>Includes</th><th>Done at</th><th>Rest / check</th></tr></thead><tbody>{rows}</tbody></table>
 <p class="refnote">Color is not a safe sign of doneness. A burger can brown before it reaches 160°F, so use a thermometer.</p></section>'''
@@ -321,7 +325,8 @@ def reference_html():
     for g, items in o['groups']:
         body += f'<tr class="rg"><td colspan="3">{esc(g)}</td></tr>' + ''.join(f'<tr><td class="rk2">{esc(a)}</td><td class="rt">{esc(b)}</td><td class="rt">{esc(c)}</td></tr>' for a, b, c in items)
     p2 = f'''<section class="refpage" id="ref-oven"><div class="rfoot"><span class="src">Source: <a href="{esc(o['source_url'])}">USDA / FoodSafety.gov roasting charts</a></span></div>
-<header class="band"><div class="chap">Kitchen Reference</div><h2 class="reftitle">{esc(o['title'])}</h2></header>
+<div class="rhead"><b>REF</b> Kitchen Reference</div>
+<header class="band"><h2 class="reftitle">{esc(o['title'])}</h2></header>
 <p class="refintro">{esc(o['intro'])}</p>
 <table class="reft oven"><thead><tr><th>Food</th><th>Oven</th><th>Time</th></tr></thead><tbody>{body}</tbody></table>
 <p class="refnote">{esc(o['source'])}</p></section>'''
@@ -346,13 +351,13 @@ def build(sizes):
     toc.append('</div></section>')
     parts += toc
     for ci, ch in enumerate(ORDER, 1):
-        parts.append(f'''<section class="divider" id="ch{ci}"><div class="dnum">Chapter {ci:02d}</div>{COVER_SVG}
-<h1 class="dtitle">{esc(ch)}</h1><div class="dcount">{len(book[ch])} recipes</div>
+        parts.append(f'''<section class="divider" id="ch{ci}"><div class="dnum">{ci:02d}</div>
+<h1 class="dtitle">{esc(ch)}</h1>{DIV_SVG}<div class="dcount">{len(book[ch])} recipes</div>
 <a class="homebtn divhome" href="#contents">&#8962; Home</a><a class="homebtn divhome search" href="{SITE}">Search</a></section>''')
         for rec in book[ch]:
             parts.append(recipe_html(rec, f'{ci:02d}', sizes[rec['slug']]))
-    parts.append(f'''<section class="divider" id="ref"><div class="dnum">Reference</div>{COVER_SVG}
-<h1 class="dtitle">Kitchen Reference</h1><div class="dcount">Safe temps &amp; oven times</div>
+    parts.append(f'''<section class="divider" id="ref"><div class="dnum dref"></div>
+<h1 class="dtitle">Kitchen Reference</h1>{DIV_SVG}<div class="dcount">Safe temps &amp; oven times</div>
 <a class="homebtn divhome" href="#contents">&#8962; Home</a><a class="homebtn divhome search" href="{SITE}">Search</a></section>''')
     parts.append(reference_html())
     parts.append('</body></html>')
