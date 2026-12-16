@@ -39,10 +39,11 @@ The file name stays Clay-Family-Cookbook.pdf for every revision; the revision nu
 - **Revision 3 (Dec 11, 2026):** Added the 151-recipe *Shredz Macro Masterpiece* chapter by Hunter Micheletto (@hunt4shredz), including 10 sauces. 605 recipes, 17 chapters.
 
 - **Revision 4 (Dec 12, 2026):** Renamed to *Kev's Collection of Recipes* with a new chef-dog cover; Home and Search buttons on every page; added a search page; added estimated macros to every recipe; removed recipes with missing or broken instructions and exact duplicates; fixed typos. 546 recipes.
+- **Revision 5 (Dec 15, 2026):** Appetizers and Air Fryer chapters; Kitchen Reference pages (safe temperatures, oven times, measurements, grams to ounces); US amounts next to grams; new site design with "What can I make" and New adds; new recipes. From here on the cover's revision and date update automatically.
 
 ## Building a new revision
 
 1. Update the recipe data (all_recipes.json, aldi_college_recipes.json). A new standalone chapter goes in its own JSON file in extra_chapters/ (e.g. 17.json), named by chapter number so it loads last.
 2. Rebuild: python3 build_book.py --reuse (keeps existing page sizing; omit --reuse for a full re-fit). Add --refit to re-fit pages changed by edits.
 3. Run python3 make_site.py to regenerate the search page, then check with python3 verify.py. Book fonts (Playfair Display, Lato, Lora, Great Vibes) must be installed.
-4. Commit, then tag and publish a GitHub Release revN with the PDF attached as Clay-Family-Cookbook-RevN.pdf.
+4. Commit, including revision.json. The cover's revision number and date are automatic: the first build on a new day (US Central time) bumps the revision in revision.json and stamps that date; more builds the same day keep it. The recipe count on the cover is always the live total.

@@ -6,9 +6,24 @@ from weasyprint import HTML
 
 OUT = 'Clay-Family-Cookbook.pdf'
 
-# ---------- revision (bump for each published revision) ----------
-REVISION = 4
-REVISION_DATE = "December 12, 2026"
+# ---------- revision (automatic) ----------
+# revision.json holds the current revision and its date. The first build on a
+# new day (US Central time) bumps the revision and stamps that day's date, so
+# the cover never goes stale. Rebuilding again the same day keeps both.
+def _revision():
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    today = datetime.now(ZoneInfo('America/Chicago')).date().isoformat()
+    try:
+        r = json.load(open('revision.json'))
+    except FileNotFoundError:
+        r = {'revision': 0, 'date': ''}
+    if r['date'] != today:
+        r = {'revision': r['revision'] + 1, 'date': today}
+        open('revision.json', 'w').write(json.dumps(r, indent=1) + '\n')
+    d = datetime.strptime(r['date'], '%Y-%m-%d')
+    return r['revision'], f"{d:%B} {d.day}, {d.year}"
+REVISION, REVISION_DATE = _revision()
 
 # ---------- cleaning ----------
 REPL = {'\u2011':'-', '\u2010':'-', '\u02da':'\u00b0', '\u2043':'\u2013', '\u25a0':'', '\u2063':'', '\u200b':'', '\u200d':'',
