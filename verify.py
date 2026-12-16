@@ -66,3 +66,7 @@ allt = ''.join(txt)
 odd = collections.Counter(c for c in allt if ord(c) > 0x2000 and c not in '\u2013\u2014\u2018\u2019\u201c\u201d\u2026\u21a9\u2192')
 print('unusual chars', odd.most_common(20))
 print('replacement chars', allt.count('\ufffd'))
+# metric amounts without a US amount next to them (Kev: "we no speaks grams")
+import us_units
+nous = us_units.scan()
+print('lines with grams/ml but no US amount', len(nous), [(t, l[:60]) for _, t, _, l, _ in nous[:5]])
