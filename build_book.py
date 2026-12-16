@@ -344,7 +344,40 @@ def reference_html():
 <p class="refintro">{esc(o['intro'])}</p>
 <table class="reft oven"><thead><tr><th>Food</th><th>Oven</th><th>Time</th></tr></thead><tbody>{body}</tbody></table>
 <p class="refnote">{esc(o['source'])}</p></section>'''
-    return p1 + p2
+    m, w = REF['measure'], REF['weights']
+    def pairs(rows, cls, n=2):
+        h = (len(rows) + n - 1) // n
+        out = ''
+        for i in range(h):
+            out += '<tr>'
+            for j in range(n):
+                a = rows[i + j * h] if i + j * h < len(rows) else ['', '']
+                out += f'<td class="{cls[0]}{" c2" if j else ""}">{esc(a[0])}</td><td class="{cls[1]}">{esc(a[1])}</td>'
+            out += '</tr>'
+        return out
+    eq = ''.join(f'<tr><td class="rk">{esc(a)}</td><td class="rd">{esc(b)}</td><td class="rt">{esc(c)}</td><td class="rt">{esc(d)}</td></tr>' for a, b, c, d in m['equiv'])
+    p3 = f'''<section class="refpage" id="ref-measure"><div class="rfoot"><span class="src">US customary measures</span></div>
+<div class="rhead"><b>REF</b> Kitchen Reference</div>
+<header class="band"><h2 class="reftitle">{esc(m['title'])}</h2></header>
+<p class="refintro">{esc(m['intro'])}</p>
+<h3 class="refsub">Abbreviations</h3>
+<table class="reft abbr"><tbody>{pairs(m['abbrevs'], ('ra', 'rm'))}</tbody></table>
+<p class="refnote tight">{esc(m['abbrev_note'])}</p>
+<h3 class="refsub">Equivalents</h3>
+<table class="reft eqv"><thead><tr><th>Measure</th><th>Same as</th><th>Fluid oz</th><th>Metric</th></tr></thead><tbody>{eq}</tbody></table>
+<p class="refnote">{esc(m['note'])}</p></section>'''
+    body = ''
+    for g, items in w['groups']:
+        body += f'<tr class="rg"><td colspan="4">{esc(g)}</td></tr>' + ''.join(f'<tr><td class="rk2">{esc(a)}</td><td class="rd2">{esc(b)}</td><td class="rt">{esc(c)}</td><td class="rt">{esc(d)}</td></tr>' for a, b, c, d in items)
+    p4 = f'''<section class="refpage" id="ref-weights"><div class="rfoot"><span class="src">Source: <a href="{esc(w['source_url'])}">{esc(w['source'])}</a></span></div>
+<div class="rhead"><b>REF</b> Kitchen Reference</div>
+<header class="band"><h2 class="reftitle">{esc(w['title'])}</h2></header>
+<p class="refintro">{esc(w['intro'])}</p>
+<h3 class="refsub">Grams to ounces</h3>
+<table class="reft abbr gz"><tbody>{pairs(w['g_oz'], ('rt', 'rm'), 3)}</tbody></table>
+<h3 class="refsub">Grams per cup or spoon</h3>
+<table class="reft oven cups"><thead><tr><th>Ingredient</th><th>Amount</th><th>Grams</th><th>Ounces</th></tr></thead><tbody>{body}</tbody></table></section>'''
+    return p1 + p2 + p3 + p4
 
 def build(sizes):
     parts = [f'<!doctype html><html><head><meta charset="utf-8"><title>Kev\'s Collection of Recipes</title><meta name="author" content="Kev"><style>{CSS}</style></head><body>']
@@ -361,7 +394,7 @@ def build(sizes):
         for rec in book[ch]:
             toc.append(f'<div class="tr"><a href="#{rec["slug"]}">{esc(rec["title"])}</a></div>')
     toc.append('<div class="tch"><a href="#ref"><span class="tnum">REF</span> Kitchen Reference</a></div>')
-    toc.append('<div class="tr"><a href="#ref-temps">Safe Internal Temperatures</a></div><div class="tr"><a href="#ref-oven">Oven Temperatures &amp; Times</a></div>')
+    toc.append('<div class="tr"><a href="#ref-temps">Safe Internal Temperatures</a></div><div class="tr"><a href="#ref-oven">Oven Temperatures &amp; Times</a></div><div class="tr"><a href="#ref-measure">Measurements &amp; Abbreviations</a></div><div class="tr"><a href="#ref-weights">Grams, Ounces &amp; Cups</a></div>')
     toc.append('</div></section>')
     parts += toc
     for ci, ch in enumerate(ORDER, 1):
@@ -371,7 +404,7 @@ def build(sizes):
         for rec in book[ch]:
             parts.append(recipe_html(rec, f'{ci:02d}', sizes[rec['slug']]))
     parts.append(f'''<section class="divider" id="ref"><div class="dnum dref"></div>
-<h1 class="dtitle">Kitchen Reference</h1>{DIV_SVG}<div class="dcount">Safe temps &amp; oven times</div>
+<h1 class="dtitle">Kitchen Reference</h1>{DIV_SVG}<div class="dcount">Safe temps, oven times &amp; measurements</div>
 <a class="homebtn divhome" href="#contents">&#8962; Home</a><a class="homebtn divhome search" href="{SITE}">Search</a></section>''')
     parts.append(reference_html())
     parts.append('</body></html>')
@@ -428,6 +461,6 @@ if __name__ == '__main__':
     print('final pages', total, 'overflow', len(over), flush=True)
     assert not over
     doc.write_pdf(OUT)
-    json.dump(dict(sizes=sizes, blank=blank, partial=partial, odd_serv=odd_serv, chapters={k: [(r['title'], r['slug'], ap[r['slug']]+1) for r in book[k]] for k in ORDER}, chap_pages={k: ap[f'ch{i}']+1 for i,k in enumerate(ORDER,1)}, total=total, toc_page=ap['contents']+1, ref_pages={k: ap[k]+1 for k in ('ref', 'ref-temps', 'ref-oven')}),
+    json.dump(dict(sizes=sizes, blank=blank, partial=partial, odd_serv=odd_serv, chapters={k: [(r['title'], r['slug'], ap[r['slug']]+1) for r in book[k]] for k in ORDER}, chap_pages={k: ap[f'ch{i}']+1 for i,k in enumerate(ORDER,1)}, total=total, toc_page=ap['contents']+1, ref_pages={k: ap[k]+1 for k in ('ref', 'ref-temps', 'ref-oven', 'ref-measure', 'ref-weights')}),
               open('build_meta.json','w'), indent=1)
     print('done', OUT)

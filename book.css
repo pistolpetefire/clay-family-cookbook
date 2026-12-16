@@ -116,6 +116,21 @@ table.reft { width: 100%; border-collapse: collapse; }
 .reft.oven td { padding: 1.1pt 5pt; }
 .reft.oven tr.rg td { background: #3F4A3C; color: #F6EEDF; font: 700 8pt 'Lato'; letter-spacing: 1.5pt; text-transform: uppercase; padding: 2.5pt 6pt; }
 .reft td.rk2 { width: 64%; }
+.refsub { font: 700 8pt 'Lato'; letter-spacing: 1.5pt; text-transform: uppercase; color: #3F4A3C; margin: 6pt 0 2pt; }
+.refnote.tight { margin-top: 3pt; }
+.reft.abbr td { padding: 2.6pt 5pt; }
+.reft td.ra { font-weight: 700; color: #B5532E; white-space: nowrap; width: 15%; }
+.reft td.rm { width: 35%; }
+.reft td.c2 { border-left: 0.6pt solid #e2cdb8; }
+.reft.gz td { padding: 2pt 5pt; }
+.reft.gz td.rt { width: 9%; }
+.reft.gz td.rm { width: 24.3%; }
+.reft.eqv td { padding: 2.6pt 5pt; }
+.reft.eqv td.rk { width: 22%; }
+.reft.cups td.rd2 { white-space: nowrap; color: #5b4c3f; }
+.reft.cups td.rk2 { width: 52%; }
+.reft.cups { font-size: 8.5pt; }
+.reft.cups td { padding: 0.9pt 5pt; }
 .refnote { font: italic 8pt 'Lora', serif; color: #8a7a6a; margin-top: 8pt; }
 
 /* running chapter header */

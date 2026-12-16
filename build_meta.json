@@ -3567,11 +3567,13 @@
   "Poor College Kid Recipes (Aldi's)": 388,
   "Shredz Macro Masterpiece": 441
  },
- "total": 595,
+ "total": 597,
  "toc_page": 2,
  "ref_pages": {
   "ref": 593,
   "ref-temps": 594,
-  "ref-oven": 595
+  "ref-oven": 595,
+  "ref-measure": 596,
+  "ref-weights": 597
  }
 }

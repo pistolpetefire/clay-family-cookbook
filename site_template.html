@@ -206,7 +206,7 @@ nav a.on .ico{stroke-width:2.4}
 <div class="chips" id="cats" role="group" aria-label="Filter"></div>
 <div class="hint" id="hint" hidden></div>
 </div>
-<a class="refcard" href="#ref"><span class="badge"><svg class="ico"><use href="#i-therm"/></svg></span><span><b>Kitchen Reference</b><span>Safe temps &amp; oven cooking times</span></span><svg class="ico go"><use href="#i-right"/></svg></a>
+<a class="refcard" href="#ref"><span class="badge"><svg class="ico"><use href="#i-therm"/></svg></span><span><b>Kitchen Reference</b><span>Safe temps, oven times, measurements &amp; conversions</span></span><svg class="ico go"><use href="#i-right"/></svg></a>
 </div>
 
 <div id="havebox" class="have" hidden>
@@ -352,13 +352,26 @@ function recipePage(r){
 }
 function refPage(){
   const t=REF.temps,o=REF.oven;
-  return `<header class="rh"><h1>Kitchen Reference</h1><p class="ch">Safe temperatures and oven times</p></header>
+  return `<header class="rh"><h1>Kitchen Reference</h1><p class="ch">Safe temperatures, oven times and measurements</p></header>
   <div class="sec"><h2>${esc(t.title)}</h2></div><div class="note">${esc(t.intro)}</div>
   <table class="rt"><tr><th>Food</th><th>Done at</th></tr>${t.rows.map(([a,b,c,d])=>`<tr><td><b>${esc(a)}</b>${b?`<small>${esc(b)}</small>`:''}</td><td class="t">${esc(c)}${d?`<small>${/^\d/.test(d)?'rest '+esc(d):esc(d)}</small>`:''}</td></tr>`).join('')}</table>
   <p class="note"><a href="${esc(t.source_url)}">Source: ${esc(t.source)}</a></p>
   <div class="sec"><h2>${esc(o.title)}</h2></div><div class="note">${esc(o.intro)}</div>
   <table class="rt"><tr><th>Food</th><th>Oven</th><th>Time</th></tr>${o.groups.map(([g,rows])=>`<tr class="g"><td colspan="3">${esc(g)}</td></tr>`+rows.map(([a,b,c])=>`<tr><td>${esc(a)}</td><td class="t">${esc(b)}</td><td class="t">${esc(c)}</td></tr>`).join('')).join('')}</table>
-  <div class="note">${esc(o.source)}</div><p class="note"><a href="${esc(o.source_url)}">USDA / FoodSafety.gov roasting charts</a></p>`;
+  <div class="note">${esc(o.source)}</div><p class="note"><a href="${esc(o.source_url)}">USDA / FoodSafety.gov roasting charts</a></p>
+  ${REF.measure?measPage():''}`;
+}
+function measPage(){
+  const m=REF.measure,w=REF.weights;
+  return `<div class="sec" id="measure"><h2>${esc(m.title)}</h2></div><div class="note">${esc(m.intro)}</div>
+  <table class="rt"><tr><th>Short for</th><th>Means</th></tr>${m.abbrevs.map(([a,b])=>`<tr><td class="t">${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</table>
+  <div class="note">${esc(m.abbrev_note)}</div>
+  <table class="rt"><tr><th>Measure</th><th>Same as</th><th>Fl oz · metric</th></tr>${m.equiv.map(([a,b,c,d])=>`<tr><td><b>${esc(a)}</b></td><td>${esc(b)}</td><td class="t">${esc(c)}${d?`<small>${esc(d)}</small>`:''}</td></tr>`).join('')}</table>
+  <div class="note">${esc(m.note)}</div>
+  <div class="sec"><h2>${esc(w.title)}</h2></div><div class="note">${esc(w.intro)}</div>
+  <table class="rt"><tr><th>Grams</th><th>Ounces</th></tr>${w.g_oz.map(([a,b])=>`<tr><td class="t">${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</table>
+  <table class="rt"><tr><th>Ingredient</th><th>Grams</th><th>Ounces</th></tr>${w.groups.map(([g,rows])=>`<tr class="g"><td colspan="3">${esc(g)}</td></tr>`+rows.map(([a,b,c,d])=>`<tr><td>${esc(a)}<small>${esc(b)}</small></td><td class="t">${esc(c)}</td><td class="t">${esc(d)}</td></tr>`).join('')).join('')}</table>
+  <p class="note"><a href="${esc(w.source_url)}">Source: ${esc(w.source)}</a></p>`;
 }
 
 /* tap-to-check, kept for this visit */
