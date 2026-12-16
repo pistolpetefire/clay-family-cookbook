@@ -133,6 +133,8 @@ a{color:var(--clay-d);text-underline-offset:3px}
 .mac .row div:first-child b{font-size:24px}
 .mac span{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);margin-top:3px}
 .mac .row div:first-child span{color:var(--sage-ink)}
+.mac .gname{margin:0;padding:8px 12px 6px;font-size:13px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--clay-d);background:var(--cream);border-bottom:1px solid var(--line)}
+.mac .row+.gname{border-top:1.5px solid var(--sand)}
 .mac .foot{font-size:13px;color:var(--ink-2);background:var(--cream);padding:7px 12px;border-top:1px solid var(--line)}
 .wake{display:flex;align-items:center;gap:10px;width:100%;margin:14px 0 0;padding:10px 14px;border:1.5px dashed var(--sand);border-radius:var(--r);background:none;color:var(--ink-2);font-size:15px;font-weight:700;min-height:48px;text-align:left}
 .wake[aria-pressed=true]{border-style:solid;border-color:var(--sage-2);background:#EEF0EA;color:var(--sage)}
@@ -281,7 +283,7 @@ $('cats').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.datas
 $('q').oninput=()=>{$('qx').hidden=!$('q').value;list()};
 $('q').onkeydown=e=>{if(e.key==='Enter')$('q').blur()};
 $('qx').onclick=()=>{$('q').value='';$('qx').hidden=true;list();$('q').focus()};
-const macCell=r=>`<span class="mc"><b>${r.m.cal}<small> cal</small></b><span class="p">${r.m.p}g protein</span>${r.n?'':'<span>whole batch</span>'}</span>`;
+const macCell=r=>`<span class="mc"><b>${r.m.cal}<small> cal</small></b><span class="p">${r.m.p}g protein</span>${r.n?'':`<span>${r.mg?'per batch':'whole batch'}</span>`}</span>`;
 const row=(r,extra)=>`<a class="item" href="#${r.id}"><span class="it"><b>${esc(r.t)}</b>${extra||''}<span>${esc(r.ch)}</span></span>${macCell(r)}</a>`;
 function browse(){
   const words=$('q').value.toLowerCase().split(/[\s,]+/).filter(Boolean);
@@ -336,12 +338,14 @@ function block(r){
   <div class="sec"><h2>Instructions</h2><span>${n} steps</span></div><ol class="steps">${steps}</ol>
   <p class="tiphint">Tip: tap ingredients and steps to check them off as you go.</p>`;
 }
+const macRow=m=>`<div class="row">${[['Calories',m.cal],['Protein',m.p+'g'],['Carbs',m.c+'g'],['Fat',m.f+'g'],['Fiber',m.fb+'g']].map(([k,v])=>`<div><b>${v}</b><span>${k}</span></div>`).join('')}</div>`;
 function recipePage(r){
   const head=!r.n?'Whole batch':r.a?`Per serving · 1/${r.n} of recipe`:`Per serving · makes ${r.n}`;
   const facts=[r.sv,r.pr&&'Prep '+r.pr,r.ck&&'Cook '+r.ck].filter(Boolean).map(f=>`<span>${esc(f)}</span>`).join('')+(r.cost?`<span class="cost">Est. Aldi cost: ${esc(r.cost)}</span>`:'');
   return `<header class="rh"><h1>${esc(r.t)}</h1><p class="ch">${esc(r.ch)}</p>${facts?`<div class="facts">${facts}</div>`:''}</header>
-  <div class="mac"><div class="row">${[['Calories',r.m.cal],['Protein',r.m.p+'g'],['Carbs',r.m.c+'g'],['Fat',r.m.f+'g'],['Fiber',r.m.fb+'g']].map(([k,v])=>`<div><b>${v}</b><span>${k}</span></div>`).join('')}</div>
-  <div class="foot">${head}. Estimated from the ingredient list.</div></div>
+  ${r.mg?`<div class="mac">${r.mg.map(([g,m])=>`<p class="gname">${esc(g)}</p>${macRow(m)}`).join('')}
+  <div class="foot">Whole batch of each. Estimated from the ingredient list.</div></div>`:`<div class="mac">${macRow(r.m)}
+  <div class="foot">${head}. Estimated from the ingredient list.</div></div>`}
   ${'wakeLock' in navigator?'<button class="wake" id="wake" type="button" aria-pressed="false"><svg class="ico"><use href="#i-sun"/></svg>Keep screen on while cooking</button>':''}
   ${block(r)}
   ${r.url&&/^https?:/.test(r.url)?`<p class="src">Source: <a href="${esc(r.url)}">${esc(r.src||'original recipe')}</a></p>`:''}`;

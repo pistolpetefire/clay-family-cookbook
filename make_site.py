@@ -43,7 +43,7 @@ for ci, ch in enumerate(ORDER, 1):
                          m=m, n=r['mserv'], a=r['assumed'], tags=tags, url=r.get('src_url'), src=r.get('src_label'),
                          pg=pages.get(r['slug']),
                          sv=(f"Serves {r['serv']}" if r.get('serv') else r.get('serv_label')),
-                         pr=r.get('prep'), ck=r.get('cook'), cost=r.get('cost')))
+                         pr=r.get('prep'), ck=r.get('cook'), cost=r.get('cost'), **({'mg': r['mgroups']} if r.get('mgroups') else {})))
 
 # ---------- "New adds" on the home page ----------
 # Fully automatic: the committed index.html already lists every recipe id, so any id that isn't in it

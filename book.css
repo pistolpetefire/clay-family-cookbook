@@ -89,6 +89,12 @@ ul.ings li.sub::before { display: none; }
 .macros td b { display: block; font: 900 14pt 'Lato'; color: #3F4A3C; }
 .macros td:first-child b { color: #B5532E; }
 .macros td span { font: 400 7.5pt 'Lato'; letter-spacing: 1pt; text-transform: uppercase; color: #6b5d50; }
+.macros.groups table { margin: 2pt 0; }
+.macros.groups th { width: 34%; text-align: left; font: 700 8.5pt 'Lato'; color: #3F4A3C; padding: 2pt 0; }
+.macros.groups td b { display: inline; font-size: 10.5pt; }
+.macros.groups td:first-child b { color: #3F4A3C; }
+.macros.groups td span { margin-left: 2pt; font-size: 6.5pt; }
+.macros.groups tr + tr th, .macros.groups tr + tr td { border-top: 0.6pt solid #eadccb; }
 .mnote { font: italic 400 7.5pt 'Lora', serif; color: #8a7a6a; }
 .cover .frame { padding-top: 0.6in; }
 .portrait { display: block; width: 3.1in; height: 3.1in; margin: 0.25in auto 0.15in; }

@@ -137,6 +137,15 @@ def add_macros(rec, sauce=False):
     rec['mac'], rec['mserv'], rec['assumed'] = macros.per_serving(rec['raw_ings'], stated, ' '.join(rec['steps'] + rec['raw_ings']), sauce, bool(rec.get('aldi') or rec['id'].startswith('c17')))
     if rec['assumed']: rec['serv'] = None; rec['serv_label'] = None
     elif rec['mserv'] and not rec['serv'] and not rec.get('serv_label'): rec['serv'] = rec['mserv']
+    if rec.get('macro_groups'):
+        # one recipe page holding several separate batches (e.g. three sauces): macros per ingredient group
+        groups = []
+        for i in rec['raw_ings']:
+            if isinstance(i, str) and i.startswith('@@H@@'): groups.append((clean(i[5:]).rstrip(':').strip(), []))
+            elif groups: groups[-1][1].append(i)
+        rec['mgroups'] = [(g, macros.per_serving(l, None, '', True)[0]) for g, l in groups if l]
+        rec['mac'] = max((m for _, m in rec['mgroups']), key=lambda m: m['cal'])
+        rec['mserv'], rec['assumed'] = 0, False
 
 recs = json.load(open('all_recipes.json'))
 blank, partial, odd_serv = [], [], []
@@ -153,7 +162,7 @@ for r in recs:
     rec = dict(id=r['id'], slug='r-'+r['id'][:8], title=clean_title(r['title']), ings=ings, steps=steps, serv=serv,
                prep=fmt_time(r.get('prep_time')), cook=fmt_time(r.get('cook_time')),
                src_label=clean(r.get('source_label')) or None, src_url=r.get('source_url') or r.get('website_url') or None,
-               recime=r.get('url'), chapter=classify(r))
+               recime=r.get('url'), chapter=classify(r), macro_groups=bool(r.get('macro_groups')))
     if not ings or not steps:
         partial.append((rec['title'], r['id'], 'no instructions' if not steps else 'no ingredients'))
     rec['raw_ings'] = r['ingredients']; add_macros(rec, rec['chapter'].startswith('Sauces'))
@@ -269,7 +278,7 @@ def recipe_html(rec, chap_no, f):
     ing_html = f'<ul class="ings">{"".join(li)}</ul>' if rec['ings'] else '<p class="missing">Ingredients were not listed in ReciMe.</p>'
     st = []; n = 0
     for s in rec['steps']:
-        if is_heading(s): st.append(f'<div class="ssub">{esc(s.rstrip(":"))}</div>')
+        if is_heading(s): st.append(f'<div class="ssub">{esc(s.replace("@@H@@", "").rstrip(":"))}</div>')
         else:
             n += 1; st.append(f'<div class="step"><span class="num"><i>{n}</i></span><div class="txt">{esc(s)}</div></div>')
     step_html = ''.join(st) if rec['steps'] else '<p class="missing">Instructions were not listed in ReciMe.</p>'
@@ -293,7 +302,12 @@ def recipe_html(rec, chap_no, f):
         note = 'Rough estimate: the source gives few amounts.'
     if rec.get('creator'):
         c = rec['creator']; note += f' Creator lists {c[0]} cal, {c[1]}g protein, {c[2]}g carbs, {c[3]}g fat.'
-    macro_html = f'<div class="macros"><div class="mhead">{head}</div><table><tr>{cells}</tr></table><div class="mnote">{note}</div></div>'
+    if rec.get('mgroups'):
+        head = 'Whole batch of each'
+        rows = ''.join('<tr><th>' + esc(g) + '</th>' + ''.join(f'<td><b>{v}</b><span>{k}</span></td>' for k, v in (('Cal', gm['cal']), ('Protein', f"{gm['p']}g"), ('Carbs', f"{gm['c']}g"), ('Fat', f"{gm['f']}g"), ('Fiber', f"{gm['fb']}g"))) + '</tr>' for g, gm in rec['mgroups'])
+        macro_html = f'<div class="macros groups"><div class="mhead">{head}</div><table>{rows}</table><div class="mnote">{note}</div></div>'
+    else:
+        macro_html = f'<div class="macros"><div class="mhead">{head}</div><table><tr>{cells}</tr></table><div class="mnote">{note}</div></div>'
     title_cls = 'title long' if len(rec['title']) > 48 else 'title'
     return f'''<section class="recipe" id="{rec['slug']}" style="font-size:{f}pt">
 <div class="rfoot"><span class="src">{src}</span></div>
