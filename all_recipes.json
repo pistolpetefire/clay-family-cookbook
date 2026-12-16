@@ -15555,5 +15555,48 @@
   ],
   "notes": "Servings estimated: the source doesn't say, so this is figured as 7 servings for a 3-4 lb chuck roast (about 1/2 lb raw meat each). Mashed potatoes for serving are not counted in the nutrition.",
   "website_url": null
+ },
+ {
+  "id": "8dd2b030-c893-4360-b958-6549998fd97e",
+  "url": null,
+  "title": "Tuscan Beef & Gnocchi",
+  "cookbook": "Beef",
+  "source_label": "TikTok (Adam Wolfe)",
+  "source_url": "https://www.tiktok.com/t/ZPFrw2sQf/",
+  "servings": 6,
+  "prep_time": null,
+  "cook_time": null,
+  "ingredients": [
+   "32 oz lean ground beef (93/7)",
+   "18 oz potato gnocchi",
+   "1 medium yellow onion, diced",
+   "5 cloves garlic, minced",
+   "3 tbsp tomato paste",
+   "1/4 cup chopped sun-dried tomatoes",
+   "4 cups beef broth",
+   "2 cups Fairlife 2% milk",
+   "4 oz 1/3-less-fat cream cheese, softened",
+   "2 cups chopped spinach",
+   "1/4 cup freshly grated parmesan, plus more for garnish",
+   "Seasoning blend:",
+   "2 tsp Italian seasoning",
+   "2 tsp smoked paprika",
+   "1 tsp garlic powder",
+   "1 tsp onion powder",
+   "1 tsp black pepper",
+   "Salt to taste"
+  ],
+  "instructions": [
+   "Heat a large pot over medium-high heat and lightly spray with cooking oil.",
+   "Add the ground beef, seasoning blend, diced onion and minced garlic. Break apart the beef and cook until fully browned and the onions have softened.",
+   "Add the tomato paste and chopped sun-dried tomatoes. Mix and cook for another 2-3 minutes.",
+   "Pour in the beef broth, stir everything together and bring to a gentle boil.",
+   "Add the gnocchi and cook for 3-5 minutes, or according to the package instructions.",
+   "Reduce the heat to low, add the softened cream cheese and stir until creamy. Gradually pour in the milk while stirring.",
+   "Add the parmesan and chopped spinach and gently simmer for another 3-5 minutes, until the spinach has wilted.",
+   "Divide into 6 equal servings, garnish with more fresh parmesan and enjoy!"
+  ],
+  "notes": "Makes 6 meal-prep servings. The original calls for 96/4 ground beef; this uses 93/7 per the family rule.",
+  "website_url": null
  }
 ]
