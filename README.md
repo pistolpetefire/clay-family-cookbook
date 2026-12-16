@@ -8,26 +8,27 @@ The file name stays Clay-Family-Cookbook.pdf for every revision; the revision nu
 
 **Search page:** https://pistolpetefire.github.io/clay-family-cookbook/
 
-## Chapters (566 recipes, 18 chapters)
+## Chapters (566 recipes, 19 chapters)
 
 1. Appetizers - 6 recipes
 2. Burritos & Wraps - 28 recipes
 3. Crockpot & Slow Cooker - 34 recipes
-4. High-Protein Meals - 41 recipes
-5. Chicken - 74 recipes
-6. Beef & Turkey - 30 recipes
-7. Pork - 5 recipes
-8. Seafood - 13 recipes
-9. Tacos, Bowls & Tex-Mex - 22 recipes
-10. Pasta & Noodles - 39 recipes
-11. Pizza, Sandwiches & Handhelds - 21 recipes
-12. Salads - 13 recipes
-13. Soups, Stews & Chili - 9 recipes
-14. Sides & Veggies - 8 recipes
-15. Sauces, Dressings & Marinades - 12 recipes
-16. Breakfast, Baking & Sweets - 8 recipes
-17. Poor College Kid Recipes (Aldi's) - 52 recipes
-18. Shredz Macro Masterpiece - 151 recipes
+4. Air Fryer - 16 recipes
+5. High-Protein Meals - 37 recipes
+6. Chicken - 70 recipes
+7. Beef & Turkey - 30 recipes
+8. Pork - 5 recipes
+9. Seafood - 12 recipes
+10. Tacos, Bowls & Tex-Mex - 21 recipes
+11. Pasta & Noodles - 39 recipes
+12. Pizza, Sandwiches & Handhelds - 16 recipes
+13. Salads - 13 recipes
+14. Soups, Stews & Chili - 9 recipes
+15. Sides & Veggies - 7 recipes
+16. Sauces, Dressings & Marinades - 12 recipes
+17. Breakfast, Baking & Sweets - 8 recipes
+18. Poor College Kid Recipes (Aldi's) - 52 recipes
+19. Shredz Macro Masterpiece - 151 recipes
 
 **Kitchen Reference** (back of the book and on the search page): safe internal temperatures for meats, poultry, fish and eggs, and an oven temperature and time chart, from USDA / FoodSafety.gov. Data lives in kitchen_reference.json.
 

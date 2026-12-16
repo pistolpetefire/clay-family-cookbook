@@ -34,6 +34,7 @@ for ci, ch in enumerate(ORDER, 1):
         tag('rice', r'\brice\b(?! (vinegar|wine|paper|cake))')
         tag('potatoes', r'potato(?! starch)')
         tag('crockpot', r'crock ?-?pot|slow[- ]?cook', (text + ' ' + ch + ' ' + ' '.join(steps)).lower())
+        tag('air-fryer', r'air[- ]?fr(y|ie)', (text + ' ' + ch + ' ' + ' '.join(steps)).lower())
         tag('breakfast', r'breakfast|oats|pancake|omelet', (r['title'] + ' ' + ch).lower())
         tag('dessert', r'cheesecake|cake|cookie|brownie|mousse|cobbler|donut|ice cream|dessert', r['title'].lower())
         if not re.search(MEAT, text): tags.append('meatless')

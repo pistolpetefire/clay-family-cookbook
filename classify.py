@@ -136,13 +136,31 @@ def classify_base(r):
         if re.search(pat,a): return ch
     return 'UNASSIGNED'
 
+
+# Air Fryer chapter (Kev, 2026-12-16): recipes whose main item is cooked in the air fryer.
+# Title says air fry, or the title starts with one of AIR_FRYER. Side-only uses (crispy potatoes
+# for a bowl, reheating, "oven bake or air fry" with oven first) stay in their normal chapter.
+AF = r'air[- ]?fr(y|ie)'
+AIR_FRYER = [
+ 'garlic parmesan chicken bites', 'ground chicken nuggets', 'crispy broccoli cheddar stuffed',
+ 'chicken crust calzone', 'chicken bacon ranch pockets', 'hot honey chicken tenders',
+ 'crispy lemon chicken', 'parmesan chicken donuts', 'bacon-wrapped pickle chicken',
+ 'high protein calzone', 'high protein chicken tenders', 'pizza rolls',
+ 'creamy garlic butter salmon', 'philly cheesesteak rolls', 'crispy in-n-out taquitos',
+ 'bang bang chicken sliders', 'cheesy garlic cloud bread',
+]
+def is_air_fryer(r):
+    t = T(r)
+    return bool(re.search(AF, t)) or any(t.startswith(k) for k in AIR_FRYER)
+
 CP = r'crock ?-?pot|slow[- ]?cook'
 HP = r'high[- ]?protein|\bprotein\b|macro|muscle|\d+ ?g (of )?protein|bodybuilder|cottage cheese'
 def classify(r):
     base = classify_base(r)
     if base == 'Burritos & Wraps': return base
     if re.search(CP, ALL(r)): return 'Crockpot & Slow Cooker'
+    if is_air_fryer(r): return 'Air Fryer'
     if re.search(HP, T(r)) and base not in ('Sauces, Dressings & Marinades',) and not re.search(r'\bdip\b|dressing', T(r)):
         return 'High-Protein Meals'
     return base
-ORDER = ['Appetizers','Burritos & Wraps','Crockpot & Slow Cooker','High-Protein Meals','Chicken','Beef & Turkey','Pork','Seafood','Tacos, Bowls & Tex-Mex','Pasta & Noodles','Pizza, Sandwiches & Handhelds','Salads','Soups, Stews & Chili','Sides & Veggies','Sauces, Dressings & Marinades','Breakfast, Baking & Sweets',"Poor College Kid Recipes (Aldi's)"]
+ORDER = ['Appetizers','Burritos & Wraps','Crockpot & Slow Cooker','Air Fryer','High-Protein Meals','Chicken','Beef & Turkey','Pork','Seafood','Tacos, Bowls & Tex-Mex','Pasta & Noodles','Pizza, Sandwiches & Handhelds','Salads','Soups, Stews & Chili','Sides & Veggies','Sauces, Dressings & Marinades','Breakfast, Baking & Sweets',"Poor College Kid Recipes (Aldi's)"]
