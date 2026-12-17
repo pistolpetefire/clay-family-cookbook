@@ -70,3 +70,10 @@ print('replacement chars', allt.count('\ufffd'))
 import us_units
 nous = us_units.scan()
 print('lines with grams/ml but no US amount', len(nous), [(t, l[:60]) for _, t, _, l, _ in nous[:5]])
+# same check on what readers see: site data in index.html + every text block on the PDF recipe pages
+seen = us_units.rendered()
+print('rendered (site + PDF) grams/ml with no US amount', len(seen))
+for where, text in seen[:20]: print('  ', where, '|', text[:90])
+if nous or seen:
+    print('FAIL: metric amounts without US units. Run python3 us_units.py --fix, rebuild, re-run verify.py')
+    raise SystemExit(1)
