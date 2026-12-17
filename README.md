@@ -8,7 +8,7 @@ The file name stays Clay-Family-Cookbook.pdf for every revision; the revision nu
 
 **Search page:** https://pistolpetefire.github.io/clay-family-cookbook/
 
-## Chapters (567 recipes, 19 chapters)
+## Chapters (568 recipes, 19 chapters)
 
 1. Appetizers - 6 recipes
 2. Burritos & Wraps - 28 recipes
@@ -16,7 +16,7 @@ The file name stays Clay-Family-Cookbook.pdf for every revision; the revision nu
 4. Air Fryer - 16 recipes
 5. High-Protein Meals - 37 recipes
 6. Chicken - 71 recipes
-7. Beef & Turkey - 30 recipes
+7. Beef & Turkey - 31 recipes
 8. Pork - 5 recipes
 9. Seafood - 12 recipes
 10. Tacos, Bowls & Tex-Mex - 21 recipes
