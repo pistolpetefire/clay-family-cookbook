@@ -79,6 +79,7 @@ egg whites?|liquid egg ; 52 11 .7 .2 ; 243 33 100
 eggplant ; 25 1 6 .2 ; 80 450 225
 egg yolks? ; 320 16 3.6 27 ; 243 17 34
 egg noodles|egg pasta ; 384 14 71 4.4 ; 80 340 340
+(frozen|mini|filled|pork|chicken) wontons?|frozen dumplings|potstickers ; 210 9 26 7.5 ; 0 20 160
 egg roll wrap|wonton|dumpling wrap|gyoza ; 290 9 58 1.5 ; 0 20 160
 \beggs?\b ; 143 12.6 .7 9.5 ; 243 50 100
 egg white wraps? ; 100 20 2 1 ; 0 33 66
@@ -335,6 +336,7 @@ cucumber ; .7
 sweet potato ; 3
 pumpkin ; 2.9
 tater tots ; 2.2
+(frozen|mini|filled|pork|chicken) wontons?|frozen dumplings|potstickers ; 1.2
 potato(?! ?starch) ; 2.1
 sun[- ]?dried tomato ; 12
 guajillo|ancho|pasilla|mulato|arbol ; 22

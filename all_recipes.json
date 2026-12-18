@@ -15808,5 +15808,46 @@
   ],
   "notes": "Make-ahead: assemble the night before and just bake. Chill up to 24 hours. Creator's macros per serving (serves 8): 455 cal, 39 g protein, 38 g carbs, 16 g fat.",
   "website_url": null
+ },
+ {
+  "id": "e3a7c1d4-8b2f-4f6a-9c5e-2d1b7a9f4e63",
+  "url": null,
+  "title": "Loaded Wonton Soup",
+  "cookbook": "Soups, Stews & Chili",
+  "source_label": "TikTok (Plandy Mandy)",
+  "source_url": "https://www.tiktok.com/search?q=plandy%20mandy%20loaded%20wonton%20soup",
+  "servings": 8,
+  "prep_time": null,
+  "cook_time": null,
+  "ingredients": [
+   "@@H@@Pork filling mixture",
+   "1 lb ground pork",
+   "1/2 tbsp sesame oil",
+   "2 tbsp soy sauce",
+   "1 tbsp minced garlic",
+   "1 tbsp ginger paste",
+   "1 tsp onion powder",
+   "1/2 tsp black pepper",
+   "Chili crisp, optional",
+   "@@H@@Soup base",
+   "8 cups chicken broth (or chicken bone broth)",
+   "1 bag (14 oz) coleslaw mix",
+   "1 tbsp rice vinegar",
+   "1/2 tbsp sesame oil",
+   "1 tsp garlic powder",
+   "@@H@@Wontons",
+   "1 bag (24 oz) frozen mini wontons",
+   "@@H@@Topping",
+   "Green onions, sliced"
+  ],
+  "instructions": [
+   "Saute the pork, garlic and ginger in a large pot, breaking up the pork.",
+   "Add the rest of the pork filling ingredients and cook 5 minutes.",
+   "Stir in all the soup base ingredients and bring to a simmer.",
+   "Add the wontons and simmer 3-4 minutes, until heated through.",
+   "Top with green onions (and chili crisp if you like)."
+  ],
+  "notes": null,
+  "website_url": null
  }
 ]
