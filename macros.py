@@ -281,6 +281,7 @@ broth|stock|bouillon|spray|\boil\b|water|extract|sweetener ; 0
 (low[- ]carb|keto) (bread|bun|bagel) ; 20
 corn tortillas?|tortilla chips|corn chips|tostada|taco shell ; 6
 tortillas?|flatbread|\bwraps?\b|naan|pita ; 3
+\bbuns?\b|brioche|slider rolls?|kaiser|hoagie|sub rolls?|ciabatta|baguette|french bread|dinner rolls? ; 2.5
 chickpea pasta|banza ; 14
 (protein|barilla).*(pasta|spaghetti|penne|noodle|elbow|rotini|shells)|protein pasta|barilla ; 7
 (pasta|spaghetti|noodle).*cooked|cooked.*(pasta|spaghetti|noodle) ; 1.8
