@@ -60,7 +60,8 @@ cottage cheese ; 84 11 4.5 2.3 ; 226 454 226
 yog(h)?urt|skyr|\bfage\b ; 75 9 4 2.2 ; 227 170 170
 (fat[- ]free|nonfat).*sour cream|sour cream.*(fat[- ]free) ; 80 3 15 0 ; 240 0 60
 (light|reduced[- ]fat|lite|low[- ]fat).*sour cream|sour cream.*(light|reduced) ; 135 3.5 7 10 ; 240 0 60
-sour cream|creme fraiche|cr[eè]me fra ; 200 2.4 4.6 19 ; 230 0 60
+creme fraiche|cr[eè]me fra ; 390 2.4 2.9 41 ; 230 0 60
+sour cream ; 200 2.4 4.6 19 ; 230 0 60
 crema ; 200 3 7 18 ; 240 227 60
 (fat[- ]free).*cream cheese|cream cheese.*fat[- ]free ; 105 16 8 1 ; 240 227 112
 (light|reduced|1/3|less[- ]fat|neufchatel|lite|whipped).*cream cheese|cream cheese.*(light|reduced|1/3|less fat)|neufchatel|laughing cow|spreadable cheese ; 240 9 7 19 ; 240 227 56
