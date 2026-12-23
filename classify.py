@@ -103,6 +103,8 @@ OVR = {
  'kielbasa puff pastry roll-ups':'Appetizers',
  'creamy chicken & dumplings':'Soups, Stews & Chili',
  'bolognese potato bake':'Beef & Turkey',
+ 'bacon haluski':'Pasta & Noodles',
+ 'ham, beans & cornbread':'Pork',
  'cheesy beef & biscuit pot pie':'Beef & Turkey',
 }
 def ov(r):

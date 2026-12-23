@@ -36,6 +36,9 @@ protein powder|whey|casein|protein scoop|scoops?.*protein(?! pasta) ; 390 78 10 
 peanut butter powder|pb ?fit|powdered peanut ; 430 50 33 13 ; 96 6 12
 peanut butter|almond butter|nut butter|sunflower butter|cashew butter ; 600 23 20 50 ; 258 16 32
 apple butter ; 170 0 43 0 ; 280 17 30
+dry (pinto|black|kidney|navy|great northern|red) beans? ; 347 21 63 1.2 ; 193 454 454
+corn ?bread mix|corn muffin mix|jiffy ; 420 5.3 71 12 ; 150 240 240
+(canned|pink) salmon|can.*salmon ; 138 23 0 5 ; 140 418 418
 butter beans|cannellini|white beans|great northern|navy beans ; 110 7 20 .5 ; 250 250 425
 (light|reduced[- ]fat).*butter|butter.*(light|reduced)|i can.t believe|country crock ; 360 1 1 40 ; 225 113 14
 buttermilk ; 40 3.3 4.8 1 ; 245 0 120
@@ -316,6 +319,8 @@ coconut (flake|shred)|shredded coconut ; 14
 stuffing mix|stove top ; 3.6
 (green|wax) beans? ; 3
 refried ; 4
+dry (pinto|black|kidney|navy|great northern|red) beans? ; 15.5
+corn ?bread mix|corn muffin mix|jiffy ; 2.6
 (black|pinto|kidney|red|white|cannellini|navy|great northern|chili|ranch|butter) beans?|chickpeas|garbanzo|\bbeans\b ; 6
 lentils ; 11
 edamame ; 5

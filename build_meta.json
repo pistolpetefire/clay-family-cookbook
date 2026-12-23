@@ -232,6 +232,7 @@
   "r-63951417": 13.0,
   "r-7faf088d": 12.0,
   "r-cc723810": 13.0,
+  "r-e3522f51": 13.0,
   "r-c10f56ef": 13.0,
   "r-db09afd7": 13.0,
   "r-88fe33ae": 13.0,
@@ -249,6 +250,7 @@
   "r-031e72f1": 9.25,
   "r-544289c6": 13.0,
   "r-2c11e9f6": 13.0,
+  "r-6ba0caa7": 13.0,
   "r-c2ff9149": 11.5,
   "r-dee14a5b": 13.0,
   "r-313c661a": 13.0,
@@ -272,6 +274,7 @@
   "r-47324bac": 13.0,
   "r-42188110": 13.0,
   "r-eaf31b71": 10.5,
+  "r-0c9e8234": 13.0,
   "r-3e5a6b89": 13.0,
   "r-b5e9243b": 13.0,
   "r-8c1f3730": 13.0,
@@ -352,6 +355,7 @@
   "r-3eb41e8d": 13.0,
   "r-e3a7c1d4": 13.0,
   "r-44ed785e": 9.5,
+  "r-eee605a6": 13.0,
   "r-ae7fda38": 13.0,
   "r-908c8f28": 13.0,
   "r-d0bedeaf": 9.0,
@@ -373,6 +377,7 @@
   "r-55b39860": 13.0,
   "r-0f20b267": 13.0,
   "r-c4e16870": 12.0,
+  "r-a5b044b3": 13.0,
   "r-4fbde1c5": 11.0,
   "r-dce7124b": 13.0,
   "r-888d95bb": 13.0,
@@ -1870,1781 +1875,1806 @@
     247
    ],
    [
+    "Ham, Beans & Cornbread",
+    "r-e3522f51",
+    248
+   ],
+   [
     "Honey Dijon Pork Tenderloin with Apples & Onions",
     "r-c10f56ef",
-    248
+    249
    ],
    [
     "Keto Pork Chops",
     "r-db09afd7",
-    249
+    250
    ],
    [
     "Pork au Poivre",
     "r-88fe33ae",
-    250
+    251
    ],
    [
     "Pork Chops with Onion Gravy and Mashed Potatoes",
     "r-cbdd3b04",
-    251
+    252
    ],
    [
     "Sweet & Spicy Pork Bowls",
     "r-20f599d3",
-    252
+    253
    ]
   ],
   "Seafood": [
    [
     "Baked Cod with Peppers",
     "r-4078a462",
-    254
+    255
    ],
    [
     "Baked Italian Cod",
     "r-2c7f00b7",
-    255
+    256
    ],
    [
     "Baked Stuffed Shrimp",
     "r-5c1e7b92",
-    256
+    257
    ],
    [
     "Bang Bang Salmon Bites",
     "r-2bb96498",
-    257
+    258
    ],
    [
     "Creamy Tucson Shrimp",
     "r-253dd829",
-    258
+    259
    ],
    [
     "Garlic Butter Cod, with Potatoes",
     "r-e0a1702f",
-    259
+    260
    ],
    [
     "Garlic Butter Shrimp Asparagus",
     "r-18ba415e",
-    260
+    261
    ],
    [
     "Grilled Surf & Turf",
     "r-a829ca59",
-    261
+    262
    ],
    [
     "Honey Soy Glazed Salmon Bowl",
     "r-0e4e47bb",
-    262
+    263
    ],
    [
     "Lemon Garlic Butter Cod",
     "r-031e72f1",
-    263
+    264
    ],
    [
     "Maple Pecan Salmon",
     "r-544289c6",
-    264
+    265
    ],
    [
     "Mediterranean Salmon Recipe",
     "r-2c11e9f6",
-    265
+    266
+   ],
+   [
+    "Salmon Patties with Green Beans",
+    "r-6ba0caa7",
+    267
    ],
    [
     "Steak and Seafood Skillet",
     "r-c2ff9149",
-    266
+    268
    ]
   ],
   "Tacos, Bowls & Tex-Mex": [
    [
     "Baked Chicken Enchilada Bowls",
     "r-dee14a5b",
-    268
+    270
    ],
    [
     "Big Mac Smash Tacos",
     "r-313c661a",
-    269
+    271
    ],
    [
     "Cheesy Mexican Keto Taco Casserole",
     "r-59c7b74a",
-    270
+    272
    ],
    [
     "Chipotle Taco Beef & Sweet Potato Bowls",
     "r-39f803e6",
-    271
+    273
    ],
    [
     "Crispy Beef Tacos",
     "r-5c934be7",
-    272
+    274
    ],
    [
     "Dirty Southwest Bowl",
     "r-14f279b1",
-    273
+    275
    ],
    [
     "Fajita Chicken Bowls",
     "r-8f333a8b",
-    274
+    276
    ],
    [
     "Honey Chipotle Bowls",
     "r-0782e2b7",
-    275
+    277
    ],
    [
     "Honey Garlic Chipotle Chicken Bowls",
     "r-5d06868d",
-    276
+    278
    ],
    [
     "Loaded Nacho Bowls",
     "r-8acda530",
-    277
+    279
    ],
    [
     "Loaded Taco Cabbage Steaks",
     "r-b3d7a06e",
-    278
+    280
    ],
    [
     "Mexican Shrimp Tacos",
     "r-dbfb1a6f",
-    279
+    281
    ],
    [
     "Pollo Asado Quesadilla",
     "r-e6ac0bd9",
-    280
+    282
    ],
    [
     "Power Chicken Fajita Bowls",
     "r-0be631c8",
-    281
+    283
    ],
    [
     "Secret Diet Meal",
     "r-2197b56b",
-    282
+    284
    ],
    [
     "Silver Dollar Smash Tacos",
     "r-776c2694",
-    283
+    285
    ],
    [
     "Smashed Chicken Parm Tacos with Caprese Salsa",
     "r-0b926147",
-    284
+    286
    ],
    [
     "Street Corn Chicken Rice Bowls",
     "r-a07449b6",
-    285
+    287
    ],
    [
     "Street Corn Sweet Potato Bowls",
     "r-663d5dc8",
-    286
+    288
    ],
    [
     "Taco Mac & Cheese Meal Prep",
     "r-47324bac",
-    287
+    289
    ],
    [
     "Turkey Taco Sweet Potato Bowl",
     "r-42188110",
-    288
+    290
    ]
   ],
   "Pasta & Noodles": [
    [
     "1 Ingredient Pasta",
     "r-eaf31b71",
-    290
+    292
+   ],
+   [
+    "Bacon Haluski (Cabbage & Noodles)",
+    "r-0c9e8234",
+    293
    ],
    [
     "BBQ Chicken Mac Bowl",
     "r-3e5a6b89",
-    291
+    294
    ],
    [
     "Beef & Noodle Stroganoff",
     "r-b5e9243b",
-    292
+    295
    ],
    [
     "Cajun Chicken Alfredo",
     "r-8c1f3730",
-    293
+    296
    ],
    [
     "Caramelized Onion Pasta",
     "r-77b7f3d6",
-    294
+    297
    ],
    [
     "Cheesy Beef Pasta Skillet",
     "r-e1bf9ddd",
-    295
+    298
    ],
    [
     "Chicken Farfalle with Boursin and Sun-Dried Tomato Oil",
     "r-4d0c4168",
-    296
+    299
    ],
    [
     "Chicken Farfalle with Sun-Dried Tomatoes",
     "r-2a29c57b",
-    297
+    300
    ],
    [
     "Chicken Gnocchi Skillet",
     "r-2261b6a7",
-    298
+    301
    ],
    [
     "Chicken Pesto Meatballs with a Creamy Orzo",
     "r-20aa48f5",
-    299
+    302
    ],
    [
     "Chicken Piccata with Orzo Bake",
     "r-ec3772e8",
-    300
+    303
    ],
    [
     "Chili Cheese Pasta",
     "r-1607a6c1",
-    301
+    304
    ],
    [
     "Creamy Boursin Chicken & Orzo",
     "r-db88b8ec",
-    302
+    305
    ],
    [
     "Creamy Boursin Pasta with Italian Sausage",
     "r-c4a7e2d9",
-    303
+    306
    ],
    [
     "Creamy Butternut Squash Pasta",
     "r-e4518ce6",
-    304
+    307
    ],
    [
     "Creamy Cajun Chicken Pasta",
     "r-f5cbaad0",
-    305
+    308
    ],
    [
     "Creamy Parmesan Chicken Gnocchi",
     "r-51d577e3",
-    306
+    309
    ],
    [
     "Creamy Sausage & Mushroom Rigatoni",
     "r-d170edd3",
-    307
+    310
    ],
    [
     "Creamy Tomato Chicken Gnocchi",
     "r-2a5ec8da",
-    308
+    311
    ],
    [
     "French Onion Beef Pasta",
     "r-d530ce1e",
-    309
+    312
    ],
    [
     "Fresh Pasta, Ready Fast",
     "r-341a8d0b",
-    310
+    313
    ],
    [
     "Garlic Shrimp Orzo",
     "r-496965c6",
-    311
+    314
    ],
    [
     "Greek Chicken Orzo Bake",
     "r-57b3c1dc",
-    312
+    315
    ],
    [
     "Greek Ranch Chicken + Lemony Orzo",
     "r-cd6ef4f7",
-    313
+    316
    ],
    [
     "Honey Chipotle Alfredo",
     "r-a4c2ae57",
-    314
+    317
    ],
    [
     "Honey Garlic Chicken Noodles",
     "r-4b399be0",
-    315
+    318
    ],
    [
     "Honey Garlic Chicken Orzo",
     "r-1c5b2088",
-    316
+    319
    ],
    [
     "Jumbo Shells with Chicken Alfredo",
     "r-5216d83d",
-    317
+    320
    ],
    [
     "Lasagna Gnocchi",
     "r-f3d3d23f",
-    318
+    321
    ],
    [
     "Lemon Parm Chicken Orzo",
     "r-4482ea05",
-    319
+    322
    ],
    [
     "Marry Me Chicken Pasta",
     "r-a3afa1cf",
-    320
+    323
    ],
    [
     "Million Dollar Spaghetti Bake",
     "r-55c593b1",
-    321
+    324
    ],
    [
     "One Pan Chicken and Zucchini Orzo",
     "r-07e9789e",
-    322
+    325
    ],
    [
     "Pepperoni Pizza Pasta",
     "r-de5fb5a8",
-    323
+    326
    ],
    [
     "Philly Cheesesteak Pasta",
     "r-15d951f0",
-    324
+    327
    ],
    [
     "Rigatoni with Chicken, Pesto, and Burrata",
     "r-2141c6c7",
-    325
+    328
    ],
    [
     "Spinach Artichoke Chicken Pasta Bake",
     "r-5ff31b4f",
-    326
+    329
    ],
    [
     "Tuscan Beef & Gnocchi",
     "r-8dd2b030",
-    327
+    330
    ],
    [
     "Tuscan Chicken Gnocchi",
     "r-d98ab825",
-    328
+    331
    ],
    [
     "Tuscan Chicken Orzo",
     "r-ae375d6a",
-    329
+    332
    ],
    [
     "Viral Dirty Spaghetti Recipe",
     "r-8b3abeb4",
-    330
+    333
    ]
   ],
   "Pizza, Sandwiches & Handhelds": [
    [
     "Braised Short Rib Bread Boat with Au Jus",
     "r-b6f1c2d4",
-    332
+    335
    ],
    [
     "Buffalo Chicken Crust Pizza",
     "r-f34bb5a2",
-    333
+    336
    ],
    [
     "Buffalo Chicken Freezer Pizzas",
     "r-f7c2e0e4",
-    334
+    337
    ],
    [
     "Cabbage Bread Sandwich",
     "r-497ba5f8",
-    335
+    338
    ],
    [
     "Cheeseburger Wellington",
     "r-9b9f9338",
-    336
+    339
    ],
    [
     "Cheesy Pepperoni Pizza Rolls",
     "r-9d9a7a88",
-    337
+    340
    ],
    [
     "Chicken Bacon Buffalo Hot Pockets",
     "r-00f460ba",
-    338
+    341
    ],
    [
     "Copycat In-N-Out Dutchman",
     "r-81594f91",
-    339
+    342
    ],
    [
     "Easy Greek Style Gyros",
     "r-e0d65ffe",
-    340
+    343
    ],
    [
     "Grilled Cheese Pizza Rolls",
     "r-e6196d6c",
-    341
+    344
    ],
    [
     "Kiss My Pizza Bowl (No Crust, No Regrets)",
     "r-36348af4",
-    342
+    345
    ],
    [
     "Low Carb Reubens",
     "r-092d43df",
-    343
+    346
    ],
    [
     "Mexican Pizzas",
     "r-8f61f784",
-    344
+    347
    ],
    [
     "Pizza Quesadilla",
     "r-020ff793",
-    345
+    348
    ],
    [
     "Sheet Pan Pizza Potato Bowls",
     "r-2cf7bf01",
-    346
+    349
    ],
    [
     "Stuffed Crust Pizza",
     "r-68bd4a51",
-    347
+    350
    ],
    [
     "Tuna Sliders",
     "r-cc1e052c",
-    348
+    351
    ]
   ],
   "Salads": [
    [
     "Big Mac Salad",
     "r-d800f138",
-    350
+    353
    ],
    [
     "Carrot-and-Cabbage Salad",
     "r-2b3eefd0",
-    351
+    354
    ],
    [
     "Chicken Salad Bowl",
     "r-a42d86a9",
-    352
+    355
    ],
    [
     "Cucumber Salad with Spicy Peanut Dressing",
     "r-7691c56c",
-    353
+    356
    ],
    [
     "Fresh Avocado Chicken Salad",
     "r-8a7b1838",
-    354
+    357
    ],
    [
     "Greek Feta Salad",
     "r-c4016a32",
-    355
+    358
    ],
    [
     "MELANIEM Greek Pasta Salad Meal Prep",
     "r-430c780c",
-    356
+    359
    ],
    [
     "Mexican Chicken Corn Salad",
     "r-442c2f66",
-    357
+    360
    ],
    [
     "Pearl Barley Salad",
     "r-b4f70d93",
-    358
+    361
    ],
    [
     "Strawberry Cucumber Salad",
     "r-95b48c7b",
-    359
+    362
    ],
    [
     "Street Taco Chicken Salad",
     "r-641d5a11",
-    360
+    363
    ],
    [
     "Summer Salt, Sea Breeze, Sweet Simplicity",
     "r-5a984c24",
-    361
+    364
    ],
    [
     "Winter Pear Salad With Maple Vinaigrette",
     "r-ea144451",
-    362
+    365
    ]
   ],
   "Soups, Stews & Chili": [
    [
     "Beef & Mushroom Barley Soup",
     "r-7c0db3c9",
-    364
+    367
    ],
    [
     "Butternut Squash & Turkey Sausage Soup",
     "r-717ec384",
-    365
+    368
    ],
    [
     "Cabbage Roll Soup",
     "r-8345d54e",
-    366
+    369
    ],
    [
     "Cheeseburger Soup",
     "r-ca70a360",
-    367
+    370
    ],
    [
     "Creamy Chicken & Dumplings",
     "r-e591c8db",
-    368
+    371
    ],
    [
     "Creamy Roasted Tomato Soup",
     "r-44398dae",
-    369
+    372
    ],
    [
     "Creamy Tortellini Soup with Chicken Sausage",
     "r-9431d611",
-    370
+    373
    ],
    [
     "Loaded Potato Soup",
     "r-3eb41e8d",
-    371
+    374
    ],
    [
     "Loaded Wonton Soup",
     "r-e3a7c1d4",
-    372
+    375
    ],
    [
     "Red Wine Beef Barley Soup",
     "r-44ed785e",
-    373
+    376
+   ],
+   [
+    "Taco Soup",
+    "r-eee605a6",
+    377
    ]
   ],
   "Sides & Veggies": [
    [
     "Cabbage Cooking Trick",
     "r-ae7fda38",
-    375
+    379
    ],
    [
     "Garlic Parmesan Pull-Apart Bread, Christmas Eve Supper",
     "r-908c8f28",
-    376
+    380
    ],
    [
     "Keto Zucchini Casserole",
     "r-d0bedeaf",
-    377
+    381
    ],
    [
     "Low Carb Dumplings",
     "r-5a0af162",
-    378
+    382
    ],
    [
     "Maple Roasted Carrots With Butter & Thyme",
     "r-9c2a74e4",
-    379
+    383
    ],
    [
     "Roasted Honey-Paprika Cauliflower",
     "r-19fec5a9",
-    380
+    384
    ],
    [
     "Zucchini Sticks",
     "r-7d820bb7",
-    381
+    385
    ]
   ],
   "Sauces, Dressings & Marinades": [
    [
     "Chilli Lime Chicken Marinade with Coconut Crusted Crispy Potatoes and Fresh Mango Salsa",
     "r-8d5bd768",
-    383
+    387
    ],
    [
     "Cowboy Butter Ranch",
     "r-c0458a5a",
-    384
+    388
    ],
    [
     "Crack Chicken Marinade",
     "r-eae7aba4",
-    385
+    389
    ],
    [
     "Grilled Chicken Marinade",
     "r-15f8bcfb",
-    386
+    390
    ],
    [
     "Healthy Sauce Recipes",
     "r-cc30cf0f",
-    387
+    391
    ],
    [
     "High-Protein Ranch Dressing",
     "r-43a0f901",
-    388
+    392
    ],
    [
     "Hot Honey Ranch",
     "r-a58862ab",
-    389
+    393
    ],
    [
     "Maple Dijon Dressing",
     "r-ee566a4c",
-    390
+    394
    ],
    [
     "Orange Sauce",
     "r-fe01c46e",
-    391
+    395
    ],
    [
     "Simple Seasoning Blend",
     "r-1a1e74c8",
-    392
+    396
    ],
    [
     "Wet, Wet Sauce",
     "r-b4ed9e13",
-    393
+    397
    ],
    [
     "Zippy Dressing",
     "r-55b39860",
-    394
+    398
    ]
   ],
   "Breakfast, Baking & Sweets": [
    [
     "AI Sweet Potato Cookie",
     "r-0f20b267",
-    396
+    400
    ],
    [
     "Banana Bread",
     "r-c4e16870",
-    397
+    401
+   ],
+   [
+    "Biscuits & Sausage Gravy",
+    "r-a5b044b3",
+    402
    ],
    [
     "Churro Cheesecake",
     "r-4fbde1c5",
-    398
+    403
    ],
    [
     "Easiest Peach Cobbler",
     "r-dce7124b",
-    399
+    404
    ],
    [
     "Italian Love Cake",
     "r-888d95bb",
-    400
+    405
    ],
    [
     "Mediterranean Breakfast Biscuits",
     "r-ad2eedf7",
-    401
+    406
    ],
    [
     "No Bake Chocolate Eclair Cake",
     "r-05d9b055",
-    402
+    407
    ],
    [
     "Viral Brazilian Lemonade",
     "r-cd56bd87",
-    403
+    408
    ]
   ],
   "Poor College Kid Recipes (Aldi's)": [
    [
     "$10 Shepherd's Pie",
     "r-aldi-41",
-    405
+    410
    ],
    [
     "15-Minute Chicken Tikka Masala Skillet",
     "r-aldi-30",
-    406
+    411
    ],
    [
     "4-Ingredient Gnocchi, Chicken & Greens Dip Bake",
     "r-aldi-02",
-    407
+    412
    ],
    [
     "6-Can Slow Cooker Chili",
     "r-aldi-50",
-    408
+    413
    ],
    [
     "Aldi Egg Roll Bowl",
     "r-aldi-26",
-    409
+    414
    ],
    [
     "Bacon Mac & Cheese",
     "r-aldi-23",
-    410
+    415
    ],
    [
     "Baked Meatball Ziti",
     "r-aldi-04",
-    411
+    416
    ],
    [
     "Bean & Cheese Burritos",
     "r-aldi-12",
-    412
+    417
    ],
    [
     "Beef & Broccoli",
     "r-aldi-51",
-    413
+    418
    ],
    [
     "Butter Chicken & Basmati Rice",
     "r-aldi-05",
-    414
+    419
    ],
    [
     "Cheese Tortellini with Pesto & Roasted Tomatoes",
     "r-aldi-25",
-    415
+    420
    ],
    [
     "Cheesy Kielbasa Rice Skillet",
     "r-aldi-16",
-    416
+    421
    ],
    [
     "Chicken Bacon Ranch Pasta Bake",
     "r-aldi-46",
-    417
+    422
    ],
    [
     "Chicken Burrito Rice Bowls",
     "r-aldi-07",
-    418
+    423
    ],
    [
     "Chicken, Cheese & Rice Skillet",
     "r-aldi-47",
-    419
+    424
    ],
    [
     "Chicken Parmesan Pasta",
     "r-aldi-21",
-    420
+    425
    ],
    [
     "Chicken Tomato-Basil Sausage Burst Tomato Penne",
     "r-aldi-29",
-    421
+    426
    ],
    [
     "Creamy Chicken Gnocchi Soup",
     "r-aldi-08",
-    422
+    427
    ],
    [
     "Creamy Sausage Shells",
     "r-aldi-32",
-    423
+    428
    ],
    [
     "Creamy Tuscan Chicken Pasta",
     "r-aldi-10",
-    424
+    429
    ],
    [
     "Crockpot BBQ Pulled Pork Sandwiches",
     "r-aldi-37",
-    425
+    430
    ],
    [
     "Crockpot Carnitas Tacos with Slaw",
     "r-aldi-36",
-    426
+    431
    ],
    [
     "Crockpot Swedish Meatballs & Egg Noodles",
     "r-aldi-48",
-    427
+    432
    ],
    [
     "Egg Roll in a Bowl with Rice",
     "r-aldi-40",
-    428
+    433
    ],
    [
     "Hawaiian Roll Cheeseburger Sliders",
     "r-aldi-42",
-    429
+    434
    ],
    [
     "Honey Garlic Chicken Thighs & Potatoes",
     "r-aldi-15",
-    430
+    435
    ],
    [
     "Honey Garlic Shrimp & Broccoli",
     "r-aldi-09",
-    431
+    436
    ],
    [
     "Honey Mustard Chicken & Potatoes",
     "r-aldi-33",
-    432
+    437
    ],
    [
     "Italian Pork Tenderloin Sheet Pan Dinner",
     "r-aldi-27",
-    433
+    438
    ],
    [
     "Kielbasa Alfredo Pasta",
     "r-aldi-45",
-    434
+    439
    ],
    [
     "Kielbasa Fried Rice",
     "r-aldi-13",
-    435
+    440
    ],
    [
     "Kielbasa, Potatoes & Cabbage",
     "r-aldi-18",
-    436
+    441
    ],
    [
     "Lemon Butter Shrimp & Rice",
     "r-aldi-22",
-    437
+    442
    ],
    [
     "Lemon Parmesan Chicken & Green Beans",
     "r-aldi-19",
-    438
+    443
    ],
    [
     "One-Pan Cheeseburger Rice",
     "r-aldi-44",
-    439
+    444
    ],
    [
     "One-Pan Cheesy Kielbasa Pasta",
     "r-aldi-43",
-    440
+    445
    ],
    [
     "One-Pan Lemon Pepper Chicken & Rice",
     "r-aldi-49",
-    441
+    446
    ],
    [
     "One-Pot Pesto Alfredo Sausage Pasta",
     "r-aldi-24",
-    442
+    447
    ],
    [
     "Onion Beef, Smashed Potato & Broccoli Casserole",
     "r-aldi-03",
-    443
+    448
    ],
    [
     "Pork Chops with Apples & Potatoes",
     "r-aldi-06",
-    444
+    449
    ],
    [
     "Pork Fried Rice",
     "r-aldi-20",
-    445
+    450
    ],
    [
     "Rotisserie Chicken & Black Bean Enchilada Roll-Ups",
     "r-aldi-01",
-    446
+    451
    ],
    [
     "Sausage, Butternut Squash & Pumpkin-Tomato Flatbread Pizzas",
     "r-aldi-28",
-    447
+    452
    ],
    [
     "Sausage Gnocchi Skillet",
     "r-aldi-11",
-    448
+    453
    ],
    [
     "Sheet Pan Pierogi, Sausage & Peppers",
     "r-aldi-39",
-    449
+    454
    ],
    [
     "Shrimp Fried Rice",
     "r-aldi-31",
-    450
+    455
    ],
    [
     "Smoked Sausage & Potato Skillet",
     "r-aldi-52",
-    451
+    456
    ],
    [
     "Smothered Pork Chops & Potatoes",
     "r-aldi-35",
-    452
+    457
    ],
    [
     "Spaghetti & Meatballs with Texas Toast",
     "r-aldi-38",
-    453
+    458
    ],
    [
     "Stuffed Shells",
     "r-aldi-14",
-    454
+    459
    ],
    [
     "Turkey Chili Mac",
     "r-aldi-17",
-    455
+    460
    ],
    [
     "Turkey Taco Rice Skillet",
     "r-aldi-34",
-    456
+    461
    ]
   ],
   "Shredz Macro Masterpiece": [
    [
     "Air-fried Hot Honey Chicken Bacon Wrap",
     "r-c17-067",
-    458
+    463
    ],
    [
     "Air-fried Zucchini",
     "r-c17-118",
-    459
+    464
    ],
    [
     "Apple Butter Spread",
     "r-c17-115",
-    460
+    465
    ],
    [
     "Avocado Cottage Cheese Pizza",
     "r-c17-074",
-    461
+    466
    ],
    [
     "Balsamic Glazed Chicken",
     "r-c17-078",
-    462
+    467
    ],
    [
     "Balsamic Glazed Chicken with Roasted Vegetables and Quinoa",
     "r-c17-051",
-    463
+    468
    ],
    [
     "Balsamic Glazed Pork Chops",
     "r-c17-100",
-    464
+    469
    ],
    [
     "Bang Bang Chicken Tenders",
     "r-c17-120",
-    465
+    470
    ],
    [
     "Berry Blast Protein Smoothie",
     "r-c17-012",
-    466
+    471
    ],
    [
     "Birthday Cake Mini Muffins",
     "r-c17-117",
-    467
+    472
    ],
    [
     "Blackened Tilapia Tacos with Cabbage Slaw",
     "r-c17-046",
-    468
+    473
    ],
    [
     "Breakfast Burritos",
     "r-c17-020",
-    469
+    474
    ],
    [
     "Breakfast Casserole",
     "r-c17-015",
-    470
+    475
    ],
    [
     "Breakfast Hot Pockets",
     "r-c17-019",
-    471
+    476
    ],
    [
     "Buffalo Chicken & Potato Bowls",
     "r-c17-131",
-    472
+    477
    ],
    [
     "Buffalo Chicken Burritos",
     "r-c17-063",
-    473
+    478
    ],
    [
     "Buffalo Chicken Dip",
     "r-c17-119",
-    474
+    479
    ],
    [
     "Butter Chicken",
     "r-c17-077",
-    475
+    480
    ],
    [
     "Cajun Chicken Alfredo",
     "r-c17-102",
-    476
+    481
    ],
    [
     "Cajun Chicken Alfredo (Meal Prep)",
     "r-c17-121",
-    477
+    482
    ],
    [
     "Cheesy Beef and Rice, Stuffed Peppers",
     "r-c17-022",
-    478
+    483
    ],
    [
     "Cheesy Potato Burrito",
     "r-c17-036",
-    479
+    484
    ],
    [
     "Cheesy Taco Pasta (Dump & Bake)",
     "r-c17-152",
-    480
+    485
    ],
    [
     "Chia Banana Boost Smoothie",
     "r-c17-011",
-    481
+    486
    ],
    [
     "Chic Pea Salad",
     "r-c17-031",
-    482
+    487
    ],
    [
     "Chicken Buffalo Pizza",
     "r-c17-047",
-    483
+    488
    ],
    [
     "Chicken Fried Rice",
     "r-c17-080",
-    484
+    489
    ],
    [
     "Chicken Parmesan",
     "r-c17-059",
-    485
+    490
    ],
    [
     "Chicken Pasta Salad",
     "r-c17-085",
-    486
+    491
    ],
    [
     "Chicken Quesadilla",
     "r-c17-066",
-    487
+    492
    ],
    [
     "Chicken Salad",
     "r-c17-086",
-    488
+    493
    ],
    [
     "Chicken Taquitos",
     "r-c17-060",
-    489
+    494
    ],
    [
     "Chicken Zucchini Pasta",
     "r-c17-042",
-    490
+    495
    ],
    [
     "Chimichurri Sauce",
     "r-c17-148",
-    491
+    496
    ],
    [
     "Chinese Takeout",
     "r-c17-075",
-    492
+    497
    ],
    [
     "Chipotle Burritos",
     "r-c17-061",
-    493
+    498
    ],
    [
     "Chipotle Chicken Bowls",
     "r-c17-023",
-    494
+    499
    ],
    [
     "Classic Berry Overnight Oats",
     "r-c17-004",
-    495
+    500
    ],
    [
     "Costa Rica-inspired Chicken Bowl",
     "r-c17-126",
-    496
+    501
    ],
    [
     "Crab Rangoons",
     "r-c17-073",
-    497
+    502
    ],
    [
     "Creamy Avocado Yogurt Sauce",
     "r-c17-147",
-    498
+    503
    ],
    [
     "Creamy Garlic Tuscan Salmon",
     "r-c17-093",
-    499
+    504
    ],
    [
     "Creamy Sweet Chili Lime Sauce",
     "r-c17-144",
-    500
+    505
    ],
    [
     "Creamy Tomato Basil Chicken Pasta",
     "r-c17-125",
-    501
+    506
    ],
    [
     "Crispy Air-fried Chickpeas",
     "r-c17-108",
-    502
+    507
    ],
    [
     "Crunch Wrap Supreme",
     "r-c17-069",
-    503
+    508
    ],
    [
     "Fajita Burrito",
     "r-c17-062",
-    504
+    509
    ],
    [
     "Fajita Chicken with Taco Rice",
     "r-c17-072",
-    505
+    510
    ],
    [
     "Fajitas Quesadilla",
     "r-c17-065",
-    506
+    511
    ],
    [
     "Five Guys Burgers and Fries",
     "r-c17-071",
-    507
+    512
    ],
    [
     "Garlic Butter Beef & Potato Bowl",
     "r-c17-140",
-    508
+    513
    ],
    [
     "Garlic Butter Shrimp with Zoodles",
     "r-c17-106",
-    509
+    514
    ],
    [
     "Garlic Herb Steak & Parmesan Potato Bowls",
     "r-c17-127",
-    510
+    515
    ],
    [
     "Ginger Sesame Salmon Quinoa Bowls",
     "r-c17-028",
-    511
+    516
    ],
    [
     "Gourmet Omelet for Weight Loss",
     "r-c17-016",
-    512
+    517
    ],
    [
     "Greek Stuffed Bell Peppers",
     "r-c17-092",
-    513
+    518
    ],
    [
     "Greek Yogurt Tzatziki Sauce",
     "r-c17-149",
-    514
+    519
    ],
    [
     "Grilled Chicken with Lemon-herb Quinoa",
     "r-c17-045",
-    515
+    520
    ],
    [
     "Healthy High Protein Chicken Caesar Salad",
     "r-c17-049",
-    516
+    521
    ],
    [
     "Healthy Reesie\u2019s Peanut Butter Cups",
     "r-c17-111",
-    517
+    522
    ],
    [
     "Healthy Turkey and Vegetable Skillet",
     "r-c17-032",
-    518
+    523
    ],
    [
     "Heart-shaped Pizza",
     "r-c17-026",
-    519
+    524
    ],
    [
     "Herb-crusted Pork Tenderloin",
     "r-c17-096",
-    520
+    525
    ],
    [
     "High Protein Air Fried Chicken Nuggets",
     "r-c17-021",
-    521
+    526
    ],
    [
     "High Protein Banana Bread Mini Muffins",
     "r-c17-112",
-    522
+    527
    ],
    [
     "High Protein Bang Bang Shrimp Tacos",
     "r-c17-135",
-    523
+    528
    ],
    [
     "High Protein Buffalo Chicken with Fries",
     "r-c17-027",
-    524
+    529
    ],
    [
     "High Protein Buffalo Tuna Wrap",
     "r-c17-039",
-    525
+    530
    ],
    [
     "High Protein Peanut Butter, Banana Bread",
     "r-c17-113",
-    526
+    531
    ],
    [
     "High Protein Rotisserie Chicken Quesadilla Recipe",
     "r-c17-056",
-    527
+    532
    ],
    [
     "High Protein Sweet & Spicy Mac & Cheese",
     "r-c17-035",
-    528
+    533
    ],
    [
     "High Protein XL Chocolate Chip Cookie",
     "r-c17-114",
-    529
+    534
    ],
    [
     "High-protein Chicken Al Pastor Bowls",
     "r-c17-136",
-    530
+    535
    ],
    [
     "High-protein Low-cal Enchiladas",
     "r-c17-122",
-    531
+    536
    ],
    [
     "High-protein Vanilla Fruit Smoothie",
     "r-c17-014",
-    532
+    537
    ],
    [
     "Homemade Stuffed Pasta",
     "r-c17-083",
-    533
+    538
    ],
    [
     "Honey Garlic Chicken Stir-fry",
     "r-c17-024",
-    534
+    539
    ],
    [
     "Honey Mustard Glazed Salmon",
     "r-c17-103",
-    535
+    540
    ],
    [
     "Hunt4shredz Viral Rice",
     "r-c17-040",
-    536
+    541
    ],
    [
     "Korean BBQ Chicken Tenders",
     "r-c17-130",
-    537
+    542
    ],
    [
     "Large Egg Bites",
     "r-c17-001",
-    538
+    543
    ],
    [
     "Lemon Dill Grilled Chicken",
     "r-c17-098",
-    539
+    544
    ],
    [
     "Lemon Garlic Chicken with Broccoli Cheddar Rice",
     "r-c17-058",
-    540
+    545
    ],
    [
     "Lemon Herb Baked Cod",
     "r-c17-088",
-    541
+    546
    ],
    [
     "Lemon Herb Roasted Chicken",
     "r-c17-105",
-    542
+    547
    ],
    [
     "Mango Chicken Stir-fry",
     "r-c17-048",
-    543
+    548
    ],
    [
     "Marry Me Pasta Bowl",
     "r-c17-132",
-    544
+    549
    ],
    [
     "Mediterranean Chickpea Stew",
     "r-c17-087",
-    545
+    550
    ],
    [
     "Mediterranean Turkey Meatloaf",
     "r-c17-090",
-    546
+    551
    ],
    [
     "Mediterranean Veggie Bake",
     "r-c17-101",
-    547
+    552
    ],
    [
     "Mexican Street Corn Chicken Bowl",
     "r-c17-133",
-    548
+    553
    ],
    [
     "Mini Beef Tacos",
     "r-c17-068",
-    549
+    554
    ],
    [
     "Moroccan Chickpea Stew",
     "r-c17-094",
-    550
+    555
    ],
    [
     "Nacho Cheese Burritos",
     "r-c17-064",
-    551
+    556
    ],
    [
     "No-bake Protein Bites",
     "r-c17-110",
-    552
+    557
    ],
    [
     "Oatmeal Pancakes",
     "r-c17-002",
-    553
+    558
    ],
    [
     "One-pot Chicken and Veggies",
     "r-c17-079",
-    554
+    559
    ],
    [
     "Orange Sesame Glazed Salmon with Quinoa",
     "r-c17-043",
-    555
+    560
    ],
    [
     "Peanut Butter Banana Overnight Oats",
     "r-c17-005",
-    556
+    561
    ],
    [
     "Post-workout Energy Boost Chocolate Protein Smoothie",
     "r-c17-010",
-    557
+    562
    ],
    [
     "Pot Roast Bowl",
     "r-c17-141",
-    558
+    563
    ],
    [
     "Protein Bagel Bites",
     "r-c17-054",
-    559
+    564
    ],
    [
     "Protein Pasta Mac & Cheese Recipe",
     "r-c17-038",
-    560
+    565
    ],
    [
     "Protein-packed Blueberry Muffins",
     "r-c17-116",
-    561
+    566
    ],
    [
     "Red Pepper Romesco Sauce",
     "r-c17-151",
-    562
+    567
    ],
    [
     "Red Skin Potato Breakfast Bowl",
     "r-c17-009",
-    563
+    568
    ],
    [
     "Roasted Tomato Soup/sauce",
     "r-c17-081",
-    564
+    569
    ],
    [
     "Seasoned Turkey and Stir Fry Vegetable",
     "r-c17-055",
-    565
+    570
    ],
    [
     "Shredded Beef Mini Tacos",
     "r-c17-139",
-    566
+    571
    ],
    [
     "Shredded Chicken Alfredo",
     "r-c17-137",
-    567
+    572
    ],
    [
     "Shredded Chicken Mini Tacos",
     "r-c17-129",
-    568
+    573
    ],
    [
     "Shredz Crockpot Chili",
     "r-c17-033",
-    569
+    574
    ],
    [
     "Shredz Sushi",
     "r-c17-037",
-    570
+    575
    ],
    [
     "Shrimp Fried Rice",
     "r-c17-084",
-    571
+    576
    ],
    [
     "Simple Steak Sliders",
     "r-c17-044",
-    572
+    577
    ],
    [
     "Simple Teriyaki Chicken",
     "r-c17-041",
-    573
+    578
    ],
    [
     "Smash Burger Quesadillas",
     "r-c17-070",
-    574
+    579
    ],
    [
     "Smoky Chipotle Lime Sauce",
     "r-c17-146",
-    575
+    580
    ],
    [
     "Southwest Breakfast Burrito",
     "r-c17-134",
-    576
+    581
    ],
    [
     "Spaghetti Squash Primavera",
     "r-c17-091",
-    577
+    582
    ],
    [
     "Spicy Black Bean and Sweet Potato Stew with Quinoa",
     "r-c17-052",
-    578
+    583
    ],
    [
     "Spicy Honey Garlic Chicken Bowl",
     "r-c17-128",
-    579
+    584
    ],
    [
     "Spicy Honey Mustard Sauce",
     "r-c17-143",
-    580
+    585
    ],
    [
     "Spicy Korean Beef Bowl",
     "r-c17-138",
-    581
+    586
    ],
    [
     "Spicy Shrimp Lettuce Tacos",
     "r-c17-025",
-    582
+    587
    ],
    [
     "Spicy Shrimp Stir-fry",
     "r-c17-030",
-    583
+    588
    ],
    [
     "Spicy Turkey Meatball Skillet",
     "r-c17-095",
-    584
+    589
    ],
    [
     "Spinach and Feta Egg Muffins",
     "r-c17-007",
-    585
+    590
    ],
    [
     "Spinach and Feta Stuffed Chicken",
     "r-c17-104",
-    586
+    591
    ],
    [
     "Steak and Broccoli Stir-fry",
     "r-c17-053",
-    587
+    592
    ],
    [
     "Steak and Veggie Bowl",
     "r-c17-050",
-    588
+    593
    ],
    [
     "Steak Egg & Cheese Burritos",
     "r-c17-018",
-    589
+    594
    ],
    [
     "Sweet Potato & Beef High-protein Bowl",
     "r-c17-123",
-    590
+    595
    ],
    [
     "Sweet Potato and Turkey Sausage Hash",
     "r-c17-008",
-    591
+    596
    ],
    [
     "Sweet Potato Chips",
     "r-c17-109",
-    592
+    597
    ],
    [
     "Sweet Potato Fiesta",
     "r-c17-034",
-    593
+    598
    ],
    [
     "Taco Bowls",
     "r-c17-082",
-    594
+    599
    ],
    [
     "Tex-mex Beef & Sweet Potato Bowl",
     "r-c17-124",
-    595
+    600
    ],
    [
     "Thai Coconut Curry Shrimp",
     "r-c17-099",
-    596
+    601
    ],
    [
     "Thai Peanut Sauce",
     "r-c17-150",
-    597
+    602
    ],
    [
     "The Best Low-calorie Brownie Recipe",
     "r-c17-107",
-    598
+    603
    ],
    [
     "The Most Flavorful Chicken Salad",
     "r-c17-029",
-    599
+    604
    ],
    [
     "Tropical Mango-coconut Overnight Oats",
     "r-c17-003",
-    600
+    605
    ],
    [
     "Tropical Protein Smoothie",
     "r-c17-013",
-    601
+    606
    ],
    [
     "Turkey and Avocado Wrap",
     "r-c17-057",
-    602
+    607
    ],
    [
     "Turkey Egg & Cheese Breakfast Bagel",
     "r-c17-017",
-    603
+    608
    ],
    [
     "Turkey Stuffed Sweet Potatoes",
     "r-c17-076",
-    604
+    609
    ],
    [
     "Veggie and Egg Breakfast Burritos",
     "r-c17-006",
-    605
+    610
    ],
    [
     "Veggie-packed Stuffed Zucchini",
     "r-c17-097",
-    606
+    611
    ],
    [
     "Veggie-stuffed Portobello Mushrooms",
     "r-c17-089",
-    607
+    612
    ],
    [
     "Zesty Cilantro Yogurt Sauce",
     "r-c17-145",
-    608
+    613
    ],
    [
     "Zesty Green Goddess Sauce",
     "r-c17-142",
-    609
+    614
    ]
   ]
  },
@@ -3657,25 +3687,25 @@
   "Chicken": 137,
   "Beef & Turkey": 211,
   "Pork": 246,
-  "Seafood": 253,
-  "Tacos, Bowls & Tex-Mex": 267,
-  "Pasta & Noodles": 289,
-  "Pizza, Sandwiches & Handhelds": 331,
-  "Salads": 349,
-  "Soups, Stews & Chili": 363,
-  "Sides & Veggies": 374,
-  "Sauces, Dressings & Marinades": 382,
-  "Breakfast, Baking & Sweets": 395,
-  "Poor College Kid Recipes (Aldi's)": 404,
-  "Shredz Macro Masterpiece": 457
+  "Seafood": 254,
+  "Tacos, Bowls & Tex-Mex": 269,
+  "Pasta & Noodles": 291,
+  "Pizza, Sandwiches & Handhelds": 334,
+  "Salads": 352,
+  "Soups, Stews & Chili": 366,
+  "Sides & Veggies": 378,
+  "Sauces, Dressings & Marinades": 386,
+  "Breakfast, Baking & Sweets": 399,
+  "Poor College Kid Recipes (Aldi's)": 409,
+  "Shredz Macro Masterpiece": 462
  },
- "total": 614,
+ "total": 619,
  "toc_page": 2,
  "ref_pages": {
-  "ref": 610,
-  "ref-temps": 611,
-  "ref-oven": 612,
-  "ref-measure": 613,
-  "ref-weights": 614
+  "ref": 615,
+  "ref-temps": 616,
+  "ref-oven": 617,
+  "ref-measure": 618,
+  "ref-weights": 619
  }
 }
