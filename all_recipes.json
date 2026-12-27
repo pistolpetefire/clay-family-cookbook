@@ -16437,5 +16437,35 @@
   ],
   "notes": "Macros per creator (1 of 6): 555 cal, 33 g protein, 28 g fat, 40 g carbs.",
   "website_url": null
+ },
+ {
+  "id": "4b397ac8-4d27-4f37-aca4-de5d461fb25a",
+  "url": null,
+  "title": "Thanksgiving Gravy",
+  "cookbook": "Sauces, Dressings & Marinades",
+  "source_label": null,
+  "source_url": null,
+  "servings": 8,
+  "prep_time": null,
+  "cook_time": null,
+  "ingredients": [
+   "Juices from the turkey roasting bag",
+   "Turkey or chicken broth, to top up the juices to 2 cups liquid",
+   "1/4 cup turkey fat (add butter if short)",
+   "1/4 cup all-purpose flour",
+   "1/4 tsp Gravy Master, plus more for color",
+   "Salt and pepper, to taste"
+  ],
+  "instructions": [
+   "Pour the juices from the bag into a measuring cup, let the fat rise, and separate it.",
+   "In a saucepan over medium heat, whisk 1/4 cup fat (add butter if short) with 1/4 cup flour.",
+   "Cook, whisking constantly, until it's the color of peanut butter, about 4 to 6 minutes. Lower the heat if it starts to smell burnt.",
+   "Slowly whisk in 2 cups liquid (the juices, topped up with broth).",
+   "Simmer 3 to 5 minutes, whisking, until it coats a spoon.",
+   "Stir in 1/4 tsp Gravy Master. Add more, 1/4 tsp at a time, until it's as brown as you like.",
+   "Taste, then add salt and pepper."
+  ],
+  "notes": null,
+  "website_url": null
  }
 ]

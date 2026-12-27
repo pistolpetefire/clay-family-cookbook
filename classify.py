@@ -106,6 +106,7 @@ OVR = {
  'bacon haluski':'Pasta & Noodles',
  'ham, beans & cornbread':'Pork',
  'cheesy beef & biscuit pot pie':'Beef & Turkey',
+ 'thanksgiving gravy':'Sauces, Dressings & Marinades',
 }
 def ov(r):
     t=T(r)
