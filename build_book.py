@@ -149,7 +149,7 @@ def add_macros(rec, sauce=False):
     stated = rec['serv']
     if not stated and rec.get('serv_label'):
         m = re.search(r'\d+', rec['serv_label']); stated = int(m.group()) if m else None
-    rec['mac'], rec['mserv'], rec['assumed'] = macros.per_serving(rec['raw_ings'], stated, ' '.join(rec['steps'] + rec['raw_ings']), sauce, bool(rec.get('aldi') or rec['id'].startswith('c17')))
+    rec['mac'], rec['mserv'], rec['assumed'] = macros.per_serving(rec['raw_ings'], stated, ' '.join(rec['steps'] + rec['raw_ings']), sauce, bool(rec.get('aldi') or rec.get('trust_servings') or rec['id'].startswith('c17')))
     if rec['assumed']: rec['serv'] = None; rec['serv_label'] = None
     elif rec['mserv'] and not rec['serv'] and not rec.get('serv_label'): rec['serv'] = rec['mserv']
     if rec.get('macro_groups'):
@@ -177,7 +177,7 @@ for r in recs:
     rec = dict(id=r['id'], slug='r-'+r['id'][:8], title=clean_title(r['title']), ings=ings, steps=steps, serv=serv,
                prep=fmt_time(r.get('prep_time')), cook=fmt_time(r.get('cook_time')),
                src_label=clean(r.get('source_label')) or None, src_url=r.get('source_url') or r.get('website_url') or None,
-               recime=r.get('url'), chapter=classify(r), macro_groups=bool(r.get('macro_groups')))
+               recime=r.get('url'), chapter=classify(r), macro_groups=bool(r.get('macro_groups')), trust_servings=bool(r.get('trust_servings')))
     if not ings or not steps:
         partial.append((rec['title'], r['id'], 'no instructions' if not steps else 'no ingredients'))
     rec['raw_ings'] = r['ingredients']; add_macros(rec, rec['chapter'].startswith('Sauces'))

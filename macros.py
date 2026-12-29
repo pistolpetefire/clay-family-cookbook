@@ -53,6 +53,7 @@ almond milk|cashew milk ; 15 .5 .6 1.2 ; 240 0 240
 oat milk ; 48 1 7 1.5 ; 240 0 240
 fairlife|protein milk|ultra[- ]filtered ; 45 5.5 2.5 1.7 ; 240 0 240
 half (and|&|n) half|coffee creamer|creamer ; 130 3 4 12 ; 242 0 120
+half[- ](and|&)[- ]half ; 130 3 4.3 11.5 ; 242 0 60
 (heavy|whipping|double|thickened) (whipping )?cream|heavy whipping|heavy cream ; 340 2.8 2.8 36 ; 238 0 120
 (fat[- ]free|skim|nonfat|non[- ]fat|0%) milk ; 34 3.4 5 .1 ; 245 0 120
 \bmilk\b(?!.*chocolate) ; 50 3.4 4.8 2 ; 244 0 120
@@ -153,6 +154,7 @@ whole chicken ; 215 19 0 15 ; 0 1800 1800
 ground beef|beef mince|minced beef|hamburger|beef patt|ground chuck|\bmince\b(?!d) ; 215 18.5 0 15 ; 225 113 454
 ground pork|pork mince ; 260 17 0 21 ; 225 454 454
 pork (tenderloin|loin|chops?) ; 130 22 0 4 ; 140 170 680
+bone[- ]in.*short ribs? ; 120 12.6 0 7.3 ; 0 225 900
 pork|carnitas|ribs ; 230 17 0 18 ; 140 170 900
 short ribs?|brisket|chuck roast|prime rib|pot roast|roast beef|rump ; 250 18 0 19 ; 140 900 900
 steak|sirloin|ribeye|rib[- ]eye|flank|beef|topside|bison|lamb|venison ; 180 21 0 10 ; 140 225 454
