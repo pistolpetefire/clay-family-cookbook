@@ -8,6 +8,8 @@ The file name stays Clay-Family-Cookbook.pdf for every revision; the revision nu
 
 **Search page:** https://pistolpetefire.github.io/clay-family-cookbook/
 
+**Nutrition data for apps:** https://pistolpetefire.github.io/clay-family-cookbook/nutrition.json (calories, protein, carbs, fat and fiber per serving for every recipe). make_site.py rewrites it on every rebuild, and a GitHub Action refreshes it whenever index.html changes, so it always matches the search page.
+
 ## Chapters (594 recipes, 19 chapters)
 
 1. Appetizers - 6 recipes

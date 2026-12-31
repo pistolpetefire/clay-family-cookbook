@@ -88,3 +88,6 @@ blob = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</',
 tpl = open('site_template.html').read()
 open('index.html', 'w').write(tpl.replace('__DATA__', blob).replace('__NEW__', json.dumps(adds)).replace('__COUNT__', str(len(data))).replace('__CHAPTERS__', str(len(ORDER))).replace('__REF__', json.dumps(json.load(open('kitchen_reference.json')), ensure_ascii=False).replace('</', '<\\/')))
 print('index.html', len(data), 'recipes; newest:', ', '.join(next(d['t'] for d in data if d['id'] == a[0]) for a in adds[:3]))
+
+# Keep nutrition.json (used by the calorie apps) in step with the search page.
+runpy.run_path('export_nutrition.py')

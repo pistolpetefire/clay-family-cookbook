@@ -1,0 +1,24 @@
+name: Refresh nutrition.json
+# Keeps nutrition.json (calories and macros per serving, read by the calorie apps) in step with the
+# search page, even when index.html is updated without running make_site.py.
+on:
+  push:
+    branches: [main]
+    paths: [index.html, revision.json, export_nutrition.py]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 export_nutrition.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- nutrition.json; then echo "nutrition.json already current"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add nutrition.json
+          git commit -m "Refresh nutrition.json"
+          git push
